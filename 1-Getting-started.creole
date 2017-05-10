@@ -1,4 +1,3 @@
-<<toc 3>>
 =Getting started .net =
 
 == Requirements .net ==
