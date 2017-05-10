@@ -1,0 +1,34 @@
+<<toc 3>>
+=Getting started =
+
+== Requirements ==
+
+Build script project where Flubu is referenced must target .NET Framework 4.61 or greater. If that is not possible you can use Flubu version 2.64 or less which only requires .NET Framework 4.0.
+
+== Installation ==
+* Add new project to solution e.g. BuildScript
+* Add **Flubu** Reference to project with NuGet or manually
+
+To add Flubu to project you have 2 options:
+=== NuGet package ===
+
+In Visual Studio, from the Tools menu, select NuGet Package Manager | Manage NuGet packages for solution.
+
+Use search to find **Flubu**. Flubu should only be referenced in your build script project. Build script project should be used only for build scripts.
+
+=== Bitbucket ===
+
+* Clone Flubu from bitbucket. 
+* Run build.exe located on the root directory. 
+* Copy all needed assemblies to your library directory and reference them in the build script project.
+
+== Basics ==
+
+todo... about target trees, tasks... 
+
+== Write your first build script ==
+
+todo. For now you can see example at https://bitbucket.org/mzorec/flubuexample
+
+==Run build scripts==
+todo... how to run build scripts 

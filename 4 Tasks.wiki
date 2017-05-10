@@ -1,0 +1,100 @@
+=Tasks=
+<<toc 4>>
+Only RunProgramTask has detailed documentation :)
+
+===Most used tasks===
+|=Task name|=description|
+|[[RunProgramTask|RunProgramTask]]|Task runs specified external program|
+|[[www.google.si|NUnitTask]]|Task runs nunit tests|
+|[[www.google.si|NUnitWithDotCoverTask]]|Task runs nunit tests in combination with dotCover test coverage analysis|
+|[[www.google.si|PublishNugetPackageTask]]|Task publishes nuget package to specified nuget server |
+|[[www.google.si|UpdateXmlFileTask]]|Updates an XML file using the specified update commands. |
+|[[www.google.si|ConfigureAppSettingsTask]]|Update app settings in app.config or web.config file |
+|[[www.google.si|ExecuteSqlScriptTask]]|Executes specified sql script. |
+|[[www.google.si|CreateWebSiteTask]]|Creates specified web site in iis. |
+|[[www.google.si|CreateWebApplicationTask]]|Creates specified web application in iis. |
+|[[www.google.si|CreateWebAppPoolTask]]|Creates specified application pool in iis. |
+===tasks by categorie===
+
+====Solution tasks ====
+|[[www.google.si|CompileSolutionTask]]|Task compiles specified solution.|
+|[[www.google.si|GenerateCommonAssemlbyInfoTask]]|Task generates common assembly info for solution|
+
+====Testing Tasks ====
+|[[www.google.si|NunitTask]]|Task runs specified nunit tests|
+|[[www.google.si|NUnitWithDotCoverTask]]|Task runs nunit tests in combination with dotCover test coverage analysis|
+
+==== iis tasks  ====
+|[[www.google.si|CreateAppPoolTask]]|Task creates new application pool in iis.|
+|[[www.google.si|ControlAppPoolTask]]|Task can start/stop application pool.|
+|[[www.google.si|DeleteAppPoolTask]]|Task deletes specified application pool.|
+|[[www.google.si|CreateWebApplicationTask]]|Task creates new web application for specified web site in iis.|
+|[[www.google.si|CreateWebSiteTask]]|Task creates new web site in iis.|
+|[[www.google.si|AddWebSiteBindingTask]]|Task compiles specified solution.|
+|[[www.google.si|GetLocalIisVersionTask]]|.Task gets the version on iis on local machine.|
+
+==== Process tasks ====
+|[[www.google.si|RunProgramTask]]|Task runs specified external program|
+|[[www.google.si|KillProcessTask]]|Task kills specified process in windows.|
+
+==== Sql server tasks ====
+|[[www.google.si|ExecuteSqlCommandTask]]|Task executes specified sql command.|
+|[[www.google.si|ExecuteSqlFileTask]]|Task executes specified sql script file.|
+
+==== File System tasks ====
+|[[www.google.si|CopyDirectoryStructureTask]]|Task copies files from one directory to another with specified filters. |
+|[[www.google.si|CopyFileTask]]|Task copies file from from one directory to another.|
+|[[www.google.si|CreateDirectoryTask]]|Task creates directory at specified location.|
+|[[www.google.si|DeleteDirectoryTask]]|Task deletes specified directory.|
+|[[www.google.si|DeleteFilesTask]]|Task delete files from specified directory matching specified pattern.|
+|[[www.google.si|GetAssesmblyVersionTask]]|Task retrives assembly version from specified file.|
+|[[www.google.si|GetFileVersionTask]]|Task retrives file version from task.|
+|[[www.google.si|SetAccessRuleTask]]|Task sets specified access rules to file or directory.|
+|[[www.google.si|UnzipFileTask]]|Task unzips specified zip file to specified location.|
+|[[www.google.si|ZipFileTask]]|Task zips specified files .|
+
+==== Text tasks ====
+|[[www.google.si|ConfigureAppSettingsTask]]| Task confiuges specified application or web settings.|
+|[[www.google.si|UpdateXmlFileTask]]|Task updates specified xml elelemts in specified xml file .|
+|[[www.google.si|EvaluateXmlTask]]|todo.|
+|[[www.google.si|PeekXmlTask]]|todo .|
+|[[www.google.si|ReplaceTokensTask]]|todo .|
+|[[www.google.si|VisitXmlFileTask]]|todo .|
+|[[www.google.si|XsltTransformTask]]|todo .|
+|[[www.google.si|ExpandPropertiesTask]]|todo .|
+
+==== Windows service tasks ====
+|[[www.google.si|CheckIfServiceExistsTask]]|Task checks if specified windows service exists .|
+|[[www.google.si|ControlWindowsServiceTask]]|Task can start, stop, restart specified windows service .|
+|[[www.google.si|InstallWindowsServiceTask]]|Task installs new windows service.|
+|[[www.google.si|RemoveWindowsServiceTask]]|Task removes specified windows service .|
+|[[www.google.si|SetWindowsServiceAccountTask]]|Task sets specified account to specified windows service.|
+|[[www.google.si|StopWindowsServiceIfExistsTask]]|Task stops specified service.|
+|[[www.google.si|UninstallWindowsServiceTask]]|Task uninstalls specified windows service.|
+
+==== Registry tasks ====
+|[[www.google.si|EditRegistryValueTask]]|Edits specified registry value.|
+|[[www.google.si|GettRegistryValueTask]]|Gets specified registry value.|
+|[[www.google.si|SetRegistryKeyPermissionsTask]]|Sets specified registry key permissions for specified user|
+
+==== User accounts tasks ====
+|[[www.google.si|CreateUserAccountTask]]|Creates new windows user account.|
+|[[www.google.si|DeleteUserAccountTask]]|Deletes specified windows user account.|
+|[[www.google.si|AddUserToGroupTask]]|Adds specified windows user account to specified.|
+|[[www.google.si|DeleteUserAccountTask]]|Deletes windows user account.|
+
+==== Message queue tasks ====
+|[[www.google.si|CreateMessageQueueTask]]|Creates a message queue with the specified path.|
+|[[www.google.si|DeleteMessageQueueTask]]|Deletes a message queue with the specified path.|
+|[[www.google.si|DeleteMessageQueueTask]]|Purges all messages from message queue with the specified path.|
+
+==== Misc tasks ====
+|[[www.google.si|SendMailTask]]|Task for sending mails.|
+
+==== Enteprise services tasks ====
+|[[www.google.si|InstallAssemblyTask]]|Installs specified com+ assembly .|
+|[[www.google.si|UninstallAssemblyTask]]|Deletes specified com+ assemlby.|
+
+
+
+Some obsolete tasks are not described here check flubu source code for other tasks.
