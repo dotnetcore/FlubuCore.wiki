@@ -47,7 +47,7 @@ public class BuildScript : DefaultBuildScript
 
 - Run build.exe compile. It will compile your solution.
 
-See examples at [[https://bitbucket.org/zoroz/flubu.core.examples|Flubu examples]]
+See examples at [[Flubu examples|https://bitbucket.org/zoroz/flubu.core.examples]]
 =Getting started .net core =
 
 == Requirements .net core ==
