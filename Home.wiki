@@ -1,3 +1,0 @@
-Flubu is A C# library for building projects and executing deployment scripts using C# code.
-
-<<toc / 2>>
