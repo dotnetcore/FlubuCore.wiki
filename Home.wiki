@@ -2,7 +2,6 @@ Flubu is A C# library for building projects and executing deployment scripts usi
 
 <<toc / 2>>
 
-
 [[https://bitbucket.org/zoroz/flubu.core/src/master/FlubuCore.ProjectVersion.txt?at=master&fileviewer=file-view-default|Release notes]]
 
 = Donations =
@@ -13,6 +12,7 @@ Please support the project and donate with PayPal
 [[https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=HRGK5DWTALFDC|Donate 5€]]
 
 [[https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=EEPXW2GLAPPTL|Donate any amount]]
+
 
 = How do I get set up? =
 
