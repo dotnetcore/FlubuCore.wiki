@@ -2,7 +2,7 @@ Flubu is A C# library for building projects and executing deployment scripts usi
 
 <<toc / 2>>
 
-[[https://bitbucket.org/zoroz/flubu.core/src/master/FlubuCore.ProjectVersion.txt?at=master&fileviewer=file-view-default|Release notes]]
+[[https://github.com/flubu-core/flubu.core/blob/master/FlubuCore.ProjectVersion.txt|Release notes]]
 
 = Donations =
 Please support the project and donate with PayPal
