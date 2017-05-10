@@ -1,6 +1,6 @@
 Flubu is A C# library for building projects and executing deployment scripts using C# code.
 
-[[https://github.com/flubu-core/flubu.core/blob/master/FlubuCore.ProjectVersion.txt|Release notes]]
+[[Release notes|https://github.com/flubu-core/flubu.core/blob/master/FlubuCore.ProjectVersion.txt]]
 
 = Donations =
 Please support the project and donate with PayPal
