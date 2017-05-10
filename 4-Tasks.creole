@@ -1,5 +1,5 @@
 =Tasks=
-<toc 4>
+
 See code documentation for detailed task documentation. Some tasks might be missing in documentation. See flubu fluent interface for full list of tasks.
 
 ===Tasks===
