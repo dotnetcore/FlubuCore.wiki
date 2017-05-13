@@ -1,9 +1,9 @@
 # Table of Contents
-1. [Getting started .net](#Getting started .net)
-2. [Requirements .net](#Requirements .net)
-3. [Installation .net](#Installation .net)
-4. [Write and run your first build script in .net](#Write and run your first build script in .net)
-Write and run your first build script in .net
+* [Getting started .net](#Gettingstarted.net)
+   * [Requirements .net](#Requirements.net)
+   * [Installation .net](#Installation.net)
+   * [Write and run your first build script in .net](#Writeandrunyourfirstbuildscriptin.net)
+
 # Getting started .net
 
 ## Requirements .net
