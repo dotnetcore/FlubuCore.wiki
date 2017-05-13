@@ -219,3 +219,16 @@ Adding other cs files to build script
 -------------------------------------
 
 In the begining of buildscript .cs file you have to add following text as comment: *\#imp {PathToCsFile}.*
+
+like so:
+
+
+    //#imp .\BuildHelper.cs
+    public class BuildScript : DefaultBuildScript
+    {
+       public void Example(ITaskContext context)
+       {
+            BuildHelper.SomeMethod();
+       }
+    }
+    }}}
