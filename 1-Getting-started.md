@@ -1,24 +1,22 @@
 # Table of Contents
 1. [Getting started .net](#Getting started .net)
-2. [Example2](#Requirements .net)
-3. [Third Example](#Installation .net)
+2. [Requirements .net](#Requirements .net)
+3. [Installation .net](#Installation .net)
+4. [Write and run your first build script in .net](#Write and run your first build script in .net)
+Write and run your first build script in .net
+# Getting started .net
 
-Getting started .net
-====================
-
-Requirements .net
+## Requirements .net
 -----------------
 
 Build script project where FlubuCore is referenced must target .NET Framework 4.6 or greater. If that is not possible you can use Flubu version 2.64 or less which only requires .NET Framework 4.0.
 
-Installation .net
------------------
+## Installation .net
 
 -   Add new project to solution e.g. BuildScript
 -   Add **FlubuCore.Runner** Reference to project with NuGet. This will add Reference To FlubuCore.dll, Add BuildScript.cs (build script template) to project and it will also add build.exe for running the buildscript.
 
-Write and run your first build script in .net
----------------------------------------------
+## Write and run your first build script in .net
 
 Modify BuildScript.cs with the Following code. Change solution name to yours.
 
