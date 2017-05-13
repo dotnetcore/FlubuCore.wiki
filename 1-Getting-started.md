@@ -81,4 +81,26 @@ Following code adds compile target to flubu commands. Compile target compiles th
             context.Properties.Set(BuildProps.ProductName, "FlubuCoreExample");
         
 
+### Run build script
+
+- Add FlubuCore as Dotnet tool to csproj or xproj(project.json).
+
+csproj:
+
+![csproj.png]
+
+project.json:
+
+![projectjson.png]
+
+- Run dotnet restore. It will restore dotnet-flubu package and add it to dotnet tool commands.
+
+- Run dotnet flubu help. There you will see besided default commands the compile command that we just added.
+
+- Run dotnet flubu compile It will compile your solution.
+
+See examples at [Flubu examples]
+
+  [csproj.png]: https://bitbucket.org/repo/Bnjqgy/images/3977856142-csproj.png
+  [projectjson.png]: https://bitbucket.org/repo/Bnjqgy/images/2485583270-projectjson.png
   [Flubu examples]: https://bitbucket.org/zoroz/flubu.core.examples
