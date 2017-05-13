@@ -3,7 +3,7 @@
    * [Requirements .net](#Requirements.net)
    * [Installation .net](#Installation.net)
    * [Write and run your first build script in .net](#Writeandrunyourfirstbuildscriptin.net)
-   * [Run build script](#Runbuildscript)
+   * [Run build script](#rbs)
 # Getting started .net
 
 ## Requirements.net
@@ -43,7 +43,7 @@ Following code adds compile target to flubu commands. Compile target compiles th
         }
     }
 
-### Run build script
+### Run build script <a name="rbs"></a>
 
 - Open cmd and navigate to buildscript project directory.
 
