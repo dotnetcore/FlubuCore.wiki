@@ -3,7 +3,7 @@
    * [Requirements .net](#Requirements.net)
    * [Installation .net](#Installation.net)
    * [Write and run your first build script in .net](#Writeandrunyourfirstbuildscriptin.net)
-
+   * [Run build script](#Runbuildscript)
 # Getting started .net
 
 ## Requirements.net
