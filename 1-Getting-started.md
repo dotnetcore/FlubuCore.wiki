@@ -18,8 +18,7 @@ Write and run your first build script in .net
 Modify BuildScript.cs with the Following code. Change solution name to yours.
 
 Following code adds compile target to flubu commands. Compile target compiles the solution.
-
-    #!c#
+   
     using FlubuCore.Context;
     using FlubuCore.Scripting;
 
@@ -72,7 +71,6 @@ Add BuildScript.cs file to buildscript projetct and add Following code.
 
 Following code adds compile target to flubu commands. Compile target compiles the solution.
 
-    #!c#
     public class MyBuildScript : DefaultBuildScript
     {
         protected override void ConfigureBuildProperties(IBuildPropertiesContext context)
