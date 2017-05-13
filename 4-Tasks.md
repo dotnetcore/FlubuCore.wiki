@@ -1,3 +1,4 @@
+to    
 Tasks
 =====
 
@@ -18,11 +19,7 @@ See code documentation for detailed task documentation. Some tasks might be miss
 | [UpdateJsonFileTask][RunProgramTask]             | Task updates an JSON file using the specified update commands.                       |
 | [CleanoutputTask][RunProgramTask]                | Task clean all projects outputs in solution.                                         |
 | [CreateAppPoolTask][RunProgramTask]              | Task creates new application pool in iis.                                            |
-| [ControlAppPoolTask][RunProgramTask]             | Task can start/stop application pool.                                                |
-| [DeleteAppPoolTask][RunProgramTask]              | Task deletes specified application pool.                                             |
-| [CreateWebApplicationTask][RunProgramTask]       | Task creates new web application for specified web site in iis.                      |
-| [CreateWebSiteTask][RunProgramTask]              | Task creates new web site in iis.                                                    |
-| [AddWebSiteBindingTask][RunProgramTask]          | Task compiles specified solution.                                                    |
+| [ControlAppPoolTask][RunProgramTask]             | Task can start/stop application pool.     
 
 ### .net core Tasks
 
