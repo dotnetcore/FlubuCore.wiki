@@ -12,9 +12,6 @@ Each build script should inherit from DefaulBuildScript class. Two abstact metho
 
 Empty build script example
 
-    #!c#
-
-
     public class BuildScript : DefaultBuildScript
     {
         protected override void ConfigureBuildProperties(IBuildPropertiesContext context)
@@ -35,7 +32,6 @@ Targets are used to perform specific work in a specific order. A target can for 
 
 Following code will create a new target that will execute a built in task.
 
-    #!c#
     protected override void ConfigureTargets(ITaskContext context)
     {
           context.CreateTarget("Compile")
@@ -58,8 +54,6 @@ Following example executes 2 core tasks in a target. Order of execution is the s
 
 Following example executes some custom code. You can also use built in flubu tasks in custom code as shown in example.
 
-    #!c#
-
      protected override void ConfigureTargets(ITaskContext context)
      {
          context.CreateTarget("Example")
@@ -77,8 +71,6 @@ Following example executes some custom code. You can also use built in flubu tas
 Target can have dependencies on other targets. All dependenies will be executed before target in the specified order.
 
 When targetC is executed target’s will be executed in the following order: TargetB, TargetA, TargetC
-
-    #!c#
 
       var targetA = context.CreateTarget("TargetA");
       var targetB = context.CreateTarget("TargetB");
@@ -103,16 +95,12 @@ Dependencies can be executed asynchrounosly with DependsOnAsync method.
 </ul>
 Following target executes 3 tasks asynchorunusly.
 
-    #!c#
-
      session.CreateTarget("run.tests")
          .AddTaskAsync(x => x.NUnitTaskForNunitV3("TestProjectName1"))
          .AddTaskAsync(x => x.NUnitTaskForNunitV3("TestProjectName1"))
          .AddTaskAsync(x => x.NUnitTaskForNunitV3("TestProjectName3"));
 
 Async and sync methods can also be mixed
-
-    #!c#
 
      session.CreateTarget("async.example")
          .AddTaskAsync(x => x.NUnitTaskForNunitV3("TestProjectName1"))
@@ -136,8 +124,6 @@ You can define various build properties in ConfigureBuildProperties method to sh
 
 Following example show how to share nunit console path across various nunit targets/tasks.
 
-    #!c#
-
         protected override void ConfigureBuildProperties(IBuildPropertiesContext context)
         {
             context.Properties.Set(BuildProps.NUnitConsolePath, @"packages\NUnit.ConsoleRunner.3.6.0\tools\nunit3-console.exe");
@@ -157,7 +143,6 @@ If nunit console path would not be set you would have to set it in each task sep
 
 like so:
 
-    #!c#
        protected override void ConfigureTargets(ITaskContext session)
         {
 
@@ -181,7 +166,6 @@ In the begining of .cs file you have to add following text as comment: \#ass {Pa
 
 like so:
 
-    #!c#
     //#ass .\packages\Newtonsoft.Json.9.0.1\lib\net45\Newtonsoft.Json.dll
     public class BuildScript : DefaultBuildScript
     {
@@ -199,7 +183,6 @@ In the begining of .cs file you have to add following text as comment: *\#ref {F
 
 like so:
 
-    #!c#
     //#ref System.Xml.XmlDocument, System.Xml, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
     public class BuildScript : DefaultBuildScript
     {
@@ -211,8 +194,6 @@ like so:
 
 One way to get fully qualifed assembly name:
 
-    #!c#
-
     var fullQualifedAssemblyName = typeof(XmlDocument).Assembly.FullName;
 
 Adding other cs files to build script
@@ -221,7 +202,6 @@ Adding other cs files to build script
 In the begining of buildscript .cs file you have to add following text as comment: *\#imp {PathToCsFile}.*
 
 like so:
-
 
     //#imp .\BuildHelper.cs
     public class BuildScript : DefaultBuildScript
