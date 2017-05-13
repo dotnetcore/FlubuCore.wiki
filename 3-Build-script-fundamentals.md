@@ -128,3 +128,94 @@ The code above will first execute 2 nunit tasks asynchrounusly and wait for both
 -   TaskExtensions and CoreTaskExtensions methods: Contains various task / core task extensions for even easier writing of build script. See code documentation for more details on task extensions.
 -   SetAsDefault method: When applied to target that target is runned by default if no target is specified when running the script with runner.
 -   SetAsHidden method: When applied to target that target is not shown in help and it can only be run as other target dependecie.
+
+Build properties
+----------------
+
+You can define various build properties in ConfigureBuildProperties method to share them in different tasks and custom code.
+
+Following example show how to share nunit console path across various nunit targets/tasks.
+
+    #!c#
+
+        protected override void ConfigureBuildProperties(IBuildPropertiesContext context)
+        {
+            context.Properties.Set(BuildProps.NUnitConsolePath, @"packages\NUnit.ConsoleRunner.3.6.0\tools\nunit3-console.exe");
+        }
+
+        protected override void ConfigureTargets(ITaskContext session)
+        {
+
+            session.CreateTarget("unit.tests1")
+                .SetDescription("Runs unit tests")
+                .AddTask(x => x.NUnitTaskForNunitV3("FlubuExample.Tests"));
+            session.CreateTarget("unit.tests1")
+                .AddTask(x => x.NUnitTaskForNunitV3("FlubuExample.Tests2"));
+        }
+
+If nunit console path would not be set you would have to set it in each task seperatly.
+
+like so:
+
+    #!c#
+       protected override void ConfigureTargets(ITaskContext session)
+        {
+
+            session.CreateTarget("unit.tests1")
+                .SetDescription("Runs unit tests")
+                .AddTask(x => x.NUnitTaskForNunitV3("FlubuExample.Tests")
+                  .NunitConsolePath(@"packages\NUnit.ConsoleRunner.3.6.0\tools\nunit3-console.exe"));
+            session.CreateTarget("unit.tests1")
+                .AddTask(x => x.NUnitTaskForNunitV3("FlubuExample.Tests2").
+                   NunitConsolePath(@"packages\NUnit.ConsoleRunner.3.6.0\tools\nunit3-console.exe"));
+        }
+
+Referencing other assemblies in build script
+--------------------------------------------
+
+External references can be referenced in two ways:
+
+### By assembly relative or full path
+
+In the begining of .cs file you have to add following text as comment: \#ass {PathToAssembly}.
+
+like so:
+
+    #!c#
+    //#ass .\packages\Newtonsoft.Json.9.0.1\lib\net45\Newtonsoft.Json.dll
+    public class BuildScript : DefaultBuildScript
+    {
+       public void ReferencedAssemlby(ITaskContext context)
+        {
+            JsonConvert.SerializeObject("Example");
+        }
+    }
+
+### Load assembly by assembly full name
+
+System assemblies can be loaded by fully qualifed assemlby name.
+
+In the begining of .cs file you have to add following text as comment: *\#ref {FullyQualifedAsseblyName}.*
+
+like so:
+
+    #!c#
+    //#ref System.Xml.XmlDocument, System.Xml, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+    public class BuildScript : DefaultBuildScript
+    {
+       public void ReferencedAssemlby(ITaskContext context)
+       {
+            XmlDocument xml = new XmlDocument();
+       }
+    }
+
+One way to get fully qualifed assembly name:
+
+    #!c#
+
+    var fullQualifedAssemblyName = typeof(XmlDocument).Assembly.FullName;
+
+Adding other cs files to build script
+-------------------------------------
+
+In the begining of buildscript .cs file you have to add following text as comment: *\#imp {PathToCsFile}.*
