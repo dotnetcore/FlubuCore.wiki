@@ -96,3 +96,35 @@ Tasks can be executed asynchrounously with AddTaskAsync or AddCoreTaskAsync meth
 Custom code can be executed asynchrounosly with DoAsync method.
 
 </li>
+<li>
+Dependencies can be executed asynchrounosly with DependsOnAsync method.
+
+</li>
+</ul>
+Following target executes 3 tasks asynchorunusly.
+
+    #!c#
+
+     session.CreateTarget("run.tests")
+         .AddTaskAsync(x => x.NUnitTaskForNunitV3("TestProjectName1"))
+         .AddTaskAsync(x => x.NUnitTaskForNunitV3("TestProjectName1"))
+         .AddTaskAsync(x => x.NUnitTaskForNunitV3("TestProjectName3"));
+
+Async and sync methods can also be mixed
+
+    #!c#
+
+     session.CreateTarget("async.example")
+         .AddTaskAsync(x => x.NUnitTaskForNunitV3("TestProjectName1"))
+         .AddTaskAsync(x => x.NUnitTaskForNunitV3("TestProjectName1"))
+         .Do(SomeCustomMethod)
+         .DoAsync(SomeCustomAsyncMethod2)
+         .DoAsync(SomeCustomAsyncMethod3);
+
+The code above will first execute 2 nunit tasks asynchrounusly and wait for both tasks to finish. Then it will Execute SomeCustomMethod synchrounosly. After it is Finished Code from SomeCustomAsyncMethod2 and SomeCustomAsyncMethod3 will be executed asynchrounosly.
+
+### Other features
+
+-   TaskExtensions and CoreTaskExtensions methods: Contains various task / core task extensions for even easier writing of build script. See code documentation for more details on task extensions.
+-   SetAsDefault method: When applied to target that target is runned by default if no target is specified when running the script with runner.
+-   SetAsHidden method: When applied to target that target is not shown in help and it can only be run as other target dependecie.
