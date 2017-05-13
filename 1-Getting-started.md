@@ -84,7 +84,7 @@ Following code adds compile target to flubu commands. Compile target compiles th
             context.Properties.Set(BuildProps.ProductName, "FlubuCoreExample");
         
 
-### Run build script
+### Run build script Core
 
 - Add FlubuCore as Dotnet tool to csproj or xproj(project.json).
 
