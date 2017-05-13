@@ -1,4 +1,3 @@
-to    
 Tasks
 =====
 
@@ -6,7 +5,7 @@ See code documentation for detailed task documentation. Some tasks might be miss
 
 ### Tasks
 
-| Task name                                        | description                                                                          |
+|                                                  |                                                                                      |
 |--------------------------------------------------|--------------------------------------------------------------------------------------|
 | [RunProgramTask]                                 | Task runs specified external program                                                 |
 | [CompileSolutionTask][RunProgramTask]            | Task compiles specified solution.                                                    |
@@ -19,8 +18,7 @@ See code documentation for detailed task documentation. Some tasks might be miss
 | [UpdateJsonFileTask][RunProgramTask]             | Task updates an JSON file using the specified update commands.                       |
 | [CleanoutputTask][RunProgramTask]                | Task clean all projects outputs in solution.                                         |
 | [CreateAppPoolTask][RunProgramTask]              | Task creates new application pool in iis.                                            |
-| [ControlAppPoolTask][RunProgramTask]             | Task can start/stop application pool.     
-
+| [ControlAppPoolTask][RunProgramTask]             | Task can start/stop application pool.                                                |
 ### .net core Tasks
 
 |                                               |                                                                                                                                                 |
