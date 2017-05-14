@@ -1,5 +1,3 @@
-Build script fundamentals
-=========================
 
 Build script
 ------------
