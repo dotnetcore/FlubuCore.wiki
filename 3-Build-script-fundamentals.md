@@ -1,6 +1,12 @@
+# Table of Contents
+* [Build script](#Build script)
+* [Targets](#Targets)
+* [Tasks](#Tasks)
+* [Build properties](#Build-properties)
+* [Referencing other assemblies in build script](#Referencing-other-assemblies-in-build-script)
+* [Adding other cs files to build script](#Adding-other-cs-files-to-build-script)
+## Build script
 
-Build script
-------------
 
 Each build script should inherit from DefaulBuildScript class. Two abstact methods from DefaultBuildScript have to be implemented.
 
@@ -21,6 +27,7 @@ Empty build script example
         }
     }
 
+<a name="Targets"></a>
 Targets
 -------
 
@@ -37,6 +44,7 @@ Following code will create a new target that will execute a built in task.
              .AddTask(x => x.CompileSolutionTask());
     }
 
+<a name="Tasks"></a>
 ### Tasks
 
 Tasks are divided in tasks and core tasks. tasks can be executed in .net and .net core projects. Core tasks can only be executed in .net core projects.
@@ -115,8 +123,9 @@ The code above will first execute 2 nunit tasks asynchrounusly and wait for both
 -   SetAsDefault method: When applied to target that target is runned by default if no target is specified when running the script with runner.
 -   SetAsHidden method: When applied to target that target is not shown in help and it can only be run as other target dependecie.
 
-Build properties
-----------------
+<a name="Build-properties"></a>
+## Build properties
+
 
 You can define various build properties in ConfigureBuildProperties method to share them in different tasks and custom code.
 
@@ -153,8 +162,8 @@ like so:
                    NunitConsolePath(@"packages\NUnit.ConsoleRunner.3.6.0\tools\nunit3-console.exe"));
         }
 
-Referencing other assemblies in build script
---------------------------------------------
+<a name="Referencing-other-assemblies-in-build-script"></a>
+## Referencing other assemblies in build script
 
 External references can be referenced in two ways:
 
@@ -194,8 +203,9 @@ One way to get fully qualifed assembly name:
 
     var fullQualifedAssemblyName = typeof(XmlDocument).Assembly.FullName;
 
-Adding other cs files to build script
--------------------------------------
+<a name="Adding-other-cs-files-to-build-script"></a>
+## Adding other cs files to build script
+
 
 In the begining of buildscript .cs file you have to add following text as comment: *\#imp {PathToCsFile}.*
 
