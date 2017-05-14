@@ -4,6 +4,12 @@
    * [Installation .net](#Installation.net)
    * [Write and run your first build script in .net](#write-and-run)
    * [Run build script](#run-build-script)
+* [Getting started .net](#Getting-started-.net-core)
+   * [Requirements .net core](#Requirements-.net-core)
+   * [Installation .net core](#Installation-.net-core)
+   * [Write and run your first build script in .net core](#Write-and-run-your-first-build-script-in-.net-core)
+   * [Run build script Core](#Run-build-script-Core)
+
 # Getting started .net
 
 ## Requirements.net
@@ -55,22 +61,25 @@ Following code adds compile target to flubu commands. Compile target compiles th
 
 See examples at [Flubu examples]
 
-Getting started .net core
-=========================
+<a name="Getting-started-.net-core"></a>
+# Getting started .net core
 
-Requirements .net core
-----------------------
+<a name="Requirements-.net-core"></a>
+## Requirements .net core
+
 
 Build script project where FlubuCore is referenced must target .NETStandard 1.6 or greater.
 
-Installation .net core
-----------------------
+<a name="Installation-.net-core"></a>
+## Installation .net core
+
 
 -   Add new project to solution e.g. BuildScript
 -   Add **dotnet-flubu** Reference to project with NuGet.
 
-Write and run your first build script in .net core
---------------------------------------------------
+<a name="Write-and-run-your-first-build-script-in-.net-core"></a>
+## Write and run your first build script in .net core
+
 
 Add BuildScript.cs file to buildscript projetct and add Following code.
 
@@ -85,7 +94,7 @@ Following code adds compile target to flubu commands. Compile target compiles th
             context.Properties.Set(BuildProps.ProductId, "FlubuCoreExample");
             context.Properties.Set(BuildProps.ProductName, "FlubuCoreExample");
         
-
+<a name="Run-build-script-Core"></a>
 ### Run build script Core
 
 - Add FlubuCore as Dotnet tool to csproj or xproj(project.json).
