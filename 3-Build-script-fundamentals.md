@@ -1,5 +1,5 @@
 # Table of Contents
-* [Build script](#Build script)
+* [Build script](#Build-script)
 * [Targets](#Targets)
 * [Tasks](#Tasks)
 * [Build properties](#Build-properties)
