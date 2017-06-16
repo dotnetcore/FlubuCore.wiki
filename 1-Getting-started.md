@@ -93,7 +93,13 @@ Following code adds compile target to flubu commands. Compile target compiles th
             context.Properties.Set(BuildProps.CompanyCopyright, "Copyright (C) 2010-2016 Flubu");
             context.Properties.Set(BuildProps.ProductId, "FlubuCoreExample");
             context.Properties.Set(BuildProps.ProductName, "FlubuCoreExample");
-        
+        }
+        protected override void ConfigureTargets(ITaskContext session)
+        {
+             var compile = context.CreateTarget("compile")
+               .SetDescription("Compiles the solution.")
+               .AddCoreTask(x => x.Build("FlubuExample.sln"));
+        }
 <a name="Run-build-script-Core"></a>
 ### Run build script Core
 
