@@ -51,7 +51,7 @@ Tasks are divided in tasks and core tasks. tasks can be executed in .net and .ne
 
 Following example executes 2 core tasks in a target. Order of execution is the same as specified in code.
 
-    #!c#
+  
     context.CreateTarget("Build")
         .AddCoreTask(x => x.Restore())
         .AddCoreTask(x => x.Build());
@@ -80,7 +80,7 @@ When targetC is executed target’s will be executed in the following order: Tar
 
       var targetA = context.CreateTarget("TargetA");
       var targetB = context.CreateTarget("TargetB");
-      var targetC = context.CreateTarget("TargetB")
+      var targetC = context.CreateTarget("TargetC")
           .DependsOn(targetB, targetA);
 
 ### Async execution of tasks, customCode and dependencies
