@@ -1,5 +1,9 @@
 Flubu is A C# library for building projects and executing deployment scripts using C# code.
 
+See flubu documentation at the right.
+
+See [[Flubu examples|https://bitbucket.org/zoroz/flubu.core.examples]]
+
 Flubu web api documentation coming soon. Flubu web api can be used for executing scripts through web api. Mainly it is ment for automatic deployment remotely but it can be used for any flubu script execution. It also supports uploading deployment packages. 
 
 [[Release notes|https://github.com/flubu-core/flubu.core/blob/master/FlubuCore.ProjectVersion.txt]]
