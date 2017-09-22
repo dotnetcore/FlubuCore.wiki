@@ -24,6 +24,5 @@ In this getting started tutorial we will:
 - Copy web api deployment package to the server where you want to execute flubu script.
 - Unzip the package.
 - Set web api deployment configuration settings in the unzipped DeploymentConfig.json file. More about specific deployment config settings can be found here:  TODO
-* Deploy web api
-* *  On windows server run deploy.bat
-* *  On linux/mac server run: dotnet restore and after that: dotnet flubu -s=deploymentscript.cs
+- On windows server run deploy.bat
+** On linux/mac server run: dotnet restore and after that: dotnet flubu -s=deploymentscript.cs
