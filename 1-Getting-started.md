@@ -107,7 +107,12 @@ Following code adds compile target to flubu commands. Compile target compiles th
 
 csproj:
 
-![csproj.png]
+`"tools": {
+        "dotnet-flubu": {
+            "version": "1.2.2"           
+            ]
+        }
+    }`
 
 project.json:
 
