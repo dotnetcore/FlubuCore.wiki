@@ -107,9 +107,7 @@ Following code adds compile target to flubu commands. Compile target compiles th
 
 csproj:
 `<ItemGroup>
-
     <DotNetCliToolReference Include="dotnet-flubu" Version="1.4.2" />
-
   </ItemGroup>`
 
 project.json:
