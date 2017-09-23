@@ -106,12 +106,11 @@ Following code adds compile target to flubu commands. Compile target compiles th
 - Add FlubuCore as Dotnet tool to csproj or xproj(project.json).
 
 csproj:
-` 
- <ItemGroup>
+`  <ItemGroup>
 
     <DotNetCliToolReference Include="dotnet-flubu" Version="1.4.2" />
 
-  </ItemGroup>  `
+  </ItemGroup>`
 project.json:
 
 ` 
