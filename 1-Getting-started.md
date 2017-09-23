@@ -4,7 +4,7 @@
    * [Installation .net](#Installation.net)
    * [Write and run your first build script in .net](#write-and-run)
    * [Run build script](#run-build-script)
-* [Getting started .net](#Getting-started-.net-core)
+* [Getting started .net core](#Getting-started-.net-core)
    * [Requirements .net core](#Requirements-.net-core)
    * [Installation .net core](#Installation-.net-core)
    * [Write and run your first build script in .net core](#Write-and-run-your-first-build-script-in-.net-core)
