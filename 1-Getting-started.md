@@ -129,4 +129,4 @@ See examples at [Flubu examples]
 
   [csproj.png]: https://bitbucket.org/repo/Bnjqgy/images/3977856142-csproj.png
   [projectjson.png]: https://bitbucket.org/repo/Bnjqgy/images/2485583270-projectjson.png
-  [Flubu examples]: https://bitbucket.org/zoroz/flubu.core.examples
+  [Flubu examples]: https://github.com/flubu-core/examples
