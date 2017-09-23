@@ -113,7 +113,11 @@ csproj:
 
 project.json:
 
-
+`"tools": {
+        "dotnet-flubu": {
+            "version": "1.2.2"          
+        }
+    }`
 
 - Run dotnet restore. It will restore dotnet-flubu package and add it to dotnet tool commands.
 
