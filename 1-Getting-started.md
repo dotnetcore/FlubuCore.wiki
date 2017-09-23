@@ -107,16 +107,15 @@ Following code adds compile target to flubu commands. Compile target compiles th
 
 csproj:
 
-`"tools": {
+project.json:
+
+`   "tools":
+     {
         "dotnet-flubu": {
             "version": "1.2.2"           
             ]
         }
     }`
-
-project.json:
-
-![projectjson.png]
 
 - Run dotnet restore. It will restore dotnet-flubu package and add it to dotnet tool commands.
 
