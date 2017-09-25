@@ -1,10 +1,11 @@
 # Table of Contents
-* [Requirments](#Build-script)
-* [Getting started](#Targets)
-* [Web api deployment](#Tasks)
-* [Write Deploy script](#Build-properties)
-* [Write build script](#Referencing-other-assemblies-in-build-script)
-* [Adding other cs files to build script](#Adding-other-cs-files-to-build-script)
+* [Requirments](#Requirments)
+* [Getting started](#Getting-Started)
+* [Web api deployment](#Web-api-deployment)
+* [Write deploy script](#Write-deploy-script)
+* [Write build script](#Write-build-script)
+* [Run deploy script](#Run-deploy-script)
+* [Security](#Security)
 
 ## About
 With flubu web api you can execute flubu scripts remotely. Mainly it is ment to automate deployment from your build server to diferent enviroments but it can be used for any other flubu script execution.
@@ -15,18 +16,21 @@ Web Api supports:
 - Uploading (deploy or any other) packages to the server where web api is deployed.
 - Deleting packages from server where web api is deployed.
 - Uploading flubu scripts to the server where web api is deployed.
- 
-## Requirments
+
+<a name="Targets"></a>
+### Requirments
 
 - .net core sdk installed on the server
 
-## Getting started
+<a name="Requirments"></a>
+### Getting started
 In this getting started tutorial we will:
 - Deploy web api to the server.
 - Write deployment script that will deploy mvc example application on the sever.
 - Write build script that will upload deployment package of the example application to the server and execute deployment script that we wrote.
 - Run deployment script through build script.
 
+<a name="Web-api-deployment"></a>
 ### Web api deployment
 - Get web api deploy package from https://github.com/flubu-core/Releases.
 - Copy web api deployment package to the server where you want to execute flubu script.
@@ -41,7 +45,8 @@ In this getting started tutorial we will:
 
 Some actions might need administration rights like starting / stoping the application pool. If that's the case u have to change identity on the application pool where you hosted the web api. Go to Application pools -> Web api app pool -> Advanced settings -> process model -> Identity and change to user which has admin rights.
 
-### Write Deploy script
+<a name="Write-deploy-script"></a>
+### Write deploy script
 Example deploy script can be found [Here](https://github.com/flubu-core/examples/blob/master/DeployScriptExample/BuildScript/DeployScript.cs). If u want to try the example the best way is to just clone the flubu core examples directory.
 
 Example deploy script will
@@ -56,6 +61,7 @@ When you finish writing your deploy script. manually copy it to web api deployed
 
 If needed modify Example DeployScript for your needs.
 
+<a name="Write-build-script"></a>
 ### Write build script
    Example build script can be found here [here](https://github.com/flubu-core/examples/blob/master/DeployScriptExample/BuildScript/BuildScript.cs)
 
@@ -67,6 +73,7 @@ Example build script will
 
 If needed modify Example BuildScript for your needs.
 
+<a name="Run-deploy-script"></a>
 ### Run deploy script
 If u cloned example repository just execute
 
@@ -74,6 +81,7 @@ If u cloned example repository just execute
 
 In real case scenario you would probably deploy from your build server after suucesfull build, after merge to release branch, manually execute the job on build server...  
 
+<a name="Security"></a>
 ### Security 
 As attacker can do alot of damage if it gains access to web api next security measures should be implemented if possible:
 
