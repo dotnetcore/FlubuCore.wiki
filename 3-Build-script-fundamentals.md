@@ -73,6 +73,20 @@ Following example executes some custom code. You can also use built in flubu tas
          context.Tasks().NUnitTaskForNunitV3("project name").Execute(context);
      }
 
+You can also pass arguments to custom code like so
+
+   ` protected override void ConfigureTargets(ITaskContext context)`
+     `{`
+         `context.CreateTarget("Example")`
+             `.Do(CustomCodeExample, "some value", 1);`
+     `}`
+
+     `private static void CustomCodeExample(ITaskContext context, string arg1, int arg2)`
+     `{`
+         `Console.WriteLine("Dummy custom code");`
+         `context.Tasks().NUnitTaskForNunitV3("project name").Execute(context);`
+     `}`
+
 ### Target dependencies
 
 Target can have dependencies on other targets. All dependenies will be executed before target in the specified order.
