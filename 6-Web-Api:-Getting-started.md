@@ -60,7 +60,7 @@ If needed modify Example DeployScript for your needs.
 
 <a name="Write-build-script"></a>
 ### Write build script
-   Example build script can be found here [here](https://github.com/flubu-core/examples/blob/master/DeployScriptExample/BuildScript/BuildScript.cs)
+   Example build script can be found [here](https://github.com/flubu-core/examples/blob/master/DeployScriptExample/BuildScript/BuildScript.cs)
 
 Example build script will
  - Get the authentication token
