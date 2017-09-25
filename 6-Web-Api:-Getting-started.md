@@ -1,3 +1,10 @@
+# Table of Contents
+* [Requirments](#Build-script)
+* [Getting started](#Targets)
+* [Web api deployment](#Tasks)
+* [Write Deploy script](#Build-properties)
+* [Write build script](#Referencing-other-assemblies-in-build-script)
+* [Adding other cs files to build script](#Adding-other-cs-files-to-build-script)
 
 ## About
 With flubu web api you can execute flubu scripts remotely. Mainly it is ment to automate deployment from your build server to diferent enviroments but it can be used for any other flubu script execution.
@@ -60,10 +67,12 @@ Example build script will
 
 If needed modify Example BuildScript for your needs.
 
-### Run deploy script through web api
+### Run deploy script
 If u cloned example repository just execute
 
  `dotnet restore buildscript.csproj ` and `dotnet flubu deploy -s=buildscript\buildscript.cs` in cmd from DeployScriptExample folder
+
+In real case scenario you would probably deploy from your build server after suucesfull build, after merge to release branch, manually execute the job on build server...  
 
 ### Security 
 As attacker can do alot of damage if it gains access to web api next security measures should be implemented if possible:
