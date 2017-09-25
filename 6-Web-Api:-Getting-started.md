@@ -1,6 +1,5 @@
 # Table of Contents
 * [Requirments](#Requirments)
-* [Getting started](#Getting-started)
 * [Web api deployment](#Web-api-deployment)
 * [Write deploy script](#Write-deploy-script)
 * [Write build script](#Write-build-script)
