@@ -18,6 +18,7 @@ In this getting started tutorial we will:
 - Deploy web api to the server.
 - Write deployment script that will deploy mvc example application on the sever.
 - Write build script that will upload deployment package of the example application to the server and execute deployment script that we wrote.
+- Run deployment script through build script.
 
 ### Web api deployment
 - Get web api deploy package from https://github.com/flubu-core/Releases.
@@ -32,3 +33,43 @@ In this getting started tutorial we will:
  How to deploy asp .net core application see: https://docs.microsoft.com/en-us/aspnet/core/publishing/iis?tabs=aspnetcore2x
 
 Some actions might need administration rights like starting / stoping the application pool. If that's the case u have to change identity on the application pool where you hosted the web api. Go to Application pools -> Web api app pool -> Advanced settings -> process model -> Identity and change to user which has admin rights.
+
+### Write Deploy script
+Example deploy script can be found [Here](https://github.com/flubu-core/examples/blob/master/DeployScriptExample/BuildScript/DeployScript.cs). If u want to try the example the best way is to just clone the flubu core examples directory.
+
+Example deploy script will
+ - Create iis application pool if it doesnt exists
+ - Stop the application pool
+ - Unzip package from /packages directory(which will be uploaded to web api with build script)
+ - Copy unziped application to new folder where it is/will be hosted.
+ - Create web site on iis for example web application
+ - Start the application pool
+
+When you finish writing your deploy script. manually copy it to web api deployed location /scripts folder. Web api can also upload scripts but it is disabled by default for obvious security reason. It should stay disabled in most cases.
+
+If needed modify Example DeployScript for your needs.
+
+### Write build script
+   Example build script can be found here [here](https://github.com/flubu-core/examples/blob/master/DeployScriptExample/BuildScript/BuildScript.cs)
+
+Example build script will
+ - Get the authentication token
+ - Delete old packages from /packages folder on web api.
+ - Upload package to web api /packages folder
+ - Execute Deployment script in /scripts folder that we manually uploaded
+
+If needed modify Example BuildScript for your needs.
+
+### Run deploy script through web api
+If u cloned example repository just execute `dotnet restore buildscript.csproj ` and `dotnet flubu deploy -s=buildscript\buildscript.cs` in cmd from DeployScriptExample folder
+
+### Security 
+As attacker can do alot of damage if it gains access to web api so next security measures should be implemented if possible:
+
+* Flubu web api should not be publicly accessible.
+* Always host web api on https
+* Restrict access by ip(config) 
+* Restrict access by time frame(config). This security measure should be taken if you deploy your application always at same time e.g 11pm. Then time frame when api can be accessed shold be set for example from 11pm to 11.15pm
+* Use very strong password(web api user creation).
+* Do not disable feature "Restrict access on failed login"(config)
+* Enable email notifications when GetToken/Script is executed on api(config) 
