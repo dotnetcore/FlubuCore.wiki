@@ -17,18 +17,16 @@ Web Api supports:
 - Deleting packages from server where web api is deployed.
 - Uploading flubu scripts to the server where web api is deployed.
 
-<a name="Requirments"></a>
-### Requirments
-
-- .net core sdk installed on the server
-
-<a name="Getting-started"></a>
-### Getting started
 In this getting started tutorial we will:
 - Deploy web api to the server.
 - Write deployment script that will deploy mvc example application on the sever.
 - Write build script that will upload deployment package of the example application to the server and execute deployment script that we wrote.
 - Run deployment script through build script.
+
+<a name="Requirments"></a>
+### Requirments
+
+- .net core sdk installed on the server
 
 <a name="Web-api-deployment"></a>
 ### Web api deployment
