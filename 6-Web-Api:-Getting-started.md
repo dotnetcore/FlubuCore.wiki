@@ -1,6 +1,6 @@
 
 ## About
-With flubu web api you can execute flubu scripts remotely. Mainly it is ment to automate deployment from your build server to test/production enviroment but it can be used for any other flubu script execution.
+With flubu web api you can execute flubu scripts remotely. Mainly it is ment to automate deployment from your build server to diferent enviroments but it can be used for any other flubu script execution.
 
 Web Api supports:
 
