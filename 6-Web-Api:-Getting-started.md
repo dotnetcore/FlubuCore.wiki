@@ -66,7 +66,7 @@ If u cloned example repository just execute
  `dotnet restore buildscript.csproj ` and `dotnet flubu deploy -s=buildscript\buildscript.cs` in cmd from DeployScriptExample folder
 
 ### Security 
-As attacker can do alot of damage if it gains access to web api so next security measures should be implemented if possible:
+As attacker can do alot of damage if it gains access to web api next security measures should be implemented if possible:
 
 * Flubu web api should not be publicly accessible.
 * Always host web api on https
