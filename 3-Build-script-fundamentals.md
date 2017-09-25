@@ -57,6 +57,10 @@ Following example executes 2 core tasks in a target. Order of execution is the s
         .AddCoreTask(x => x.Restore())
         .AddCoreTask(x => x.Build());
 
+All Tasks also have following methods
+- .Retry(5, 1000) - Retry mechanism
+- .DoNotFailOnError() - script does not fail in case of exception
+- .NoLog() - Nothing is logged if applied.
 ### Custom code
 
 Following example executes some custom code. You can also use built in flubu tasks in custom code as shown in example.
