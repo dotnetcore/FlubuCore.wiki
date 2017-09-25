@@ -17,12 +17,12 @@ Web Api supports:
 - Deleting packages from server where web api is deployed.
 - Uploading flubu scripts to the server where web api is deployed.
 
-<a name="Targets"></a>
+<a name="Requirments"></a>
 ### Requirments
 
 - .net core sdk installed on the server
 
-<a name="Requirments"></a>
+<a name="Getting-started"></a>
 ### Getting started
 In this getting started tutorial we will:
 - Deploy web api to the server.
