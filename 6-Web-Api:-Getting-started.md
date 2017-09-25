@@ -61,7 +61,9 @@ Example build script will
 If needed modify Example BuildScript for your needs.
 
 ### Run deploy script through web api
-If u cloned example repository just execute `dotnet restore buildscript.csproj ` and `dotnet flubu deploy -s=buildscript\buildscript.cs` in cmd from DeployScriptExample folder
+If u cloned example repository just execute
+
+ `dotnet restore buildscript.csproj ` and `dotnet flubu deploy -s=buildscript\buildscript.cs` in cmd from DeployScriptExample folder
 
 ### Security 
 As attacker can do alot of damage if it gains access to web api so next security measures should be implemented if possible:
