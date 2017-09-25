@@ -3,6 +3,7 @@
 * [Targets](#Targets)
 * [Tasks](#Tasks)
 * [Build properties](#Build-properties)
+* [Script arguments](Script-arguments)
 * [Referencing other assemblies in build script](#Referencing-other-assemblies-in-build-script)
 * [Adding other cs files to build script](#Adding-other-cs-files-to-build-script)
 ## Build script
@@ -161,6 +162,21 @@ like so:
                 .AddTask(x => x.NUnitTaskForNunitV3("FlubuExample.Tests2").
                    NunitConsolePath(@"packages\NUnit.ConsoleRunner.3.6.0\tools\nunit3-console.exe"));
         }
+
+<a name="Script-arguments"></a>
+## Script arguments
+
+You can pass arguments to script from flubu runner or flubu cli tool like so:
+`
+        var solutionFileName = session.ScriptArgs["solution"];
+        var compile = session.CreateTarget("compile")
+            .AddTask(x => x.CompileSolutionTask(solutionFileName, "Release"))`
+
+Then execute build script like so
+
+build.exe compile -solution=someSolution.sln
+
+dotnet flubu compile -solution=someSolution.sln
 
 <a name="Referencing-other-assemblies-in-build-script"></a>
 ## Referencing other assemblies in build script
