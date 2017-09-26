@@ -72,7 +72,7 @@ If needed modify Example BuildScript for your needs.
 
 <a name="Run-deploy-script"></a>
 ### Run deploy script
-If u cloned example repository just execute
+If u cloned example repository just execute at the root foolder:
 
  `dotnet restore buildscript.csproj ` and `dotnet flubu deploy -s=buildscript\buildscript.cs` in cmd from DeployScriptExample folder
 
