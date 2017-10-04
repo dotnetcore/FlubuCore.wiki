@@ -62,9 +62,9 @@ Following example executes 2 core tasks in a target. Order of execution is the s
         .AddCoreTask(x => x.Build());
 
 All Tasks also have following methods
-- .Retry(5, 1000) - Retry mechanism
-- .DoNotFailOnError() - script does not fail in case of exception
-- .NoLog() - Nothing is logged if applied.
+- `.Retry(5, 1000)` - Retry mechanism
+- `.DoNotFailOnError()` - script does not fail in case of exception
+- `.NoLog()` - Nothing is logged if applied.
 
 <a name="Custom-code"></a>
 ### Custom code / tasks
