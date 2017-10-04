@@ -1,6 +1,6 @@
 # Table of Contents
 * [Build script](#Build-script)
-* [Targets](#Targets)
+** [Targets](#Targets)
 * [Tasks](#Tasks)
 * [Build properties](#Build-properties)
 * [Script arguments](Script-arguments)
