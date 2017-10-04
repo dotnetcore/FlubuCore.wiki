@@ -2,6 +2,10 @@
 * [Build script](#Build-script)
 * [Targets](#Targets)
 * * [Tasks](#Tasks)
+* * [Custom code / tasks](#Custom-code)
+* * [Target dependencies](Target-dependencies)
+* * [Async execution of tasks, customCode and dependencies](Async-execution)
+* * [Other features](Other-features)
 * [Build properties](#Build-properties)
 * [Script arguments](Script-arguments)
 * [Referencing other assemblies in build script](#Referencing-other-assemblies-in-build-script)
@@ -61,7 +65,7 @@ All Tasks also have following methods
 - .Retry(5, 1000) - Retry mechanism
 - .DoNotFailOnError() - script does not fail in case of exception
 - .NoLog() - Nothing is logged if applied.
-### Custom code
+### Custom code / tasks
 
 Following example executes some custom code. You can also use built in flubu tasks in custom code as shown in example.
 
