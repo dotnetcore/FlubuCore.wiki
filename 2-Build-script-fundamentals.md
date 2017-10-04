@@ -1,7 +1,7 @@
 # Table of Contents
 * [Build script](#Build-script)
 * [Targets](#Targets)
-* * [Build in Tasks](#Tasks)
+* * [Built in Tasks](#Tasks)
 * * [Custom code(custom tasks)](#Custom-code)
 * * [Target dependencies](Target-dependencies)
 * * [Async execution of tasks, customCode and dependencies](Async-execution)
