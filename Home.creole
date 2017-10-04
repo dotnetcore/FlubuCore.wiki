@@ -4,7 +4,7 @@ See flubu documentation at the right.
 
 # Getting started - how to get started with flubu in .net and .net core. Write your first build script and execute it.
 # Build script fundamentals - Everyone should read this as it contains list of features that flubu has to offer and how to use them. You can also see almost all features in action in [[Flubu examples|https://bitbucket.org/zoroz/flubu.core.examples]]
-# Build runner - How to execute flubu scripts in depth desciption
+# Build runner - How to execute flubu scripts in depth desciption.
 # Tasks - List of built in tasks that flubu has to offer.
 # Flubu examples - Build script and deploy script examples for .net and .net core.
 # Web Api Getting started - Flubu web api can be used for executing scripts through web api. Mainly web api  is ment for automatic deployment remotely but it can be used for any flubu script execution. See web api documentation at the right. 
