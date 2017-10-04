@@ -65,6 +65,8 @@ All Tasks also have following methods
 - .Retry(5, 1000) - Retry mechanism
 - .DoNotFailOnError() - script does not fail in case of exception
 - .NoLog() - Nothing is logged if applied.
+
+<a name="Custom-code"></a>
 ### Custom code / tasks
 
 Following example executes some custom code. You can also use built in flubu tasks in custom code as shown in example.
@@ -96,6 +98,7 @@ You can also pass arguments to custom code like so:
          context.Tasks().NUnitTaskForNunitV3("project name").Execute(context);
      }
 
+<a name="Target-dependencies"></a>
 ### Target dependencies
 
 Target can have dependencies on other targets. All dependenies will be executed before target in the specified order.
@@ -107,6 +110,7 @@ When targetC is executed target’s will be executed in the following order: Tar
       var targetC = context.CreateTarget("TargetC")
           .DependsOn(targetB, targetA);
 
+<a name="Async-execution"></a>
 ### Async execution of tasks, customCode and dependencies
 
 <ul>
@@ -141,6 +145,7 @@ Async and sync methods can also be mixed
 
 The code above will first execute 2 nunit tasks asynchrounusly and wait for both tasks to finish. Then it will Execute SomeCustomMethod synchrounosly. After it is Finished Code from SomeCustomAsyncMethod2 and SomeCustomAsyncMethod3 will be executed asynchrounosly.
 
+<a name="Other-features"></a>
 ### Other features
 
 -   TaskExtensions and CoreTaskExtensions methods: Contains various task / core task extensions for even easier writing of build script. See code documentation for more details on task extensions.
