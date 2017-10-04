@@ -1,7 +1,7 @@
 # Table of Contents
 * [Build script](#Build-script)
 * [Targets](#Targets)
-*     [Tasks](#Tasks)
+* * [Tasks](#Tasks)
 * [Build properties](#Build-properties)
 * [Script arguments](Script-arguments)
 * [Referencing other assemblies in build script](#Referencing-other-assemblies-in-build-script)
