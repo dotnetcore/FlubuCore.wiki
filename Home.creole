@@ -11,6 +11,8 @@ See flubu documentation at the right.
 
 [[Release notes|https://github.com/flubu-core/flubu.core/blob/master/FlubuCore.ProjectVersion.txt]]
 
+== Flubu main features / advantages ==
+
 = Donations =
 Please support the project and donate with PayPal
 
