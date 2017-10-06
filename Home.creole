@@ -9,7 +9,7 @@ See flubu documentation at the right.
 # Build runner - How to user flubu runner in .net  and dotnet-cli tool in .net core.
 # Tasks - List of built in tasks that flubu has to offer.
 # Flubu examples - Build script and deploy script examples for .net and .net core.
-# Web Api Getting started - Flubu web api can be used for executing scripts through web api. Mainly web api  is ment for automatic deployment remotely but it can be used for any flubu script execution. See web api documentation at the right. 
+# Web Api Getting started - Flubu web api can be used for executing scripts through web api. Mainly web api  is ment for automatic deployment remotely but it can be used for any flubu script execution. 
 
 == Flubu main features / advantages ==
 
