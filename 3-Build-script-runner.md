@@ -16,7 +16,7 @@ Usage
 
 ### Commands
 
--?|-h|–help | Diplays flubu help
+-?|-h|–help | Displays flubu help
 
 -s|–script &lt;SCRIPT\_PATH&gt; | Path to build script .cs file. You dont need to specify path if build script is at default location with default name. Default locations are listed bellow.
 
