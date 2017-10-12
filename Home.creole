@@ -10,7 +10,10 @@ See flubu documentation at the right.
 # Tasks - List of built-in tasks that flubu has to offer.
 # Flubu examples - Build script and deploy script examples for .net and .net core.
 # Web Api Getting started - Flubu web api can be used for executing scripts through web api. Mainly web api  is ment for automatic deployment remotely but it can be used for any flubu script execution. 
+==Important notes==
 
+* Dotnet-flubu(.net core runner) 1.64 and greater needs .net core 2.0 sdk installed and .net core sdk 2.0 or greater have to be used by project. If that's not possible use dotnet-flubu 1.63 or lesser version. If u will use higher version u will get error: Package dotnet-flubu 1.x.x is not compatible with netcoreapp1.0 (.NETCoreApp,Version=v1.0).
+* Xproj projects are supported until FlubuCore 1.2.2
 == Flubu main features / advantages ==
 
 * Net Core support (works also on linux and macOS)
