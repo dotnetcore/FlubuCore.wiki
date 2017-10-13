@@ -69,7 +69,6 @@ See examples at [Flubu examples]
 
 
 Build script project where FlubuCore is referenced must target .NETStandard 1.6 or greater.
-.Net core sdk 2.0 or greater must be installed
 
 <a name="Installation-.net-core"></a>
 ## Installation .net core
