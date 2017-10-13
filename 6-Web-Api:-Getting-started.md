@@ -20,7 +20,7 @@ In this getting started tutorial we will:
 - Deploy web api to the server.
 - Write deployment script that will deploy mvc example application on the sever.
 - Write build script that will upload deployment package of the example application to the server and execute deployment script that we wrote.
-- Run deployment script through build script.
+- Run deployment script through build script remotely.
 
 <a name="Requirments"></a>
 ### Requirments
