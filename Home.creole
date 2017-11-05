@@ -1,6 +1,6 @@
 Flubu is A C# library for building projects and executing deployment scripts using C# code.
  
-If u like flubu don't forget to give it a star and up vote on [[Stackoverflow-BuildTools?|https://stackoverflow.com/questions/40890522/choice-for-build-tool-msbuild-nant-or-something-else/46776658#46776658]] so that the community get's bigger.
+If u like flubu don't forget to give it a star and up vote on [[Stackoverflow-BuildTools|https://stackoverflow.com/questions/40890522/choice-for-build-tool-msbuild-nant-or-something-else/46776658#46776658]] so that the community get's bigger.
 
 
 
