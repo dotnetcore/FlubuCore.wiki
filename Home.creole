@@ -2,7 +2,7 @@ Flubu is A C# library for building projects and executing deployment scripts usi
  
 If u like flubu don't forget to give it a star and up vote on [[Stackoverflow|https://stackoverflow.com/questions/40890522/choice-for-build-tool-msbuild-nant-or-something-else/46776658#46776658]] so that the community get's bigger.
 
-[[Release notes|https://github.com/flubu-core/flubu.core/blob/master/FlubuCore.ProjectVersion.txt]]
+
 
 See flubu documentation at the right.
 
@@ -21,6 +21,8 @@ See flubu documentation at the right.
 * You can write your own custom tasks or easily run external programs in script.
 * Reference any .net library or c# code in buildscript
 * Web api is available for flubu. Useful for automated deployments remotely
+
+[[Release notes|https://github.com/flubu-core/flubu.core/blob/master/FlubuCore.ProjectVersion.txt]]
 
 = Donations =
 Please support the project and donate with PayPal
