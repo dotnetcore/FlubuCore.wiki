@@ -1,0 +1,1 @@
+[![BuildStatus](http://lucidlynx.comtrade.com:8080/buildStatus/icon?job=FlubuCore&.png)](http://lucidlynx.comtrade.com:8080/job/FlubuCore/)
