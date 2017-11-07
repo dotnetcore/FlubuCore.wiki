@@ -17,6 +17,7 @@ See flubu documentation at the right.
 
 * Net Core support (works also on linux and macOS)
 * Easy to learn because you write build script entirely in C#.
+* Visual studio intelisense
 * Quite a lot of built in tasks (compile, running tests, managing iis, creating deploy package, publishing nuget packages...)
 * You can write your own custom tasks or easily run external programs in script.
 * Reference any .net library or c# code in buildscript
