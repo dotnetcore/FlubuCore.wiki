@@ -1,5 +1,5 @@
 # Table of Contents
-* [Requirments](#Requirments)
+* [Requirements](#requirements)
 * [Web api deployment](#Web-api-deployment)
 * [Write deploy script](#Write-deploy-script)
 * [Write build script](#Write-build-script)
@@ -22,8 +22,8 @@ In this getting started tutorial we will:
 - Write build script that will upload deployment package of the example application to the server and execute deployment script that we wrote.
 - Run deployment script through build script remotely.
 
-<a name="Requirments"></a>
-### Requirments
+<a name="requirements"></a>
+### Requirements
 
 - .net core sdk installed on the server
 
