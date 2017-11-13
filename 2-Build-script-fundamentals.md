@@ -5,9 +5,9 @@
   * [Custom code(custom tasks)](#Custom-code)
   * [Target dependencies](Target-dependencies)
   * [Async execution of tasks, customCode and dependencies](Async-execution)
-  * [Other features](Other-features)
+  * [Other features](#Other-features)
 * [Build properties](#Build-properties)
-* [Script arguments](Script-arguments)
+* [Script arguments](#Script-arguments)
 * [Referencing other assemblies in build script](#Referencing-other-assemblies-in-build-script)
 * [Adding other cs files to build script](#Adding-other-cs-files-to-build-script)
 ## Build script
