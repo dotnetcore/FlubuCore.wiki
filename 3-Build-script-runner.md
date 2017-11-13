@@ -14,6 +14,12 @@ Usage
 
 .net usage: build.exe {TargetToExecute} {Command arguments}
 
+#### Multiple target execution
+
+.net core usage: dotnet flubu {TargetToExecute} {TargetToExecute2} {TargetToExecute3...} {Command arguments}
+
+.net usage: build.exe {TargetToExecute} {TargetToExecute2} {TargetToExecute3...}{Command arguments}
+
 ### Commands
 
 -?|-h|–help | Displays flubu help
