@@ -200,11 +200,11 @@ like so:
 
 Available predefined build properties:
 
-*OsPlatform
-*PathToDotnetExecutable
-*UserProfileFolder
-*OutputDir 
-*ProductRootDir
+* OsPlatform
+* PathToDotnetExecutable
+* UserProfileFolder
+* OutputDir 
+* ProductRootDir
 
 All of them can be overriden.
 
