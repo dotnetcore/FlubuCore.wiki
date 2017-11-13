@@ -7,6 +7,7 @@
   * [Async execution of tasks, customCode and dependencies](Async-execution)
   * [Other features](#Other-features)
 * [Build properties](#Build-properties)
+  * [Predefined build properties](#Predefined-build-properties)
 * [Script arguments](#Script-arguments)
 * [Referencing other assemblies in build script](#Referencing-other-assemblies-in-build-script)
 * [Adding other cs files to build script](#Adding-other-cs-files-to-build-script)
@@ -190,6 +191,8 @@ like so:
                 .AddTask(x => x.NUnitTaskForNunitV3("FlubuExample.Tests2").
                    NunitConsolePath(@"packages\NUnit.ConsoleRunner.3.6.0\tools\nunit3-console.exe"));
         }
+
+<a name="Predefined-build-properties"></a>
 ### Predefined build properties
  Some build properties are already defined. You can access them through interface:
   
