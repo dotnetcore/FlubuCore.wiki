@@ -190,6 +190,11 @@ like so:
                 .AddTask(x => x.NUnitTaskForNunitV3("FlubuExample.Tests2").
                    NunitConsolePath(@"packages\NUnit.ConsoleRunner.3.6.0\tools\nunit3-console.exe"));
         }
+### Predefined build properties
+ Some build properties are already defined. You can access them through interface:
+  
+` context.Properties.Get(PredefinedBuildProperties.OsPlatform)`
+
 
 <a name="Script-arguments"></a>
 ## Script arguments
