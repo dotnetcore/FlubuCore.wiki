@@ -196,8 +196,17 @@ like so:
 ### Predefined build properties
  Some build properties are already defined. You can access them through interface:
   
-` context.Properties.Get(PredefinedBuildProperties.OsPlatform)`
+` context.Properties.Get(PredefinedBuildProperties.OsPlatform);`
 
+Available predefined build properties:
+
+*     OsPlatform
+*     PathToDotnetExecutable
+*     UserProfileFolder
+*     OutputDir 
+*     ProductRootDir
+
+All of them can be overriden.
 
 <a name="Script-arguments"></a>
 ## Script arguments
