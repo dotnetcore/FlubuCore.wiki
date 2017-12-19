@@ -20,7 +20,7 @@ Build script project where FlubuCore is referenced must target .NET Framework 4.
 ## Installation .net
 
 -   Add new project to solution e.g. BuildScript
--   Add **FlubuCore.Runner** Reference to project with NuGet. This will add Reference To FlubuCore.dll, Add BuildScript.cs (build script template) to project and it will also add build.exe for running the buildscript.
+-   Add **FlubuCore.Runner** Reference to project with NuGet. This will add Reference To FlubuCore.dll, add BuildScript.cs (build script template) to project and it will also add build.exe for running the buildscript.
 
 <a name="write-and-run"></a>
 ## Write and run your first build script in .net 
