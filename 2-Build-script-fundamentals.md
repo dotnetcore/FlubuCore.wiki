@@ -66,7 +66,8 @@ All Tasks also have following methods
 - `.Retry(5, 1000)` - Retry mechanism
 - `.DoNotFailOnError()` - script does not fail in case of exception.
 - `.NoLog()` - Nothing is logged by flubu runner if applied.
-- ``
+- `.SetDescription()` - Overrides the default help description of the task.
+- '.ForMember()' - pass through script argument to method or property.
 <a name="Custom-code"></a>
 ### Custom code / tasks
 
