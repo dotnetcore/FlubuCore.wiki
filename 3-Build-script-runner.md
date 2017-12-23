@@ -30,7 +30,7 @@ Usage
  
 --debug |  Displays exception stack trace
 
-###Targets and target specific help
+### Targets and target specific help
 
 List all targets:
 build.exe help
