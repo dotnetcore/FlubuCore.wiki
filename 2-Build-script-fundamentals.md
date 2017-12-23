@@ -64,9 +64,9 @@ Following example executes 2 core tasks in a target. Order of execution is the s
 
 All Tasks also have following methods
 - `.Retry(5, 1000)` - Retry mechanism
-- `.DoNotFailOnError()` - script does not fail in case of exception
-- `.NoLog()` - Nothing is logged if applied.
-
+- `.DoNotFailOnError()` - script does not fail in case of exception.
+- `.NoLog()` - Nothing is logged by flubu runner if applied.
+- ``
 <a name="Custom-code"></a>
 ### Custom code / tasks
 
@@ -152,6 +152,7 @@ The code above will first execute 2 nunit tasks asynchrounusly and wait for both
 -   TaskExtensions and CoreTaskExtensions methods: Contains various task / core task extensions for even easier writing of build script. See code documentation for more details on task extensions.
 -   SetAsDefault method: When applied to target that target is runned by default if no target is specified when running the script with runner.
 -   SetAsHidden method: When applied to target that target is not shown in help and it can only be run as other target dependecie.
+- GetEnviromentVariable: Get's the enviroment variable.
 
 <a name="Build-properties"></a>
 ## Build properties
