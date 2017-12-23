@@ -215,25 +215,25 @@ All of them can be overriden.
 
 You can pass arguments to script from flubu runner or flubu cli tool like so:
 
-        `context.CreateTarget("compile")
-            .AddTask(x => x.CompileSolutionTask()
-                            .ForMember(y => y.SolutionFileName("defaultValue.sln"), "-solution", "The solution to build."));`
-
-* First parameter is the method or property script argument will be passed through. values passed to method are default values if argument is not specified when running the build script.
-* Second parameter is the argument key
-* Third optional parameter is help that it will be displayed in Target help.
-
+   `var solutionFileName = session.ScriptArgs["solution"];`
+        `var compile = session.CreateTarget("compile")`
+            `.AddTask(x => x.CompileSolutionTask(solutionFileName, "Release"))`
+       
 Then execute build script like so
 
 `build.exe compile -solution=someSolution.sln`
 
 `dotnet flubu compile -solution=someSolution.sln`
 
-Alternative way to pass argument to script from flubu runner is like so:
+There is alternative more sophisticated way to pass argument to script from flubu runner:
+ `context.CreateTarget("compile")
+            .AddTask(x => x.CompileSolutionTask()
+                            .ForMember(y => y.SolutionFileName("defaultValue.sln"), "-solution", "The solution to build."));`
 
-        `var solutionFileName = session.ScriptArgs["solution"];`
-        `var compile = session.CreateTarget("compile")`
-            `.AddTask(x => x.CompileSolutionTask(solutionFileName, "Release"))`
+* First parameter is the method or property script argument will be passed through. values passed to method are default values if argument is not specified when running the build script.
+* Second parameter is the argument key
+* Third optional parameter is help that it will be displayed in Target help. If parameter is not set then default generated help will be displayed.
+     
 and 
 
 <a name="Referencing-other-assemblies-in-build-script"></a>
