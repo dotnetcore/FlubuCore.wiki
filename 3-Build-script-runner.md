@@ -30,19 +30,19 @@ Usage
 
 ### Targets and target specific help
 
-List all targets:
+List all available targets:
 
 `build.exe help`
 
 `dotnet flubu help`
 
-Target specific help.:
+Target specific help:
 
 `build.exe {TargetName} help`
 
 `dotnet flubu {TargetName} help`
 
-It displays all tasks with description that will be executed. It also displays which argument can be passed through to target with argument description. 
+It displays all tasks with description that will be executed by target. It also displays which argument(with description) can be passed through to specific task in target. 
 
 ### Examples
 
