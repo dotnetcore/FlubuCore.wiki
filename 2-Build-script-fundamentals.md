@@ -170,7 +170,6 @@ Following example show how to share nunit console path across various nunit targ
 
         protected override void ConfigureTargets(ITaskContext session)
         {
-
             session.CreateTarget("unit.tests1")
                 .SetDescription("Runs unit tests")
                 .AddTask(x => x.NUnitTaskForNunitV3("FlubuExample.Tests"));
@@ -184,7 +183,6 @@ like so:
 
        protected override void ConfigureTargets(ITaskContext session)
         {
-
             session.CreateTarget("unit.tests1")
                 .SetDescription("Runs unit tests")
                 .AddTask(x => x.NUnitTaskForNunitV3("FlubuExample.Tests")
@@ -215,9 +213,10 @@ All of them can be overriden.
 
 You can pass arguments to script from flubu runner or flubu cli tool like so:
 
-`   var solutionFileName = session.ScriptArgs["solution"];`
-        `var compile = session.CreateTarget("compile")`
-            `.AddTask(x => x.CompileSolutionTask(solutionFileName, "Release"))`
+
+`var solutionFileName = session.ScriptArgs["solution"];
+        var compile = session.CreateTarget("compile")
+            .AddTask(x => x.CompileSolutionTask(solutionFileName, "Release"))`
        
 Then execute build script like so
 
