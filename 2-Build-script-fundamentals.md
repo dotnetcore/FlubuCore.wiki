@@ -214,7 +214,7 @@ All of them can be overriden.
 You can pass arguments to script from flubu runner or flubu cli tool like so:
 
 
-`var solutionFileName = session.ScriptArgs["solution"];
+`       var solutionFileName = session.ScriptArgs["solution"];
         var compile = session.CreateTarget("compile")
             .AddTask(x => x.CompileSolutionTask(solutionFileName, "Release"))`
        
