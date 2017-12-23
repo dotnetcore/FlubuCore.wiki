@@ -227,8 +227,11 @@ Then execute build script like so
 
 There is an alternative more sophisticated way to pass argument to script from flubu runner:
 ` context.CreateTarget("compile")`
+
             `.AddTask(x => x.CompileSolutionTask()`
+
                             `.ForMember(y => y.SolutionFileName("defaultValue.sln"), "-solution", "The solution to build."));`
+
 
 * First parameter is the method or property script argument will be passed through. values passed to method are default values if argument is not specified when running the build script.
 * Second parameter is the argument key
