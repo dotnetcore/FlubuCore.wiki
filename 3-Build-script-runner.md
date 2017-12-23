@@ -32,25 +32,25 @@ Usage
 
 List all targets:
 
-build.exe help
+`build.exe help`
 
-dotnet flubu help
+`dotnet flubu help`
 
 Target specific help.:
 
-build.exe {TargetName} help
+`build.exe {TargetName} help`
 
-dotnet flubu {TargetName} help
+`dotnet flubu {TargetName} help`
 
 It displays all tasks with description that will be executed. It also displays which argument can be passed through to target with argument description. 
 
 ### Examples
 
-build.exe compile -s=Scripts\\MyBuildscript.cs
+`build.exe compile -s=Scripts\\MyBuildscript.cs`
 
-dotnet flubu compile -s=Scripts\\MyBuildscript.cs
+`dotnet flubu compile -s=Scripts\\MyBuildscript.cs`
 
-dotnet flubu --help
+`dotnet flubu --help`
 
 ### Default build script locations
 
