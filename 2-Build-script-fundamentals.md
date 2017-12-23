@@ -224,7 +224,7 @@ Then execute build script like so
 
 `dotnet flubu compile -solution=someSolution.sln`
 
-There is alternative more sophisticated way to pass argument to script from flubu runner:
+There is an alternative more sophisticated way to pass argument to script from flubu runner:
 ` context.CreateTarget("compile")`
             `.AddTask(x => x.CompileSolutionTask()`
                             `.ForMember(y => y.SolutionFileName("defaultValue.sln"), "-solution", "The solution to build."));`
