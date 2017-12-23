@@ -213,10 +213,9 @@ All of them can be overriden.
 
 You can pass arguments to script from flubu runner or flubu cli tool like so:
 
- protected override void ConfigureTargets(ITaskContext context)
+    protected override void ConfigureTargets(ITaskContext context)
     {
         var solutionFileName = context.ScriptArgs["solution"];
-
         context.CreateTarget("compile")
             .AddTask(x => x.CompileSolutionTask(solutionFileName, "Release"));
     }
