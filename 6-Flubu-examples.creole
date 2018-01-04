@@ -1,3 +1,3 @@
 =Flubu examples=
 
-Examples can be found here: [[Flubu examples|https://bitbucket.org/zoroz/flubu.core.examples]]
+Examples can be found here: [[Flubu examples|https://github.com/flubu-core/examples]]
