@@ -2,7 +2,7 @@
 * [Build script](#Build-script)
 * [Targets](#Targets)
   * [Built in Tasks](#Tasks)
-  * [Custom code(custom tasks)](#Custom-code)
+  * [Custom code(custom tasks)](#Custom-code2)
   * [Target dependencies](Target-dependencies)
   * [Async execution of tasks, customCode and dependencies](Async-execution)
   * [Other features](#Other-features)
