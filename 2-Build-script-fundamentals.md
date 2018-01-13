@@ -226,20 +226,41 @@ Then execute build script like so
 
 `dotnet flubu compile -solution=someSolution.sln`
 
-There is an alternative more sophisticated way to pass argument to script from flubu runner:
+### Argument pass through to tasks 
+
+There is an alternative more sophisticated way to pass argument to script from flubu runner than in an example above:
 
     protected override void ConfigureTargets(ITaskContext context)
     {
         context.CreateTarget("compile")
             .AddTask(x => x.CompileSolutionTask()
-                .ForMember(y => y.SolutionFileName("someSolution.sln"), "-solution", "The solution to build."));
+                .ForMember(y => y.SolutionFileName("someSolution.sln"), "solution", "The solution to build."));
     }
-
 
 * First parameter is the method or property script argument will be passed through. values passed to method are default values if argument is not specified when running the build script.
 * Second parameter is the argument key
 * Third optional parameter is help that it will be displayed in Target help. If parameter is not set then default generated help will be displayed.
-     
+
+### Configuration pass through to tasks  
+
+You can also put script arguments to configuration file.
+
+ * Create file flubusettings.json where flubu runner is located.
+ * Add arument key and value to file in json format.
+ * For above example json file would look like this:
+
+   `{
+      "solution" : "solutioname.sln",
+      "SomeOtherKey" : "SomeOtherValue"
+    }` 
+
+### Enviroment variables pass through to tasks 
+You can also put script arguments to enviroment variables. enviroment variable must have prefix flubu_
+
+For above example you would add enviroment variable from windows command line with following command:
+
+`set flubu_solution=solutionanme.sln`
+
 <a name="Referencing-other-assemblies-in-build-script"></a>
 ## Referencing other assemblies in build script
 
