@@ -9,6 +9,9 @@
 * [Build properties](#Build-properties)
   * [Predefined build properties](#Predefined-build-properties)
 * [Script arguments](#Script-arguments)
+  * [Configuration pass through to tasks]{#Configuration-pass-through-to-tasks}
+  * [Enviroment variables pass through to tasks]{#Enviroment-variables-pass-through-to-tasks}
+  * [Argument pass through to tasks]{#Argument-pass-through-to-tasks} 
 * [Referencing other assemblies in build script](#Referencing-other-assemblies-in-build-script)
 * [Adding other cs files to build script](#Adding-other-cs-files-to-build-script)
 ## Build script
@@ -226,6 +229,7 @@ Then execute build script like so
 
 `dotnet flubu compile -solution=someSolution.sln`
 
+<a name="Argument-pass-through-to-tasks"></a>
 ### Argument pass through to tasks 
 
 There is an alternative more sophisticated way to pass argument to script from flubu runner than in an example above:
@@ -241,6 +245,7 @@ There is an alternative more sophisticated way to pass argument to script from f
 * Second parameter is the argument key
 * Third optional parameter is help that it will be displayed in Target help. If parameter is not set then default generated help will be displayed.
 
+<a name="Configuration-pass-through-to-tasks"></a>
 ### Configuration pass through to tasks  
 
 You can also put script arguments to configuration file.
@@ -254,12 +259,13 @@ You can also put script arguments to configuration file.
       "SomeOtherKey" : "SomeOtherValue"
     }` 
 
+<a name="Enviroment-variables-pass-through-to-tasks"></a>
 ### Enviroment variables pass through to tasks 
-You can also put script arguments to enviroment variables. enviroment variable must have prefix flubu_
+You can also put script arguments to enviroment variables. enviroment variables must have prefix flubu_
 
-For above example you would add enviroment variable from windows command line with following command:
+For above example you would add enviroment variable from windows command line with the following command:
 
-`set flubu_solution=solutionanme.sln`
+`set flubu_solution=solutionname.sln`
 
 <a name="Referencing-other-assemblies-in-build-script"></a>
 ## Referencing other assemblies in build script
