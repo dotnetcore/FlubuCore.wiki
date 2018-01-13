@@ -9,8 +9,8 @@
 * [Build properties](#Build-properties)
   * [Predefined build properties](#Predefined-build-properties)
 * [Script arguments](#Script-arguments)
-  * [Configuration pass through to tasks]{#Configuration-pass-through-to-tasks}
-  * [Enviroment variables pass through to tasks]{#Enviroment-variables-pass-through-to-tasks}
+  * [Configuration pass through to tasks]{#Configuration-pass-through-to-tasks}  
+  * [Environment variables pass through to tasks]{#environment-variables-pass-through-to-tasks}
   * [Argument pass through to tasks]{#Argument-pass-through-to-tasks} 
 * [Referencing other assemblies in build script](#Referencing-other-assemblies-in-build-script)
 * [Adding other cs files to build script](#Adding-other-cs-files-to-build-script)
@@ -259,11 +259,11 @@ You can also put script arguments to configuration file.
       "SomeOtherKey" : "SomeOtherValue"
     }` 
 
-<a name="Enviroment-variables-pass-through-to-tasks"></a>
-### Enviroment variables pass through to tasks 
-You can also put script arguments to enviroment variables. enviroment variables must have prefix flubu_
+<a name="environment-variables-pass-through-to-tasks"></a>
+### Environment variables pass through to tasks 
+You can also put script arguments to environment variables. environment variables must have prefix flubu_
 
-For above example you would add enviroment variable from windows command line with the following command:
+For above example you would add environment variable from windows command line with the following command:
 
 `set flubu_solution=solutionname.sln`
 
