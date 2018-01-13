@@ -23,14 +23,12 @@ Usage
 -?|-h|--help | Displays flubu help.
 
 -s|--script &lt;SCRIPT\_PATH&gt; | Path to build script .cs file. You dont need to specify path if build script is at default location with default name. Default locations are listed bellow.
-
--o|--output &lt;OUTPUT\_DIR&gt; | Directory in which to find the binaries to be run.
  
 --debug |  Displays exception stack trace.
 
--cf|--configurationFile, Path to the flubu json configuration file. If not specified configuration is readed from flubusettings.json.
+-cf|--configurationFile | Path to the flubu json configuration file. If not specified configuration is readed from flubusettings.json.
 
--ass, Directory to search assemblies to include automatically in script (Assemblies in subdirectories are also loaded). If not specified assemblies are loaded by default from FlubuLib directory.
+-ass | Directory to search assemblies to include automatically in script (Assemblies in subdirectories are also loaded). If not specified assemblies are loaded by default from FlubuLib directory.
 
 ### Targets and target specific help
 
