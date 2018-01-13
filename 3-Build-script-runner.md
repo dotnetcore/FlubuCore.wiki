@@ -28,6 +28,10 @@ Usage
  
 --debug |  Displays exception stack trace.
 
+-cf|--configurationFile, Path to the flubu json configuration file. If not specified configuration is readed from flubusettings.json.
+
+-ass, Directory to search assemblies to include automatically in script (Assemblies in subdirectories are also loaded). If not specified assemblies are loaded by default from FlubuLib directory.
+
 ### Targets and target specific help
 
 List all available targets:
