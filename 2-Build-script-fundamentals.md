@@ -9,9 +9,9 @@
 * [Build properties](#Build-properties)
   * [Predefined build properties](#Predefined-build-properties)
 * [Script arguments](#Script-arguments)
+  * [Arguments pass through to tasks](#Arguments-pass-through-to-tasks) 
   * [Configuration pass through to tasks](#Configuration-pass-through-to-tasks)  
-  * [Environment variables pass through to tasks](#environment-variables-pass-through-to-tasks)
-  * [Argument pass through to tasks](#Argument-pass-through-to-tasks) 
+  * [Environment variables pass through to tasks](#environment-variables-pass-through-to-tasks) 
 * [Referencing other assemblies in build script](#Referencing-other-assemblies-in-build-script)
 * [Adding other cs files to build script](#Adding-other-cs-files-to-build-script)
 ## Build script
@@ -229,8 +229,8 @@ Then execute build script like so
 
 `dotnet flubu compile -solution=someSolution.sln`
 
-<a name="Argument-pass-through-to-tasks"></a>
-### Argument pass through to tasks 
+<a name="Arguments-pass-through-to-tasks"></a>
+### Arguments pass through to tasks 
 
 There is an alternative more sophisticated way to pass argument to script from flubu runner than in an example above:
 
