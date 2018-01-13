@@ -13,7 +13,11 @@
   * [Configuration pass through to tasks](#Configuration-pass-through-to-tasks)  
   * [Environment variables pass through to tasks](#environment-variables-pass-through-to-tasks) 
 * [Referencing other assemblies in build script](#Referencing-other-assemblies-in-build-script)
+   * [Load assembly by relative or full path](#By-assembly-relative-or-full-path)
+   * [Load assembly by assembly full name](#Load-assembly-by-assembly-full-name)
+   * [Load all assemblies from directory](#Load-all-assemblies-from-directory])
 * [Adding other cs files to build script](#Adding-other-cs-files-to-build-script)
+
 ## Build script
 
 
@@ -270,8 +274,9 @@ For above example you would add environment variable from windows command line w
 <a name="Referencing-other-assemblies-in-build-script"></a>
 ## Referencing other assemblies in build script
 
-External references can be referenced in two ways:
+External references can be referenced in three ways:
 
+<a name="By-assembly-relative-or-full-path"></a>
 ### By assembly relative or full path
 
 In the begining of .cs file you have to add following text as comment: \#ass {PathToAssembly}.
@@ -287,6 +292,7 @@ like so:
         }
     }
 
+<a name="Load-assembly-by-assembly-full-name"></a>
 ### Load assembly by assembly full name
 
 System assemblies can be loaded by fully qualifed assemlby name.
@@ -308,9 +314,23 @@ One way to get fully qualifed assembly name:
 
     var fullQualifedAssemblyName = typeof(XmlDocument).Assembly.FullName;
 
+<a name="Load-all-assemblies-from-directory"></a>
+### Load all assemblies from directory
+Flubu can load all external assemblies for you automatically from directory.
+
+By default flubu loads all assemblies from directory flubulib. Just create the directory at the flubu runner location and put assemblies in that directory. You can specify directory in flubu runner like so:
+
+`build.exe -ass=somedirectory`
+
+or you can put ass key into flubusettings.json file like so:
+
+    `{
+      "ass" : "someDirectory",
+      "SomeOtherKey" : "SomeOtherValue"
+    }` 
+
 <a name="Adding-other-cs-files-to-build-script"></a>
 ## Adding other cs files to build script
-
 
 In the begining of buildscript .cs file you have to add following text as comment: *\#imp {PathToCsFile}.*
 
