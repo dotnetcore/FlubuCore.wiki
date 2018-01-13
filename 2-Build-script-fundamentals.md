@@ -2,16 +2,16 @@
 * [Build script](#Build-script)
 * [Targets](#Targets)
   * [Built in Tasks](#Tasks)
-  * [Custom code(custom tasks)](#Custom-code2)
+  * [Custom code(custom tasks)](#Custom-code)
   * [Target dependencies](Target-dependencies)
   * [Async execution of tasks, customCode and dependencies](Async-execution)
   * [Other features](#Other-features)
 * [Build properties](#Build-properties)
   * [Predefined build properties](#Predefined-build-properties)
 * [Script arguments](#Script-arguments)
-  * [Configuration pass through to tasks]{#Configuration-pass-through-to-tasks}  
-  * [Environment variables pass through to tasks]{#environment-variables-pass-through-to-tasks}
-  * [Argument pass through to tasks]{#Argument-pass-through-to-tasks} 
+  * [Configuration pass through to tasks](#Configuration-pass-through-to-tasks)  
+  * [Environment variables pass through to tasks](#environment-variables-pass-through-to-tasks)
+  * [Argument pass through to tasks](#Argument-pass-through-to-tasks) 
 * [Referencing other assemblies in build script](#Referencing-other-assemblies-in-build-script)
 * [Adding other cs files to build script](#Adding-other-cs-files-to-build-script)
 ## Build script
