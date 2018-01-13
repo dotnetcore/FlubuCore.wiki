@@ -15,7 +15,7 @@
 * [Referencing other assemblies in build script](#Referencing-other-assemblies-in-build-script)
    * [Load assembly by relative or full path](#By-assembly-relative-or-full-path)
    * [Load assembly by assembly full name](#Load-assembly-by-assembly-full-name)
-   * [Load all assemblies from directory](#Load-all-assemblies-from-directory)
+   * [Load all assemblies automatically from directory](#Load-all-assemblies-from-directory)
 * [Adding other cs files to build script](#Adding-other-cs-files-to-build-script)
 
 ## Build script
