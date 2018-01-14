@@ -59,7 +59,7 @@ Following code adds compile target to flubu commands. Compile target compiles th
 
 - Run build.exe compile. It will compile your solution.
 
-See examples at [Flubu examples]
+How to add versioning, run tests, create deploy packages...See examples at [Flubu examples]
 
 <a name="Getting-started-.net-core"></a>
 # Getting started .net core
@@ -125,7 +125,7 @@ project.json:
 
 - Run dotnet flubu compile It will compile your solution.
 
-See examples at [Flubu examples]
+How to add versioning, run tests, create deploy packages...See examples at [Flubu examples]
 
   [csproj.png]: https://bitbucket.org/repo/Bnjqgy/images/3977856142-csproj.png
   [projectjson.png]: https://bitbucket.org/repo/Bnjqgy/images/2485583270-projectjson.png
