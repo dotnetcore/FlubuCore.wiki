@@ -318,7 +318,7 @@ One way to get fully qualifed assembly name:
 ### Load all assemblies from directory
 Flubu can load all external assemblies for you automatically from directory (assemblies in subdirectories are also loaded ). 
 
-By default flubu loads all assemblies from directory flubulib. Just create the directory at the flubu runner location and put assemblies in that directory. You can specify directory in flubu runner like so:
+By default flubu loads all assemblies from directory FlubuLib. Just create the directory at the flubu runner location and put assemblies in that directory. You can specify directory in flubu runner like so:
 
 `build.exe -ass=somedirectory`
 
