@@ -1,6 +1,6 @@
 You can write your own tasks for flubu and extend flubu fluent interface with them.
 
-When fluent interface will be extended with your custom task you could simply add it to the target or execute it with Do task with the following example code 
+When fluent interface will be extended with your custom task you could simply add it to the target or execute it with Do task with the following example code:
 
 ```c# 
 protected override void ConfigureTargets(ITaskContext context)
@@ -66,4 +66,6 @@ namespace FlubuCore.Context.FluentInterface.Interfaces
 * We would be were glad if you add your plugin to the nuget repository. It would be great if the plugin name would start 
   with FlubuCore so others can find it. It would be also very convinient that nuget copies assembly automatically to 
   FlubuLib directory so that the user who uses the plugin can just start using your plugin.
+
+* you can see full core of example plugin [here](https://github.com/flubu-core/examples/tree/master/FlubuCustomTaskPluginAndLoadAssembliesFromDirectoryExample)
  
