@@ -67,5 +67,5 @@ namespace FlubuCore.Context.FluentInterface.Interfaces
   with FlubuCore so others can find it. It would be also very convinient that nuget copies assembly automatically to 
   FlubuLib directory so that the user who uses the plugin can just start using your plugin.
 
-* you can see full core of example plugin [here](https://github.com/flubu-core/examples/tree/master/FlubuCustomTaskPluginAndLoadAssembliesFromDirectoryExample)
+* you can see all of the code of example plugin [here](https://github.com/flubu-core/examples/tree/master/FlubuCustomTaskPluginAndLoadAssembliesFromDirectoryExample)
  
