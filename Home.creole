@@ -20,6 +20,7 @@ If u like flubu don't forget to give it a star and up vote on [[Stackoverflow-Bu
 * Reference any .net library or c# code in buildscript.
 * Fluent interface and intelisense.
 * Web api is available for flubu. Useful for automated deployments remotely.
+* Write your own task and extend flubu fluent interface with them.
 
 [[Release notes|https://github.com/flubu-core/flubu.core/blob/master/FlubuCore.ProjectVersion.txt]]
 
