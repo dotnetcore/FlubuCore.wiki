@@ -7,6 +7,7 @@ If u like flubu don't forget to give it a star and up vote on [[Stackoverflow-Bu
 # Build script fundamentals - **Everyone should read this** as it contains list of features that flubu has to offer and describes how to use them. You can also see almost all features in action at [[Flubu examples.|https://github.com/flubu-core/examples]]
 # Build runner - How to use flubu runner in .net  and dotnet-cli tool in .net core.
 # Tasks - List of built-in tasks that flubu has to offer. See flubu task fluent interface for complete list. Tasks are documented in code.
+# Flubu tasks plugins - How to write your own tasks for flubu and extend flubu fluent interface with them.
 # Flubu examples - Build script and deploy script examples for .net and .net core.
 # Web Api Getting started - Flubu web api can be used for executing scripts through web api. Mainly web api  is ment for automatic deployment remotely but it can be used for any flubu script execution. 
 
