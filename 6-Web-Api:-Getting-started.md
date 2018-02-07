@@ -89,6 +89,6 @@ As attacker can do alot of damage if it gains access to web api next security me
 * Use very strong password(web api user creation).
 * Do not disable feature "Restrict access on failed login"(config)
 * Enable email notifications when GetToken/Script is executed on api(config) 
-* Store jwt secret key in environment variable.
+* Store jwt secret key in environment variable instead of default config file.
 
 For detailed description of security settings see appsettings.json file on web api
