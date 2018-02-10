@@ -7,6 +7,8 @@ See code documentation for detailed task documentation. Some tasks might be miss
 |[[RunProgramTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task runs specified external program|
 |[[CompileSolutionTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task compiles specified solution.|
 |[[PackageTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task Packages specified directories and files into specified directory or zip file..|
+|[[FetchBuildVersionFromFileTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task fetches build version from file.|
+|[[FetchVersionFromExternalSourceTask()|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task fetches build version from external source(Appveyor).|
 |[[GenerateCommonAssemlbyInfoTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task generates common assembly info for solution|
 |[[NUnitTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task runs nunit tests|
 |[[NUnitWithDotCoverTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task runs nunit tests in combination with dotCover test coverage analysis|
@@ -15,6 +17,7 @@ See code documentation for detailed task documentation. Some tasks might be miss
 |[[UpdateJsonFileTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task updates an JSON file using the specified update commands.|
 |[[CleanoutputTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task clean all projects outputs in solution.|
 |[[ControlServiceTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Control windows service with sc.exe command.|
+|[[CreateWindowsServiceTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Creates windows service with sc.exe command.|
 |[[ExecutePowerShellScriptTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Executes specified power shell script.|
 |[[CreateAppPoolTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task creates new application pool in iis.|
 |[[ControlAppPoolTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task can start/stop application pool.|
@@ -22,7 +25,9 @@ See code documentation for detailed task documentation. Some tasks might be miss
 |[[CreateWebApplicationTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task creates new web application for specified web site in iis.|
 |[[CreateWebSiteTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task creates new web site in iis.|
 |[[AddWebSiteBindingTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task compiles specified solution.|
-|[[GetLocalIisVersionTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|.Task gets the version on iis on local machine.|
+|[[GetLocalIisVersionTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task gets the version on iis on local machine.|
+|[[ReplaceTokenTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task Replaces specified tokens in file.|
+|[[ReplaceTextTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task Replaces specified texts in file.|
 |[[CopyDirectoryStructureTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task copies files from one directory to another with specified filters. |
 |[[CopyFileTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task copies file from from one directory to another.|
 |[[CopyDirectoryStructureTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]| Copies a directory tree from the source to the destination..|
@@ -30,10 +35,12 @@ See code documentation for detailed task documentation. Some tasks might be miss
 |[[DeleteDirectoryTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task deletes specified directory.|
 |[[DeleteFilesTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task delete files from specified directory matching specified pattern.|
 |[[UnzipFileTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task unzips specified zip file to specified location.|
-|[[ZipFileTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task zips specified files.
-|[[OpenCoverTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task runs open cover tool.
-|[[OpenCoverToCoberturaTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task runs open cover to cobertuta tool.
-|[[CoverageReportTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task runs the coverage report generator tool.
+|[[ZipFileTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task zips specified files.|
+|[[OpenCoverTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task runs open cover tool.|
+|[[OpenCoverToCoberturaTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task runs open cover to cobertuta tool.|
+|[[CoverageReportTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task runs the coverage report generator tool.|
+|[[LoadSolutionTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task load's solution information to the flubu session.|
+|[[FlubuWebApiTasks|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Various flubu web api client tasks.|
 
 === .net core Tasks===
 |[[ExecuteDotnetTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Executes specified dotnet command.
@@ -44,5 +51,6 @@ See code documentation for detailed task documentation. Some tasks might be miss
 |[[DotnetTestTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Runs tests using a test runner specified in the project.json / csproj.
 |[[DotnetCleanTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]| Cleans the output of a project.
 |[[UpdateNetCoreVersionTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]| Updates the version in csproj / project.json file
+
 
 check flubu source code for other tasks.
