@@ -15,6 +15,7 @@ See code documentation for detailed task documentation. Some tasks might be miss
 |[[UpdateJsonFileTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task updates an JSON file using the specified update commands.|
 |[[CleanoutputTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task clean all projects outputs in solution.|
 |[[ControlServiceTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Control windows service with sc.exe command.|
+|[[ExecutePowerShellScriptTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Executes specified power shell script.|
 |[[CreateAppPoolTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task creates new application pool in iis.|
 |[[ControlAppPoolTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task can start/stop application pool.|
 |[[DeleteAppPoolTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task deletes specified application pool.|
@@ -32,6 +33,7 @@ See code documentation for detailed task documentation. Some tasks might be miss
 |[[ZipFileTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task zips specified files.
 |[[OpenCoverTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task runs open cover tool.
 |[[OpenCoverToCoberturaTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task runs open cover to cobertuta tool.
+|[[CoverageReportTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task runs the coverage report generator tool.
 
 === .net core Tasks===
 |[[ExecuteDotnetTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Executes specified dotnet command.
