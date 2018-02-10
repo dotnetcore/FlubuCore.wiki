@@ -13,6 +13,7 @@ See code documentation for detailed task documentation. Some tasks might be miss
 |[[NUnitTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task runs nunit tests|
 |[[NUnitWithDotCoverTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task runs nunit tests in combination with dotCover test coverage analysis|
 |[[PublishNugetPackageTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task publishes nuget package to specified nuget server |
+|[[NugetCmdLineTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]| Manipulate nugets with nuget.exe  |
 |[[UpdateXmlFileTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Updates an XML file using the specified update commands. |
 |[[UpdateJsonFileTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task updates an JSON file using the specified update commands.|
 |[[CleanoutputTask|https://bitbucket.org/zoroz/flubu.core/wiki/4%20Tasks]]|Task clean all projects outputs in solution.|
