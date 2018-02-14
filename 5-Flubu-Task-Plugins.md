@@ -16,7 +16,7 @@ protected override void ConfigureTargets(ITaskContext context)
 private void DoPluginExample(ITaskContext context)
 {
     context.Tasks().ExampleFlubuPluginTask()
-        .ExampleFluentInterface("some example message from plugin").Execute(context);
+        .Message("some example message from plugin").Execute(context);
 }
 ```
 
@@ -30,7 +30,7 @@ private void DoPluginExample(ITaskContext context)
 
         protected override string Description { get; set; }
 
-        public ExampleFlubuPluginTask ExampleFluentInterface(string message)
+        public ExampleFlubuPluginTask Message(string message)
         {
             _message = message;
             return this;
