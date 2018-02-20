@@ -85,7 +85,7 @@ As attacker can do alot of damage if it gains access to web api next security me
 * If possible Flubu web api should not be publicly accessible.
 * Always host web api on https
 * Restrict access by ip(config) 
-* Restrict access by time frame(config). This security measure should be taken if you deploy your application always at same time e.g 11pm. Then time frame when api can be accessed shold be set for example from 11pm to 11.15pm
+* Restrict access by time frame(config). This security measure should be taken if you deploy your application always at same time e.g 11pm. Then time frame when api can be accessed should be set for example from 11pm to 11.15pm
 * Use very strong password(web api user creation).
 * Do not disable feature "Restrict access on failed login"(config)
 * Enable email notifications when GetToken/Script is executed on api(config) 
