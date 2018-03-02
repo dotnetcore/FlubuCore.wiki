@@ -20,6 +20,8 @@ If u like flubu don't forget to give it a star and up vote on [[Stackoverflow-Bu
 * Run any external program in script.
 * Reference any .net library or c# source code file in buildscript.
 * Fluent interface and intelisense.
+* Write tests, debug your build script.
+* Use flubu tasks in any  other application.
 * Web api is available for flubu. Useful for automated deployments remotely.
 * Write your own flubu tasks and extend flubu fluent interface with them.
 
