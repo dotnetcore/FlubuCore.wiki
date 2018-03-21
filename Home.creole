@@ -33,11 +33,4 @@ If u like flubu don't forget to give it a star and up vote on [[Stackoverflow-Bu
 * run dotnet restore in cmd
 * run dotnet flubu in cmd
 
-= Contribution guidelines =
-
-* Add a new issue as proposal
-* Fork, Pull request.
-
-= Who do I talk to? =
-
 * Add a new issue if u have a question regarding flubu.
