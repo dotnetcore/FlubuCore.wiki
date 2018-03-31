@@ -1,5 +1,10 @@
 Flubu is A C# library for building projects and executing deployment scripts using C# code.
  
+You can find FlubuCore on nuget.
+
+# .NET Core - search for Dotnet-Flubu' cli tool
+# .NET - search for 'Flubu.Runner'.
+
 If u like flubu don't forget to give it a star and up vote on [[Stackoverflow-BuildTools|https://stackoverflow.com/questions/40890522/choice-for-build-tool-msbuild-nant-or-something-else/46776658#46776658]] so that the community get's bigger.
 
 # Getting started - how to get started with flubu in .net and .net core. Write your first build script and execute it.
