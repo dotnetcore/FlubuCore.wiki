@@ -3,6 +3,7 @@
 * [Targets](#Targets)
   * [Built in Tasks](#Tasks)
   * [Custom code(custom tasks)](#Custom-code)
+  * [Reuse set of tasks in different targets](#Reuse-set-of-tasks)
   * [Target dependencies](Target-dependencies)
   * [Async execution of tasks, customCode and dependencies](Async-execution)
   * [Other features](#Other-features)
@@ -106,6 +107,32 @@ You can also pass arguments to custom code like so:
          Console.WriteLine("Dummy custom code");
          context.Tasks().NUnitTaskForNunitV3("project name").Execute(context);
      }
+
+
+<a name="Reuse-set-of-tasks"></a>
+### Reuse set of tasks in different targets
+
+Following example shows how to reuse set of tasks in different targets:
+
+    protected override void ConfigureTargets(ITaskContext session)
+    {
+        session.CreateTarget("deploy.local").Do(Deploy, "c:\\ExamplaApp").SetAsDefault();
+                
+        session.CreateTarget("deploy.test").Do(Deploy, "d:\\ExamplaApp");
+
+        session.CreateTarget("deploy.test").Do(Deploy, "e:\\ExamplaApp");
+
+    }
+
+    private void Deploy(ITargetFluentInterface target, string deployPath)
+    {
+        target
+            .AddTask(x => x.IisTasks().CreateAppPoolTask("Example app pool").Mode(CreateApplicationPoolMode.DoNothingIfExists))
+            .AddTask(x => x.IisTasks().ControlAppPoolTask("Example app pool", ControlApplicationPoolAction.Stop).DoNotFailOnError())
+            .Do(UnzipPackage)
+            .AddTask(x => x.CopyDirectoryStructureTask(@"Packages\ExampleApp", @"C:\ExampleApp", true).Retry(20, 5000))
+            .Do(CreateWebSite)
+    }
 
 <a name="Target-dependencies"></a>
 ### Target dependencies
