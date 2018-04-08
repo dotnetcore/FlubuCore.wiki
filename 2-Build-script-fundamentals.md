@@ -157,7 +157,6 @@ The code above will first execute 2 nunit tasks asynchrounusly and wait for both
 <a name="Other-features"></a>
 ### Other features
 
--   TaskExtensions and CoreTaskExtensions methods: Contains various task / core task extensions for even easier writing of build script. See code documentation for more details on task extensions.
 -   SetAsDefault method: When applied to target that target is runned by default if no target is specified when running the script with runner.
 -   SetAsHidden method: When applied to target that target is not shown in help and it can only be run as other target dependecie.
 - GetEnviromentVariable: Get's the enviroment variable.
