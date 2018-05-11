@@ -109,7 +109,8 @@
 - Option to pass through arguments to tasks
 
         context.CreateTarget("ExampleTarget")
-            .AddTask(x => x.CompileSolutionTask().ForMember(m => m.BuildConfiguration("Release"), "c"));
+            .AddTask(x => x.CompileSolutionTask()
+                .ForMember(m => m.BuildConfiguration("Release"), "c"));
 
         //// alternatively you can get argument value like this:
         string configuraiton = context.ScriptArgs["c"];
