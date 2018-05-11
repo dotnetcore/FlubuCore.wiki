@@ -114,7 +114,7 @@
         //// alternatively you can get argument value like this:
         string configuraiton = context.ScriptArgs["c"];
 
-You can execute target with -c argument if argument is not passed Default value in this case Release is used:
+You can execute target with -c argument:
 
 `build exe ExampleTarget -c=Debug`
 
