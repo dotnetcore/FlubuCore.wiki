@@ -8,19 +8,17 @@
             var gitCommitId = context.BuildSystems().Jenkins().GitCommitId;
       }
 
-- Targets: Added conditonal task execution with When clause.
+- Targets: Added conditonal task execution with When clause on group of tasks.
 
        protected override void ConfigureTargets(ITaskContext context)
        {
-            context.CreateTarget("Example")
-                .AddTask(x => x.CompileSolutionTask())
-                .When(
-                    c =>
-                    {
-                        return !c.BuildSystems().IsLocalBuild;
-                    },
-                    target =>
-                    {
-                        target.AddTask(x => x.PublishNuGetPackageTask("examplePackageId", "nuspecFileName"));
-                    });
+             context.CreateTarget("Example")
+            .AddCoreTask(x => x.Build())
+            .Group(
+                target =>
+                {
+                    target.AddCoreTask(x => x.Pack());
+                    target.AddCoreTask(x => x.NugetPush("pathToPackage"));
+                },
+                when: c => !c.BuildSystems().Jenkins().IsRunningOnJenkins);
         }
