@@ -105,3 +105,17 @@
 ## Flubu 2.4.0
 - Added BuildScriptEngine for writing build script tests, build script debuging and executing flubu tasks in other .net (core) applications. See Flubu examples for more info.
 
+## Flubu 2.3.0
+- Option to pass through arguments to tasks
+
+        context.CreateTarget("ExampleTarget")
+            .AddTask(x => x.CompileSolutionTask().ForMember(m => m.BuildConfiguration("Release"), "c"));
+
+        //// alternatively you can get argument value like this:
+        string configuraiton = context.ScriptArgs["c"];
+
+You can execute target with -c argument if argument is not passed Default value in this case Release is used:
+
+`build exe ExampleTarget -c=Debug`
+
+You can also set value in configuration file (flubusettings.json) or through enviroment variable. See Build script fundalmentals for more info.
