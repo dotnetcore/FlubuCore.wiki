@@ -22,3 +22,17 @@
                 },
                 when: c => !c.BuildSystems().Jenkins().IsRunningOnJenkins);
         }
+
+- Finally: Added onFinally block on group of tasks. onFinally acts just like finally in try/catch
+        context.CreateTarget("Example")
+                .AddCoreTask(x => x.Build())
+                .Group(
+                    target =>
+                    {
+                        target.AddCoreTask(x => x.Pack());
+                        target.AddCoreTask(x => x.NugetPush("pathToPackage"));
+                    },
+                    onFinally: c =>
+                    {
+                        c.Tasks().DeleteFilesTask("pathToNupkg", "*.*", true );
+                    });
