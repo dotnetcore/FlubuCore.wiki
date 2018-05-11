@@ -9,7 +9,7 @@ If u like flubu don't forget to give it a star and up vote on [[Stackoverflow-Bu
 # Flubu tasks plugins - How to write your own tasks for flubu and extend flubu fluent interface with them.
 # Flubu examples - Build script and deploy script examples for .net and .net core.
 # Web Api Getting started - Flubu web api can be used for executing scripts through web api. Mainly web api  is ment for automatic deployment remotely but it can be used for any flubu script execution. 
-# What's new - Notable changes in new versions. See release notes for all changes
+# What's new - Notable changes in new versions. See release notes for all changes.
 
 Have any questions? Ask us on [[Gitter|https://gitter.im/FlubuCore/Lobby]] 
 
