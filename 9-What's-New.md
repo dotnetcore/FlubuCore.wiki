@@ -14,8 +14,8 @@
 
        context.CreateTarget("Example")
             .AddTask(x => x.CompileSolutionTask())
-            .AddTask(x => x.PublishNuGetPackageTask("packageId", "pathToNuspec")).When(c => 
-            c.BuildSystems().Jenkins().IsRunningOnJenkins);
+            .AddTask(x => x.PublishNuGetPackageTask("packageId", "pathToNuspec"))
+                .When(c => c.BuildSystems().Jenkins().IsRunningOnJenkins);
 
 - Added finally block on single task. Finally block acts just like finally in try catch  (see bellow for group of tasks)
 
