@@ -126,4 +126,4 @@ You can also set value in configuration file (flubusettings.json) or through env
 - Added support for multiple target execution in script runner.
 - Added task for executing powershell scripts.
 - Added NunitWithDotCover task.
-- Added Get predefined build properties in IBuildPropertiesSession.  
+- Added option to get predefined build properties - See build script fundamentals for more info.
