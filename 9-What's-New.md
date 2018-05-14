@@ -100,7 +100,7 @@
 
 ## Flubu 2.5.0
 
-- Added create HttpClient task to target fluent interface AddTask method.
+- Added create HttpClient task.
 
 ## Flubu 2.4.0
 - Added BuildScriptEngine for writing build script tests, build script debuging and executing flubu tasks in other .net (core) applications. See example: https://github.com/flubu-core/examples/blob/master/NetCore_csproj/BuildScript/BuildScriptTests.cs
