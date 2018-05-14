@@ -103,7 +103,7 @@
 - Added create HttpClient task to target fluent interface AddTask method.
 
 ## Flubu 2.4.0
-- Added BuildScriptEngine for writing build script tests, build script debuging and executing flubu tasks in other .net (core) applications. See Flubu examples for more info.
+- Added BuildScriptEngine for writing build script tests, build script debuging and executing flubu tasks in other .net (core) applications. See example: https://github.com/flubu-core/examples/blob/master/NetCore_csproj/BuildScript/BuildScriptTests.cs
 
 ## Flubu 2.3.0
 - Option to pass through arguments to tasks
@@ -120,3 +120,10 @@ You can execute target with -c argument:
 `build exe ExampleTarget -c=Debug`
 
 You can also set value in configuration file (flubusettings.json) or through enviroment variable. See Build script fundalmentals for more info.
+
+## Flubu 2.0.0
+
+- Added support for multiple target execution in script runner.
+- Added task for executing powershell scripts.
+- Added NunitWithDotCover task.
+- Added Get predefined build properties in IBuildPropertiesSession.  
