@@ -117,9 +117,9 @@
 
 You can execute target with -c argument:
 
-`build exe ExampleTarget -c=Debug`
+`build.exe ExampleTarget -c=Debug`
 
-You can also set value in configuration file (flubusettings.json) or through enviroment variable. See Build script fundalmentals for more info.
+You can also set value in configuration file (flubusettings.json) or through enviroment variable. See https://github.com/flubu-core/flubu.core/wiki/2-Build-script-fundamentals#Script-arguments for more info.
 
 ## Flubu 2.0.0
 
