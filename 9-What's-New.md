@@ -1,6 +1,6 @@
 ## Flubu 2.7.0
 - Added Xunit task - For running xunit tasks with xunit console runner.
-- WebApi: Option to include logs into ExecuteScript response.
+- WebApi: Option to include flubu web api server logs into ExecuteScript response.
 - WebApi: Option to include StackTrace to error response.
 - Added Build system providers - You can acces various build, commit... information for various build systems (such as Jenkins, TeamCity, AppVeyor, Travis...) 
 
