@@ -29,7 +29,7 @@ In this getting started tutorial we will:
 
 <a name="Web-api-deployment"></a>
 ### Web api deployment
-- Get web api deploy package from https://github.com/flubu-core/Releases.
+- Get web api deploy package from https://github.com/flubu-core/flubu.core/releases.
 - Copy web api deployment package to the server where you want to execute flubu script.
 - Unzip the package.
 - Set web api deployment configuration settings in the unzipped DeploymentConfig.json file. More about specific deployment config settings can be found here:  TODO
