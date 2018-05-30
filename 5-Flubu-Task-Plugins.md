@@ -19,7 +19,7 @@ private void DoPluginExample(ITaskContext context)
         .Message("some example message from plugin").Execute(context);
 }
 ```
-
+### How to create your own task plugin 
 * Create new project in vs FlubuCore.{PluginName}
 * Add task and implement it. Following code shows implementation of example flubu plugin task.
 
