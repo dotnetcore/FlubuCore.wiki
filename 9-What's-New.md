@@ -81,10 +81,10 @@
 
         protected override void ConfigureTargets(ITaskContext context)
         {
-            context.CreateTarget("deployBobPreProduction")
+            context.CreateTarget("deploy.PreProduction")
                 .Do(Deploy, @"C:\Web", "AppPool_Preprod", "PreProduction");
 
-            context.CreateTarget("deployBobProduction")
+            context.CreateTarget("deploy.Production")
                 .Do(Deploy, @"d:\Web", "AppPool_Prod", "Production");
         }
 
