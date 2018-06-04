@@ -35,13 +35,13 @@ You could then pass argument to property like so:
 
 - Target's can now be defined with attribute on method.
 
-    [Target("targetName", "a", "b")]
-    [Target("targetName2", "c", "d")]
-    [Target("targetName3", "e", "f")]
-    public void Example(ITargetFluentInterface target, string source, string destination)
-    {
-            target.AddTask(x => x.CopyFileTask(source, destination, true));
-    }
+        [Target("targetName", "a", "b")]
+        [Target("targetName2", "c", "d")]
+        [Target("targetName3", "e", "f")]
+        public void Example(ITargetFluentInterface target, string source, string destination)
+        {
+                target.AddTask(x => x.CopyFileTask(source, destination, true));
+        }
 
 ## Flubu 2.7.0
 - Added Xunit task - For running xunit tasks with xunit console runner.
