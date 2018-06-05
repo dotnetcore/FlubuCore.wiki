@@ -1,4 +1,4 @@
-## Flubu 2.8.0
+## Flubu 2.8.0 (only available for FlubuCore.Runner at the moment as .net core  2.1 has some bugs regarding dependecy resolving)
 
 - FlubuCore is now available as .net core global tool.
 - Flubu dotnet cli tool and web api is now available for .net core 2.1.
