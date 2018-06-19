@@ -82,8 +82,7 @@ Following example executes 2 core tasks in a target. Order of execution is the s
 
 All Tasks also have following methods
 - `.Finally(c => { c.LogInfo("Example");}))` - Finally block acts just like finally in try catch
-- `.OnError((c, ex) => { c.LogInfo("Example");})) - ou can perform some custom action when error occures on single task
-
+- `.OnError((c, ex) => { c.LogInfo("Example");}))` - ou can perform some custom action when error occures on single task
 - `.Retry(5, 1000)` - Retry mechanism
 - `.DoNotFailOnError()` - script does not fail in case of exception.
 - `.NoLog()` - Nothing is logged by flubu runner if applied.
