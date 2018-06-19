@@ -19,7 +19,7 @@
    * [Load assembly by assembly full name](#Load-assembly-by-assembly-full-name)
    * [Load all assemblies automatically from directory](#Load-all-assemblies-from-directory)
 * [Adding other cs files to build script](#Adding-other-cs-files-to-build-script)
-* [Build system providers(Jenkins, TeamCity, AppVeyor, Travis...)](#Build-system-providers)
+* [Build system providers (Jenkins, TeamCity, AppVeyor, Travis...)](#Build-system-providers)
 ## Build script
 
 
