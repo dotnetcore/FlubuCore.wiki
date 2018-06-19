@@ -128,6 +128,7 @@ project.json:
 <a name="Run-build-script-core-with-global-tool"></a>
 ### Run build script with .NET core global tool
 
+- .net core sdk 2.1.300 or greater must be installed.
 - Install flubu global tool: `dotnet tool install --global FlubuCore.GlobalTool`
 - Run `flubu compile` It will compile your solution.
 
