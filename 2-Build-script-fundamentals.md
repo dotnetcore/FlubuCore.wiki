@@ -58,6 +58,16 @@ Following code will create a new target that will execute a built in task.
              .AddTask(x => x.CompileSolutionTask());
     }
 
+### Target's can now be defined with attribute on method.
+
+  [Target("targetName", "a", "b")]
+  [Target("targetName2", "c", "d")]
+  [Target("targetName3", "e", "f")]
+  public void Example(ITargetFluentInterface target, string source, string destination)
+  {
+          target.AddTask(x => x.CopyFileTask(source, destination, true));
+  }
+
 <a name="Tasks"></a>
 ### Tasks
 
