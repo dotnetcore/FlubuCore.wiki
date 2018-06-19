@@ -85,7 +85,7 @@ All Tasks also have following methods
 - `.DoNotFailOnError()` - script does not fail in case of exception.
 - `.NoLog()` - Nothing is logged by flubu runner if applied.
 - `.SetDescription()` - Overrides the default help description of the task.
-- '.ForMember()' - pass through script argument to method or property.
+- `.ForMember()` - pass through script argument to method or property. See [Arguments pass through to tasks](#Arguments-pass-through-to-tasks) for more details.
 <a name="Custom-code"></a>
 ### Custom code / tasks
 
