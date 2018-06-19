@@ -1,8 +1,8 @@
 ## FlubuCore 2.8.2 
 
-- FlubuCore is now available as .net core global tool.
+- FlubuCore is now available as .net core global tool. `dotnet tool install --global FlubuCore.GlobalTool`
 - Flubu dotnet cli tool and web api is now available for .net core 2.1.
-- Console arguments, configuration properties, enviroment variables can now be passed to script properties with FromArg attribute. Property doesnt need to have attribute. Argument key in that case is same as the property name.
+- Console arguments, configuration properties, enviroment variables can now be passed to script properties with FromArg attribute. Property doesn't need to have attribute. Argument key in that case is same as the property name.
 
       public class SimpleScript : DefaultBuildScript
       {
