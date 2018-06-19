@@ -58,7 +58,7 @@ Following code will create a new target that will execute a built in task.
              .AddTask(x => x.CompileSolutionTask());
     }
 
-### Target's can now be defined with attribute on method.
+### Target's can also be defined with attribute on method.
 
     [Target("targetName", "a", "b")]
     [Target("targetName2", "c", "d")]
