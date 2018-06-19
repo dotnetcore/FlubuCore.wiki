@@ -19,7 +19,7 @@
    * [Load assembly by assembly full name](#Load-assembly-by-assembly-full-name)
    * [Load all assemblies automatically from directory](#Load-all-assemblies-from-directory)
 * [Adding other cs files to build script](#Adding-other-cs-files-to-build-script)
-
+* [Build system providers](Build-system-providers")
 ## Build script
 
 
@@ -469,3 +469,14 @@ like so:
        }
     }
     }}}
+
+<a name="Build-system-providers"></a>
+## Build system providers 
+
+You can acces various build, commit... information for various build systems (such as Jenkins, TeamCity, AppVeyor, Travis...) 
+
+      protected override void ConfigureTargets(ITaskContext context)
+      {
+            bool isLocalBuild = context.BuildSystems().IsLocalBuild;
+            var gitCommitId = context.BuildSystems().Jenkins().GitCommitId;
+      }
