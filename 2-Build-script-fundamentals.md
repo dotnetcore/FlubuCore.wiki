@@ -81,11 +81,21 @@ Following example executes 2 core tasks in a target. Order of execution is the s
         .AddCoreTask(x => x.Build());
 
 All Tasks also have following methods
+- `.Finally(c => { c.LogInfo("Example");}))` - Finally block acts just like finally in try catch
+- `.OnError((c, ex) => { c.LogInfo("Example");})) - ou can perform some custom action when error occures on single task
+
 - `.Retry(5, 1000)` - Retry mechanism
 - `.DoNotFailOnError()` - script does not fail in case of exception.
 - `.NoLog()` - Nothing is logged by flubu runner if applied.
 - `.SetDescription()` - Overrides the default help description of the task.
 - `.ForMember()` - pass through script argument to method or property. See [Arguments pass through to tasks](#Arguments-pass-through-to-tasks) for more details.
+- conditonal task execution with when cluase on single task (see bellow for group of tasks)
+
+       context.CreateTarget("Example")
+            .AddTask(x => x.CompileSolutionTask())
+            .AddTask(x => x.PublishNuGetPackageTask("packageId", "pathToNuspec"))
+                .When(c => c.BuildSystems().Jenkins().IsRunningOnJenkins);
+
 <a name="Custom-code"></a>
 ### Custom code / tasks
 
