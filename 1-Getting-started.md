@@ -119,16 +119,16 @@ project.json:
         }
     }`
 
-- Run dotnet restore. It will restore dotnet-flubu package and add it to dotnet tool commands.
+- Run `dotnet restore`. It will restore dotnet-flubu package and add it to dotnet tool commands.
 
-- Run dotnet flubu help. There you will see besided default commands the compile command that we just added.
+- Run `dotnet flubu help`. There you will see besided default commands the compile command that we just added.
 
-- Run dotnet flubu compile It will compile your solution.
+- Run `dotnet flubu compile` It will compile your solution.
 
 ### Run build script with .NET core global tool
 
 - Install flubu global tool: `dotnet tool install --global FlubuCore.GlobalTool`
-- Run dotnet flubu compile It will compile your solution.
+- Run `flubu compile` It will compile your solution.
 
 How to add versioning, run tests, create deploy packages...See examples at [Flubu examples]
 
