@@ -9,7 +9,7 @@
    * [Installation .net core](#Installation-.net-core)
    * [Write and run your first build script in .net core](#Write-and-run-your-first-build-script-in-.net-core)
    * [Run build script Core](#Run-build-script-Core)
-
+   * [Run build script with .NET core global tool] (#Run-build-script-core-with-global-tool)
 # Getting started .net
 
 ## Requirements.net
@@ -125,6 +125,7 @@ project.json:
 
 - Run `dotnet flubu compile` It will compile your solution.
 
+<a name="Run-build-script-core-with-global-tool"></a>
 ### Run build script with .NET core global tool
 
 - Install flubu global tool: `dotnet tool install --global FlubuCore.GlobalTool`
