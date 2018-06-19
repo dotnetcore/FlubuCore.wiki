@@ -63,7 +63,7 @@ Following code will create a new target that will execute a built in task.
     [Target("targetName", "a", "b")]
     [Target("targetName2", "c", "d")]
     [Target("targetName3", "e", "f")]
-    public void Example(ITargetFluentInterface target, string source, string destination)
+    public void Example(ITarget target, string source, string destination)
     {
             target.AddTask(x => x.CopyFileTask(source, destination, true));
     }
