@@ -297,6 +297,38 @@ For above example you would add environment variable from windows command line w
 
 `set flubu_solution=solutionname.sln`
 
+### Pass Console arguments, configuration properties, enviroment variables script properties with FromArg attribute. 
+
+      public class SimpleScript : DefaultBuildScript
+      {
+        [FromArg("-sn", "If true app is deployed on second node. Otherwise not.")]
+        public bool deployOnSecondNode { get; set; }
+
+        protected override void ConfigureBuildProperties(IBuildPropertiesContext context)
+        {
+        }
+
+        protected override void ConfigureTargets(ITaskContext context)
+        {
+            context.CreateTarget("Deploy.Exapmle")
+                .AddTask(x => x.FlubuWebApiTasks().GetTokenTask("user", "pass").SetWebApiBaseUrl("noade1Url"))
+                .AddTask(x => x.FlubuWebApiTasks().UploadPackageTask("packageDir", "*.zip"))
+                .AddTask(x => x.FlubuWebApiTasks().ExecuteScriptTask("Deploy", "DeployScript.cs"))
+                .Group(target =>
+                    {
+                    target.AddTask(x => x.FlubuWebApiTasks().GetTokenTask("user", "pass").SetWebApiBaseUrl("noade2Url"))
+                               .AddTask(x => x.FlubuWebApiTasks().UploadPackageTask("packageDir", "*.zip"))
+                               .AddTask(x => x.FlubuWebApiTasks().ExecuteScriptTask("Deploy", "DeployScript.cs"));
+                     },
+                     when: c => deployOnSecondNode);
+         }
+       }
+
+You could then pass argument to property like so:
+
+`Dotnet flubu Deploy.Example -sn=true`
+
+
 <a name="Referencing-other-assemblies-in-build-script"></a>
 ## Referencing other assemblies in build script
 
