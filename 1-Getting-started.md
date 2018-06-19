@@ -9,7 +9,7 @@
    * [Installation .net core](#Installation-.net-core)
    * [Write and run your first build script in .net core](#Write-and-run-your-first-build-script-in-.net-core)
    * [Run build script Core](#Run-build-script-Core)
-   * [Run build script with .NET core global tool] (#Run-build-script-core-with-global-tool)
+   * [Run build script with .NET core global tool](#Run-build-script-core-with-global-tool)
 # Getting started .net
 
 ## Requirements.net
