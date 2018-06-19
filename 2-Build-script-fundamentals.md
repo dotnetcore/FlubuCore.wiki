@@ -4,6 +4,7 @@
   * [Built in Tasks](#Tasks)
   * [Custom code(custom tasks)](#Custom-code)
   * [Reuse set of tasks in different targets](#Reuse-set-of-tasks)
+  * [Group task and apply When, OnError, Finally on them](#Group-task)
   * [Target dependencies](Target-dependencies)
   * [Async execution of tasks, customCode and dependencies](Async-execution)
   * [Other features](#Other-features)
@@ -152,6 +153,52 @@ Following example shows how to reuse set of tasks in different targets:
             .AddTask(x => x.CopyDirectoryStructureTask(@"Packages\ExampleApp", @"C:\ExampleApp", true).Retry(20, 5000))
             .Do(CreateWebSite)
     }
+<a name="Group-task"></a>
+### Group task and apply When, OnError, Finally on them
+
+-  Conditonal task execution with When clause on group of tasks.
+
+       protected override void ConfigureTargets(ITaskContext context)
+       {
+             context.CreateTarget("Example")
+            .AddCoreTask(x => x.Build())
+            .Group(
+                target =>
+                {
+                    target.AddCoreTask(x => x.Pack());
+                    target.AddCoreTask(x => x.NugetPush("pathToPackage"));
+                },
+                when: c => !c.BuildSystems().Jenkins().IsRunningOnJenkins);
+        }
+
+- Finally on group of tasks: onFinally acts just like finally in try/catch.
+
+        context.CreateTarget("Example")
+                .AddCoreTask(x => x.Build())
+                .Group(
+                    target =>
+                    {
+                        target.AddCoreTask(x => x.Pack());
+                        target.AddCoreTask(x => x.NugetPush("pathToPackage"));
+                    },
+                    onFinally: c =>
+                    {
+                        c.Tasks().DeleteFilesTask("pathToNupkg", "*.*", true).Execute(c);
+                    });
+- OnError on group of tasks:  You can perform some custom action when error occures in any of tasks that are in group.
+
+        context.CreateTarget("Example")
+            .AddCoreTask(x => x.Build())
+            .Group(
+                target =>
+                {
+                    target.AddCoreTask(x => x.Pack());
+                    target.AddCoreTask(x => x.NugetPush("pathToPackage"));
+                },
+                onError: (c, error) =>
+                {
+                   //// some custom action when error occures in any of the task in group.
+                });
 
 <a name="Target-dependencies"></a>
 ### Target dependencies
