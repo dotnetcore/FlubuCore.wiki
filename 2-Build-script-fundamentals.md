@@ -4,7 +4,7 @@
   * [Built in Tasks](#Tasks)
   * [Custom code(custom tasks)](#Custom-code)
   * [Reuse set of tasks in different targets](#Reuse-set-of-tasks)
-  * [Group task and apply When, OnError, Finally on them](#Group-task)
+  * [Group tasks and apply When, OnError, Finally on them](#Group-task)
   * [Target dependencies](Target-dependencies)
   * [Async execution of tasks, customCode and dependencies](Async-execution)
   * [Other features](#Other-features)
@@ -154,7 +154,7 @@ Following example shows how to reuse set of tasks in different targets:
             .Do(CreateWebSite)
     }
 <a name="Group-task"></a>
-### Group task and apply When, OnError, Finally on them
+### Group tasks and apply When, OnError, Finally on them
 
 -  Conditonal task execution with When clause on group of tasks.
 
