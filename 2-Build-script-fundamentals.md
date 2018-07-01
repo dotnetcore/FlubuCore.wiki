@@ -416,6 +416,22 @@ like so:
         }
     }
 
+<a name="Referencing-nuget-packages"></a>
+### Referencing nuget packages
+
+Flubu supports referencing nuget packages. .net core sdk must be installed if u want to reference nuget package because dotnet cli tool is used tp restore to install nuget package.
+
+In the begining of .cs file you have to add following text as comment: //#nuget {PackageId}, {Version}
+
+    //#nuget Newtonsoftjson, 11.0.2
+    public class BuildScript : DefaultBuildScript
+    {
+       public void ReferencedNugetPackage(ITaskContext context)
+        {
+            JsonConvert.SerializeObject("Example");
+        }
+    }
+
 <a name="Load-assembly-by-assembly-full-name"></a>
 ### Load assembly by assembly full name
 
