@@ -16,6 +16,7 @@
   * [Environment variables pass through to tasks](#environment-variables-pass-through-to-tasks) 
 * [Referencing other assemblies in build script](#Referencing-other-assemblies-in-build-script)
    * [Load assembly by relative or full path](#By-assembly-relative-or-full-path)
+   * [Load assembly by referencing nuget package ](#Referencing-nuget-packages)
    * [Load assembly by assembly full name](#Load-assembly-by-assembly-full-name)
    * [Load all assemblies automatically from directory](#Load-all-assemblies-from-directory)
 * [Adding other cs files to build script](#Adding-other-cs-files-to-build-script)
@@ -421,7 +422,8 @@ like so:
 
 Flubu supports referencing nuget packages. .net core sdk must be installed if u want to reference nuget package because dotnet cli tool is used tp restore to install nuget package.
 
-In the begining of .cs file you have to add following text as comment: //#nuget {PackageId}, {Version}
+In the begining of .cs file you have to add following text as comment:
+ //#nuget {PackageId}, {Version}
 
     //#nuget Newtonsoftjson, 11.0.2
     public class BuildScript : DefaultBuildScript
