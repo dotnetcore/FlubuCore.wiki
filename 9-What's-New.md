@@ -1,3 +1,7 @@
+## FlubuCore 2.9.0
+- Added support for referencing a nuget package in build script. https://github.com/flubu-core/flubu.core/wiki/2-Build-script-fundamentals#Referencing-nuget-packages
+- Added support for debugging the script by attaching flubu process to the debuger. https://github.com/flubu-core/flubu.core/wiki/6-Writing-build-script-tests,-debuging-and-running-flubu-tasks-in-other-applications
+
 ## FlubuCore 2.8.2 
 
 - FlubuCore is now available as .net core global tool. `dotnet tool install --global FlubuCore.GlobalTool`
