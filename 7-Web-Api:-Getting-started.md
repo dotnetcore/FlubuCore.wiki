@@ -76,11 +76,11 @@ If u cloned example repository just execute at the root foolder:
 
  `dotnet restore buildscript.csproj ` and `dotnet flubu deploy -s=buildscript\buildscript.cs` in cmd from DeployScriptExample folder
 
-In real case scenario you would probably deploy from your build server after suucesfull build, after merge to release branch, manually execute the job on build server...  
+In real case scenario you would probably deploy from your build server after sucesfull build, after merge to release branch, manually execute the job on build server...  
 
 <a name="Security"></a>
 ### Security 
-As attacker can do alot of damage if it gains access to web api next security measures should be implemented if possible:
+As attacker can do alot of damage if he gains access to web api next security measures should be implemented if possible:
 
 * If possible Flubu web api should not be publicly accessible.
 * Always host web api on https
