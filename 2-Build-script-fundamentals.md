@@ -145,7 +145,7 @@ Following example shows how to reuse set of tasks in different targets:
 
     }
 
-    private void Deploy(ITargetFluentInterface target, string deployPath)
+    private void Deploy(ITarget target, string deployPath)
     {
         target
             .AddTask(x => x.IisTasks().CreateAppPoolTask("Example app pool").Mode(CreateApplicationPoolMode.DoNothingIfExists))
