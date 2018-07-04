@@ -3,7 +3,7 @@
 * [Targets](#Targets)
   * [Built in Tasks](#Tasks)
   * [Custom code(custom tasks)](#Custom-code)
-  * [Run any program in build script with RunProgramTask(#Run-any-program)]
+  * [Run any program in build script with RunProgramTask](#Run-any-program)
   * [Reuse set of tasks in different targets](#Reuse-set-of-tasks)
   * [Group tasks and apply When, OnError, Finally on them](#Group-task)
   * [Target dependencies](Target-dependencies)
