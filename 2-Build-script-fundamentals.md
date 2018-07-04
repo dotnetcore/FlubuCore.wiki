@@ -147,7 +147,7 @@ Linux Example:
 
     protected override void ConfigureTargets(ITaskContext session)
     {
-         var runExternalProgramExample = session.CreateTarget("run.libz")
+         var runExternalProgramExample = session.CreateTarget("systemctl.example")
             .AddTask(x => x.RunProgramTask(@"systemctl")             
                 .WithArguments("start")
                 .WithArguments("nginx.service"));
