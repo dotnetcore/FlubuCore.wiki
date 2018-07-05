@@ -1,6 +1,8 @@
 =Tasks=
 
-See code documentation for detailed task documentation.
+Here you can find list of build in tasks with short description that FlubuCore has to offer.  See code documentation for detailed task documentation.
+
+Links on tasks(detailed documentation of tasks) do not work.
 
 ===Tasks===
 |=Task name|=description|
