@@ -129,7 +129,7 @@ project.json:
 
 - .net core sdk 2.1.300 or greater must be installed.
 - Install flubu global tool: `dotnet tool install --global FlubuCore.GlobalTool`
-- Run `flubu compile` It will compile your solution.
+- Run `flubu compile` where build script is located. It will compile your solution.
 
 How to add versioning, run tests, create deploy packages...See examples at [Flubu examples]
 
