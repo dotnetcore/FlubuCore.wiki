@@ -3,7 +3,7 @@
 * [Targets](#Targets)
   * [Built in Tasks](#Tasks)
   * [Custom code(custom tasks)](#Custom-code)
-  * [Run any program in build script with RunProgramTask](#Run-any-program)
+  * [Run any program or command in build script with RunProgramTask](#Run-any-program)
   * [Reuse set of tasks in different targets](#Reuse-set-of-tasks)
   * [Group tasks and apply When, OnError, Finally on them](#Group-task)
   * [Target dependencies](Target-dependencies)
@@ -130,9 +130,7 @@ You can also pass arguments to custom code like so:
          context.Tasks().NUnitTaskForNunitV3("project name").Execute(context);
      }
 <a name="Run-any-program"></a>
-### Run any program in build script with RunProgramTask
-
-You can run any program or command with RunProgramTask.
+### Run any program or command in build script with RunProgramTask
 
     protected override void ConfigureTargets(ITaskContext session)
     {
