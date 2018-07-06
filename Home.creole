@@ -24,7 +24,7 @@ Have any questions? Ask us on [[Gitter|https://gitter.im/FlubuCore/Lobby]]
 * [[Reference any .net library or c# source code file in buildscript. Now also available option to reference nuget package in build script.|https://github.com/flubu-core/flubu.core/wiki/2-Build-script-fundamentals#Referencing-other-assemblies-in-build-script]]
 * [[Write tests, debug your build script.|https://github.com/flubu-core/flubu.core/wiki/6-Writing-build-script-tests,-debuging-and-running-flubu-tasks-in-other-applications]]
 * [[Use flubu tasks in any other .net application.|(https://github.com/flubu-core/examples/blob/master/NetCore_csproj/BuildScript/BuildScriptTests.cs]]
-* [[Web api is available for flubu. Useful for automated deployments remotely.|(https://github.com/flubu-core/flubu.core/wiki/7-Web-Api:-Getting-started]]
+* [[Web api is available for flubu. Useful for automated deployments remotely.|https://github.com/flubu-core/flubu.core/wiki/7-Web-Api:-Getting-started]]
 * [[Write your own flubu tasks and extend flubu fluent interface with them.|https://github.com/flubu-core/flubu.core/wiki/5-Flubu-Task-Plugins]]
 
 [[Release notes|https://github.com/flubu-core/flubu.core/blob/master/FlubuCore.ProjectVersion.txt]]
