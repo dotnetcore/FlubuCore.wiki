@@ -21,6 +21,7 @@ public class BuildScript : DefaultBuildScript
        context.Tasks().ExampleFlubuPluginTask()
            .Message("some example message from plugin").Execute(context);
    }
+}
 ```
 ### How to create your own task plugin 
 * Create new project in vs FlubuCore.{PluginName}
