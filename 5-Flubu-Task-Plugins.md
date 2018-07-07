@@ -67,10 +67,9 @@ namespace FlubuCore.Context.FluentInterface.Interfaces
 }
 ```
 * It is recommended that you add task to ICoreTaskFluentInterface or  ITaskFluentInterface
-* Add the FlubuCore.ExamplePlugin assembly to FlubuLib directory so that the assembly get's loaded automatically when flubu script is executed or add #ass directive to build script. For more information see BuildScript fundamentals on wiki.
+* Most elegant way to add the plugin is to add nuget reference with nuget directive ```//#nuget {PluginNugetId}, {Version}}``` Alternativly you can add the FlubuCore.ExamplePlugin assembly to FlubuLib directory so that the assembly get's loaded automatically when flubu script is executed or add #ass directive to build script. For more information see BuildScript fundamentals on wiki.
 * We would be very glad if you add your plugin to the nuget repository. It would be great if the plugin name would start 
-  with FlubuCore so others can find it. It would be also very convinient that nuget copies assembly automatically to 
-  FlubuLib directory so that the user who uses the plugin can just start using your plugin.
+  with FlubuCore so others can find it.
 
 * you can see whole example plugin code [here](https://github.com/flubu-core/examples/tree/master/FlubuCustomTaskPluginAndLoadAssembliesFromDirectoryExample)
  
