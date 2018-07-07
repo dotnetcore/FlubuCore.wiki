@@ -3,21 +3,24 @@ You can write your own tasks for flubu and extend flubu fluent interface with th
 When fluent interface will be extended with your custom task you could simply add it to the target or execute it with Do task with the following example code:
 
 ```c# 
-protected override void ConfigureTargets(ITaskContext context)
+//#nuget FlubuCore.ExamplePlugin, 1.0.1
+public class BuildScript : DefaultBuildScript
 {
-     context.CreateTarget("FlubuPlugin.Example")
-        .SetAsDefault()
-        .Do(DoPluginExample);
+    protected override void ConfigureTargets(ITaskContext context)
+    {
+        context.CreateTarget("FlubuPlugin.Example")
+           .SetAsDefault()
+           .Do(DoPluginExample);
 
-    context.CreateTarget("FlubuPlugin.Example2")
-        .AddTask(x => x.ExampleFlubuPluginTask());
-}
+       context.CreateTarget("FlubuPlugin.Example2")
+           .AddTask(x => x.ExampleFlubuPluginTask());
+    }
 
-private void DoPluginExample(ITaskContext context)
-{
-    context.Tasks().ExampleFlubuPluginTask()
-        .Message("some example message from plugin").Execute(context);
-}
+   private void DoPluginExample(ITaskContext context)
+   {
+       context.Tasks().ExampleFlubuPluginTask()
+           .Message("some example message from plugin").Execute(context);
+   }
 ```
 ### How to create your own task plugin 
 * Create new project in vs FlubuCore.{PluginName}
