@@ -29,8 +29,7 @@ Option can be found under Tools->Options->Debugging->General->Require source cod
 
             context.LogInfo("Debugger attached.");
         }
-* Run build script with FlubuCore and attach debugger to FlubuCore process. FlubuCore procces name vary depending on which  
-  FlubuCore runner you are using
+* Run build script and attach debugger to FlubuCore process. FlubuCore process name vary depending on which FlubuCore "runner" you are using.
 
 * * FlubuCore.Runner - You have to attach debugger to process named build.exe
 * * dotnet-flubu Cli tool - You have to attach debugger to right process named dotnet
