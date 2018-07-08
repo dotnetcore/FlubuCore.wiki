@@ -4,6 +4,8 @@ Wiki coming soon. Meanwhile see simple test to get you started: https://github.c
 
 If needed you can debug build script through test.
 
+You can use flubu task in other .net applications just like in above test example.
+
 ### Debugging build script by attaching to running process
 You can debug build script by attaching debuger to Flubu process. 
 
