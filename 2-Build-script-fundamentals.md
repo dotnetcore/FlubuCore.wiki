@@ -7,7 +7,7 @@
   * [Reuse set of tasks in different targets](#Reuse-set-of-tasks)
   * [Group tasks and apply When, OnError, Finally on them](#Group-task)
   * [Target dependencies](Target-dependencies)
-  * [Async execution of tasks, customCode and dependencies](Async-execution)
+  * [Async execution of tasks, customCode and dependencies](#Async-execution)
   * [Other features](#Other-features)
 * [Build properties](#Build-properties)
   * [Predefined build properties](#Predefined-build-properties)
