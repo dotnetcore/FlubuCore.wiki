@@ -18,7 +18,7 @@ Web Api supports:
 - Uploading flubu scripts to the server where web api is deployed.
 
 In this getting started tutorial we will:
-- Deploy web api to the server.
+- Deploy FlubuCore web api to the server.
 - Write deployment script that will deploy mvc example application on the sever.
 - Write build script that will upload deployment package of the example application to the server and execute deployment script that we wrote.
 - Run deployment script through build script remotely.
@@ -33,7 +33,7 @@ In this getting started tutorial we will:
 - Get web api deploy package from https://github.com/flubu-core/flubu.core/releases.
 - Copy web api deployment package to the server where you want to execute flubu script.
 - Unzip the package.
-- Set web api deployment configuration settings in the unzipped DeploymentConfig.json file. More about specific deployment config settings can be found here:  TODO
+- Set web api deployment configuration settings in the unzipped DeploymentConfig.json file. More about specific deployment config settings can be found in the configuration file.
 - On windows server run deploy.bat to deploy the web api
 - On linux/mac server run: dotnet restore and after that: dotnet flubu -s=deploymentscript.cs
 - On deployed localtion run dotnet FlubuCore.WebApi.dll to selfhost web api. You can ofcourse also host it for example on iis...
