@@ -10,7 +10,7 @@ You can use flubu task in other .net applications just like in above test exampl
 You can debug build script by attaching debuger to Flubu process. 
 
 * Because Flubu alters build script slightly you have to disable option 'Require source code files to exactly match the original version' in visual studio.
-Option can be found under Tools->Options->Debugging->General->Require source code files to exactly match the original version. Not sure for VS code if some settings have to be changed.
+Option can be found under Tools->Options->Debugging->General->Require source code files to exactly match the original version. Not sure for VS code if any settings have to be changed.
 * It is advised to use  WaitForDebugger extension method on ITaskContext before first break point
 
         protected override void ConfigureTargets(ITaskContext context)
