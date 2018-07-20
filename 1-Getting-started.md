@@ -58,7 +58,8 @@ Following code adds compile target to flubu commands. Compile target compiles th
 
 - Run build.exe compile. It will compile your solution.
 
-How to add versioning, run tests, create deploy packages...See examples at [Flubu examples]
+This is very basic build script just for you to see how simple it is to get you started. FlubuCore has to offer a lot more of amazing features. Read more about them at [Build script fundamentals] 
+alternatively you can take a look at [.net example] and see most of main features in action. 
 
 <a name="Getting-started-.net-core"></a>
 # Getting started .net core
@@ -131,8 +132,11 @@ project.json:
 - Install flubu global tool: `dotnet tool install --global FlubuCore.GlobalTool`
 - Run `flubu compile` where build script is located. It will compile your solution.
 
-How to add versioning, run tests, create deploy packages...See examples at [Flubu examples]
+This is very basic build script just for you to see how simple it is to get you started. FlubuCore has to offer a lot more of amazing features. Read more about them at [Build script fundamentals] 
+alternatively you can take a look at [.net core example] and see most of main features in action.
 
   [csproj.png]: https://bitbucket.org/repo/Bnjqgy/images/3977856142-csproj.png
   [projectjson.png]: https://bitbucket.org/repo/Bnjqgy/images/2485583270-projectjson.png
   [Flubu examples]: https://github.com/flubu-core/examples
+  [Build script fundamentals]  https://github.com/flubu-core/flubu.core/wiki/2-Build-script-fundamentals
+  [.net example] https://github.com/flubu-core/examples/blob/master/NetCore_csproj/BuildScript/BuildScript.cs
