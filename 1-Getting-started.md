@@ -139,5 +139,5 @@ alternatively you can take a look at [.net core examples] and see most of main f
   [projectjson.png]: https://bitbucket.org/repo/Bnjqgy/images/2485583270-projectjson.png
   [Flubu examples]: https://github.com/flubu-core/examples
   [Build script fundamentals]:  https://github.com/flubu-core/flubu.core/wiki/2-Build-script-fundamentals
-  [.net example]: https://github.com/flubu-core/examples/blob/master/MVC_NET4.61/BuildScripts/BuildScript.cs
-  [.net core example]: https://github.com/flubu-core/examples/blob/master/NetCore_csproj/BuildScript/BuildScript.cs
+  [.net examples]: https://github.com/flubu-core/examples/blob/master/MVC_NET4.61/BuildScripts/BuildScript.cs
+  [.net core examples]: https://github.com/flubu-core/examples/blob/master/NetCore_csproj/BuildScript/BuildScript.cs
