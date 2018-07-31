@@ -11,11 +11,13 @@
   * [Other features](#Other-features)
 * [Build properties](#Build-properties)
   * [Predefined build properties](#Predefined-build-properties)
-* [Script arguments](#Script-arguments)
-  * [Arguments pass through to tasks](#Arguments-pass-through-to-tasks) 
-  * [Configuration pass through to tasks](#Configuration-pass-through-to-tasks)  
-  * [Environment variables pass through to tasks](#environment-variables-pass-through-to-tasks) 
-* [Referencing other assemblies in build script](#Referencing-other-assemblies-in-build-script)
+* [Pass console arguments to build script]](#Script-arguments)
+  * [Pass console arguments, settings from json configuration file, environment variables with ForMember to tasks.](#Arguments-pass-through-to-tasks) 
+  * [Pass settings from json configuration file to build script ](#Configuration-pass-through-to-tasks)  
+  * [Pass environment variables to build script](#environment-variables-pass-through-to-tasks)   
+  * [Pass console arguments, settings from json configuration file, environment variables with FromArg attribute to 
+    build script properties.](#FromArg)
+* [Referencing external assemblies in build script](#Referencing-other-assemblies-in-build-script)
    * [Load assembly by relative or full path](#By-assembly-relative-or-full-path)
    * [Load assembly by referencing nuget package ](#Referencing-nuget-packages)
    * [Load assembly by assembly full name](#Load-assembly-by-assembly-full-name)
@@ -85,9 +87,9 @@ Following example executes 2 core tasks in a target. Order of execution is the s
 
 All Tasks also have following methods
 - `.Finally(c => { c.LogInfo("Example");}))` - Finally block acts just like finally in try catch
-- `.OnError((c, ex) => { c.LogInfo("Example");}))` - ou can perform some custom action when error occures on single task
-- `.Retry(5, 1000)` - Retry mechanism
-- `.DoNotFailOnError()` - script does not fail in case of exception.
+- `.OnError((c, ex) => { c.LogInfo("Example");}))` - onError can perform some custom action when error occurs on single task
+- `.Retry(5, 1000)` - Retry mechanism. You can apply specific condition when retry mechanism will retry task..
+- `.DoNotFailOnError()` - script does not fail in case of exception. You can apply specific condition when task will not fail. 
 - `.NoLog()` - Nothing is logged by flubu runner if applied.
 - `.SetDescription()` - Overrides the default help description of the task.
 - `.ForMember()` - pass through script argument to method or property. See [Arguments pass through to tasks](#Arguments-pass-through-to-tasks) for more details.
@@ -267,7 +269,7 @@ Async and sync methods can also be mixed
          .DoAsync(SomeCustomAsyncMethod2)
          .DoAsync(SomeCustomAsyncMethod3);
 
-The code above will first execute 2 nunit tasks asynchrounusly and wait for both tasks to finish. Then it will Execute SomeCustomMethod synchrounosly. After it is Finished Code from SomeCustomAsyncMethod2 and SomeCustomAsyncMethod3 will be executed asynchrounosly.
+The code above will first execute 2 nunit tasks asynchronously and wait for both tasks to finish. Then it will execute SomeCustomMethod synchrounosly. After it is finished code from SomeCustomAsyncMethod2 and SomeCustomAsyncMethod3 will be executed asynchronously.
 
 <a name="Other-features"></a>
 ### Other features
@@ -298,7 +300,7 @@ Following example show how to share nunit console path across various nunit targ
                 .AddTask(x => x.NUnitTaskForNunitV3("FlubuExample.Tests2"));
         }
 
-If nunit console path would not be set you would have to set it in each task seperatly.
+If nunit console path would not be set in build properties you would have to set it in each task separately.
 
 like so:
 
@@ -343,14 +345,14 @@ You can pass arguments to script from flubu runner or flubu cli tool like so:
        
 Then execute build script like so
 
-`build.exe compile -solution=someSolution.sln`
+`flubu.exe compile -solution=someSolution.sln`
 
 `dotnet flubu compile -solution=someSolution.sln`
 
 <a name="Arguments-pass-through-to-tasks"></a>
 ### Arguments pass through to tasks 
 
-There is an alternative more sophisticated way to pass argument to script from flubu runner than in an example above:
+There is an alternative more sophisticated way to pass argument to script from Flubu runner to tasks fluent methods or task properties than in an example above:
 
     protected override void ConfigureTargets(ITaskContext context)
     {
@@ -364,12 +366,12 @@ There is an alternative more sophisticated way to pass argument to script from f
 * Third optional parameter is help that it will be displayed in Target help. If parameter is not set then default generated help will be displayed.
 
 <a name="Configuration-pass-through-to-tasks"></a>
-### Configuration pass through to tasks  
+### Pass settings from json configuration file to build script  
 
-You can also put script arguments to configuration file.
+You can also set script arguments from json configuration file settings.
 
- * Create file flubusettings.json where flubu runner is located.
- * Add arument key and value to file in json format.
+ * Create file FlubuSettings.json where Flubu runner is located.
+ * Add argument key and value to file in json format.
  * For above example json file would look like this:
 
    `{
@@ -379,13 +381,14 @@ You can also put script arguments to configuration file.
 
 <a name="environment-variables-pass-through-to-tasks"></a>
 ### Environment variables pass through to tasks 
-You can also put script arguments to environment variables. environment variables must have prefix flubu_
+You can also set script arguments through environment variables. environment variables must have prefix flubu_
 
 For above example you would add environment variable from windows command line with the following command:
 
 `set flubu_solution=solutionname.sln`
 
-### Pass Console arguments, configuration properties, enviroment variables script properties with FromArg attribute. 
+<a name="FromArg"></a>
+### Pass Console arguments, settings from json configuration file, environment variables script properties with FromArg attribute to Property. 
 
       public class SimpleScript : DefaultBuildScript
       {
@@ -412,20 +415,24 @@ For above example you would add environment variable from windows command line w
          }
        }
 
-You could then pass argument to property like so:
+You could then pass console argument to property like so:
 
 `Dotnet flubu Deploy.Example -sn=true`
 
+You could of course also create json configuration file or set environment variable.
+You don't need to put FromArg attribute on property. then key is the same as property name.
 
 <a name="Referencing-other-assemblies-in-build-script"></a>
 ## Referencing other assemblies in build script
+
+All assembly references that flubu does not add by default must be added with directives. Flubu adds most commonly used system assemblies and some other external like newtonsoft.json.
 
 External references can be referenced in three ways:
 
 <a name="By-assembly-relative-or-full-path"></a>
 ### By assembly relative or full path
 
-In the begining of .cs file you have to add following text as comment: \#ass {PathToAssembly}.
+In the begining of .cs file you have to add following text as comment: //#ass {PathToAssembly}.
 
 like so:
 
@@ -441,7 +448,7 @@ like so:
 <a name="Referencing-nuget-packages"></a>
 ### Referencing nuget packages
 
-Flubu supports referencing nuget packages. .net core sdk must be installed if u want to reference nuget package because dotnet cli tool is used tp restore to install nuget package.
+Flubu supports referencing nuget packages. .net core sdk must be installed if u want to reference nuget package because dotnet cli tool is used to restore nuget packages.
 
 In the begining of .cs file you have to add following text as comment:
  //#nuget {PackageId}, {Version}
@@ -483,8 +490,9 @@ Flubu can load all external assemblies for you automatically from directory (ass
 
 By default flubu loads all assemblies from directory FlubuLib. Just create the directory at the flubu runner location and put assemblies in that directory. You can specify directory in flubu runner like so:
 
-`build.exe -ass=somedirectory`
+`flubu.exe -ass=somedirectory`
 
+`dotnet flubu -ass=somedirectory`
 or you can put ass key into flubusettings.json file like so:
 
     `{
@@ -493,7 +501,7 @@ or you can put ass key into flubusettings.json file like so:
     }` 
 
 <a name="Adding-other-cs-files-to-build-script"></a>
-## Adding other cs files to build script
+## Adding other .cs files to build script
 
 In the begining of buildscript .cs file you have to add following text as comment: *\#imp {PathToCsFile}.*
 
