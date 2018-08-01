@@ -354,7 +354,7 @@ All of them can be overriden.
 
 First parameter in FromArg attribute is the argument key. Second is the help description of the property shown in flubu runner. You actually don't need to put attribute on property. In this case key is the same as property name and help is not shown for property in build script runner.
 
-Property types that are supported: string, boolean, int, long, decimal, double, DateTime
+Property types that are supported: string, boolean, int, long, decimal, double, DateTime.
 
 <a name="Command-line-argument"></a>
 ### Passing command line argument to build script property.
