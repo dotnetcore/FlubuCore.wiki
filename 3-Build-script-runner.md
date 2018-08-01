@@ -8,19 +8,19 @@ In .net core you run flubu build scripts with dotnet command line tool. Add Flub
 Usage
 -----
 
-.net core usage: `dotnet flubu {TargetToExecute} {Command arguments}`
+.net core usage: `dotnet flubu {TargetToExecute} {Flubu options} {build script arguments}`
 
-.net core global tool usage: `flubu {TargetToExecute} {Command arguments}`
+.net core global tool usage: `flubu {TargetToExecute} {Flubu options} {build script arguments}`
 
-.net usage: build.exe `{TargetToExecute} {Command arguments}`
+.net usage: build.exe `{TargetToExecute} {Flubu options} {build script arguments}`
 
 #### Multiple target execution
 
-.net core usage: dotnet flubu {TargetToExecute} {TargetToExecute2} {TargetToExecute3...} {Command arguments}
+.net core usage: dotnet flubu {TargetToExecute} {TargetToExecute2} {TargetToExecute3...} {Options}
 
-.net usage: build.exe {TargetToExecute} {TargetToExecute2} {TargetToExecute3...}{Command arguments}
+.net usage: build.exe {TargetToExecute} {TargetToExecute2} {TargetToExecute3...} {Options}
 
-### Commands
+### Flubu options
 
 -?|-h|--help | Displays flubu help.
 
