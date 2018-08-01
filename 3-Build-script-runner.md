@@ -52,7 +52,7 @@ It displays all tasks with description that will be executed by target. It also 
 
 `build.exe compile -s=Scripts\\MyBuildscript.cs`
 
-`dotnet flubu compile -s=Scripts\\MyBuildscript.cs`
+`dotnet flubu compile -s=Scripts/MyBuildscript.cs`
 
 `dotnet flubu --help`
 
