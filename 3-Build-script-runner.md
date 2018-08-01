@@ -3,7 +3,7 @@ Build script runner
 
 In .net you run flubu build scripts with console application build.exe. Add Flubu.Runner nuget to get the console application.
 
-In .net core you run flubu build scripts with dotnet command line tool. Add FlubuCore nuget. You also have to add dotnet-flubu as dotnet cli tool reference to project. How to add it as dotnet cli tool see getting started section.
+In .net core you run flubu build scripts with dotnet command line tool or global tool. Add FlubuCore nuget. You also have to add dotnet-flubu as dotnet cli tool reference to project. How to add it as dotnet cli tool see getting started section.
 
 Usage
 -----
