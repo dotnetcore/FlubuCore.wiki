@@ -386,9 +386,9 @@ For above example you would add environment variable from windows command line w
 `set flubu_sn=true`
 
 <a name="Arguments-pass-through-to-tasks"></a>
-### Arguments pass through to tasks 
+### Pass console arguments, settings from json configuration file, environment variables with ForMember to tasks.
 
-There is an alternative more sophisticated way to pass arguments, settings and enviroment variables to tasks
+There is an alternative more sophisticated way to pass console arguments, settings and environment variables to tasks
 
     protected override void ConfigureTargets(ITaskContext context)
     {
