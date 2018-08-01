@@ -12,11 +12,7 @@
 * [Build properties](#Build-properties)
   * [Predefined build properties](#Predefined-build-properties)
 * [Pass command line arguments, settings from json configuration file or environment variables to your build script properties.](#Script-arguments)
-  * [Passing command line argument to build script property.](#Command-line-argument)
-  * [Passing settings from json configuration file to build script property.](#json-configuration-file)
-  * [Passing environment variables to build script property.](#environment-variable)
-  * [Pass console arguments, settings from json configuration file, environment variables with ForMember to tasks.](#Arguments-pass-through-to-tasks) 
- 
+* [Pass command line arguments, settings from json configuration file, environment variables with ForMember to tasks.](#Arguments-pass-through-to-tasks)  
 * [Referencing external assemblies in build script](#Referencing-other-assemblies-in-build-script)
    * [Load assembly by relative or full path](#By-assembly-relative-or-full-path)
    * [Load assembly by referencing nuget package ](#Referencing-nuget-packages)
@@ -281,7 +277,6 @@ The code above will first execute 2 nunit tasks asynchronously and wait for both
 <a name="Build-properties"></a>
 ## Build properties
 
-
 You can define various build properties in ConfigureBuildProperties method to share them in different tasks and custom code.
 
 Following example show how to share nunit console path across various nunit targets/tasks.
@@ -386,7 +381,7 @@ For above example you would add environment variable from windows command line w
 `set flubu_sn=true`
 
 <a name="Arguments-pass-through-to-tasks"></a>
-### Pass console arguments, settings from json configuration file, environment variables with ForMember to tasks.
+## Pass console arguments, settings from json configuration file, environment variables with ForMember to tasks.
 
 There is an alternative more sophisticated way to pass console arguments, settings and environment variables to tasks
 
