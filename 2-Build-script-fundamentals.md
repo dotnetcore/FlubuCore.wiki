@@ -401,7 +401,7 @@ There is an alternative more sophisticated way to pass console arguments, settin
 <a name="Referencing-other-assemblies-in-build-script"></a>
 ## Referencing other assemblies in build script
 
-All assembly references that flubu does not add by default must be added with directives. Flubu adds most commonly used system assemblies and some other external like newtonsoft.json.
+All assembly references that flubu does not add by default must be added with directives. Flubu adds most commonly used system assemblies and some other external assemblies like newtonsoft.json.
 
 External references can be referenced in three ways:
 
