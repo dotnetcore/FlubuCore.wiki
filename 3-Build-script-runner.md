@@ -58,14 +58,14 @@ It displays all tasks with description that will be executed by target. It also 
 
 ### Default build script locations
 
-- “buildscript.cs”
+- “BuildScript.cs”
 
-- “deployscript.cs”
+- “DeployScript.cs”
 
-- “buildscript\\buildscript.cs”
+- “BuildScript/BuildScript.cs”
 
-- “buildscript\\deployscript.cs”
+- “buildscript/deployscript.cs”
 
-- “buildscripts\\buildscript.cs”
+- “buildscripts/buildscript.cs”
 
-- “buildscripts\\deployscript.cs”
+- “buildscripts/deployscript.cs”
