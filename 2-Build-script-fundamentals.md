@@ -11,12 +11,12 @@
   * [Other features](#Other-features)
 * [Build properties](#Build-properties)
   * [Predefined build properties](#Predefined-build-properties)
-* [Pass console arguments to build script]](#Script-arguments)
+* [Pass command line arguments, settings from json configuration file or environment variables to your build script properties.](#Script-arguments)
+  * [Passing command line argument to build script property.](#Command-line-argument)
+  * [Passing settings from json configuration file to build script property.](#json-configuration-file)
+  * [Passing environment variables to build script property.](#environment-variable)
   * [Pass console arguments, settings from json configuration file, environment variables with ForMember to tasks.](#Arguments-pass-through-to-tasks) 
-  * [Pass settings from json configuration file to build script ](#Configuration-pass-through-to-tasks)  
-  * [Pass environment variables to build script](#environment-variables-pass-through-to-tasks)   
-  * [Pass console arguments, settings from json configuration file, environment variables with FromArg attribute to 
-    build script properties.](#FromArg)
+ 
 * [Referencing external assemblies in build script](#Referencing-other-assemblies-in-build-script)
    * [Load assembly by relative or full path](#By-assembly-relative-or-full-path)
    * [Load assembly by referencing nuget package ](#Referencing-nuget-packages)
@@ -332,72 +332,14 @@ Available predefined build properties:
 All of them can be overriden.
 
 <a name="Script-arguments"></a>
-## Script arguments
+## Pass command line arguments, settings from json configuration file or environment variables to your build script properties.
 
-You can pass arguments to script from flubu runner or flubu cli tool like so:
-
-    protected override void ConfigureTargets(ITaskContext context)
-    {
-        var solutionFileName = context.ScriptArgs["solution"];
-        context.CreateTarget("compile")
-            .AddTask(x => x.CompileSolutionTask(solutionFileName, "Release"));
-    }
-       
-Then execute build script like so
-
-`flubu.exe compile -solution=someSolution.sln`
-
-`dotnet flubu compile -solution=someSolution.sln`
-
-<a name="Arguments-pass-through-to-tasks"></a>
-### Arguments pass through to tasks 
-
-There is an alternative more sophisticated way to pass argument to script from Flubu runner to tasks fluent methods or task properties than in an example above:
-
-    protected override void ConfigureTargets(ITaskContext context)
-    {
-        context.CreateTarget("compile")
-            .AddTask(x => x.CompileSolutionTask()
-                .ForMember(y => y.SolutionFileName("someSolution.sln"), "solution", "The solution to build."));
-    }
-
-* First parameter is the method or property script argument will be passed through. values passed to method are default values if argument is not specified when running the build script.
-* Second parameter is the argument key
-* Third optional parameter is help that it will be displayed in Target help. If parameter is not set then default generated help will be displayed.
-
-<a name="Configuration-pass-through-to-tasks"></a>
-### Pass settings from json configuration file to build script  
-
-You can also set script arguments from json configuration file settings.
-
- * Create file FlubuSettings.json where Flubu runner is located.
- * Add argument key and value to file in json format.
- * For above example json file would look like this:
-
-   `{
-      "solution" : "solutioname.sln",
-      "SomeOtherKey" : "SomeOtherValue"
-    }` 
-
-<a name="environment-variables-pass-through-to-tasks"></a>
-### Environment variables pass through to tasks 
-You can also set script arguments through environment variables. environment variables must have prefix flubu_
-
-For above example you would add environment variable from windows command line with the following command:
-
-`set flubu_solution=solutionname.sln`
-
-<a name="FromArg"></a>
-### Pass Console arguments, settings from json configuration file, environment variables script properties with FromArg attribute to Property. 
+ You can pass command line arguments, settings from json configuration file or environment variables to your build script properties by adding FromArg attribute to property. 
 
       public class SimpleScript : DefaultBuildScript
       {
         [FromArg("-sn", "If true app is deployed on second node. Otherwise not.")]
-        public bool deployOnSecondNode { get; set; }
-
-        protected override void ConfigureBuildProperties(IBuildPropertiesContext context)
-        {
-        }
+        public bool deployOnSecondNode { get; set; }        
 
         protected override void ConfigureTargets(ITaskContext context)
         {
@@ -411,16 +353,55 @@ For above example you would add environment variable from windows command line w
                                .AddTask(x => x.FlubuWebApiTasks().UploadPackageTask("packageDir", "*.zip"))
                                .AddTask(x => x.FlubuWebApiTasks().ExecuteScriptTask("Deploy", "DeployScript.cs"));
                      },
-                     when: c => deployOnSecondNode);
-         }
-       }
+                     when: c => deployOnSecondNode);         
+        }
+      }
 
-You could then pass console argument to property like so:
+First parameter in FromArg attribute is the argument key. Second is the help description of the property shown in flubu runner. You actually don't need to put attribute on property. In this case key is the same as property name and help is not shown for property in build script runner.
 
-`Dotnet flubu Deploy.Example -sn=true`
+<a name="Command-line-argument"></a>
+### Passing command line argument to build script property.
 
-You could of course also create json configuration file or set environment variable.
-You don't need to put FromArg attribute on property. then key is the same as property name.
+ `Dotnet flubu Deploy.Example -sn=true`
+
+<a name="json-configuration-file"></a>
+### Passing setting from json configuration file to build script property
+
+ * Create file FlubuSettings.json where Flubu runner is located.
+ * Add argument key and value to file in json format.
+ * For above example json file would look like this:
+
+   `{
+      "sn" : "true",
+      "SomeOtherKey" : "SomeOtherValue"
+    }` 
+
+<a name="enviroment-variable"></a>
+### Passing enviroment variable to build script property
+
+You can also set script arguments through environment variables. environment variables must have prefix flubu_
+
+For above example you would add environment variable from windows command line with the following command:
+
+`set flubu_sn=true`
+
+<a name="Arguments-pass-through-to-tasks"></a>
+### Arguments pass through to tasks 
+
+There is an alternative more sophisticated way to pass arguments, settings and enviroment variables to tasks
+
+    protected override void ConfigureTargets(ITaskContext context)
+    {
+        context.CreateTarget("compile")
+            .AddTask(x => x.CompileSolutionTask()
+                .ForMember(y => y.SolutionFileName("someSolution.sln"), "solution", "The solution to build."));
+    }
+
+* First parameter is the method or property argument will be passed through. values set in method parameters are default values if argument is not specified when running the build script.
+* Second parameter is the argument key.
+* Third optional parameter is help that it will be displayed in detailed target help. If parameter is not set then default generated help will be displayed.
+
+ `Dotnet flubu compile -solution=someothersolution.sln`
 
 <a name="Referencing-other-assemblies-in-build-script"></a>
 ## Referencing other assemblies in build script
