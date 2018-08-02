@@ -13,7 +13,7 @@
 # Getting started .NET
 ## Requirements .NET
 
-Build script project where FlubuCore is referenced must target .NET framework 4.62 or greater. If that is not possible you can use [Flubu] version 2.64 or less which only requires .NET Framework 4.0. To run build script with FlubuCore runner .net runtime 4.0 or greater is required.
+Build script project where FlubuCore is referenced must target .NET framework 4.62 or greater. If this is not possible you can use [Flubu] version 2.64 or less which only requires .NET Framework 4.0. To run build script with FlubuCore runner .net runtime 4.0 or greater is required.
 
 <a name="Installation.net"></a>
 ## Installation .NET
