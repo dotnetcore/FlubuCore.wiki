@@ -9,6 +9,7 @@ Here you can find list of FlubuCore built in tasks with short description. Each 
 |FetchVersionFromExternalSourceTask|Task fetches build version from external source(Appveyor).|
 |GenerateCommonAssemlbyInfoTask|Task generates common assembly info for solution|
 |NUnitTask|Task runs nunit tests|
+|XunitTask|Task runs xunit tests|
 |NUnitWithDotCoverTaskTask | runs nunit tests in combination with dotCover test coverage analysis|
 |PublishNugetPackageTask|Task publishes nuget package to specified nuget server |
 |NugetCmdLineTask| Manipulate nugets with nuget.exe  |
@@ -18,6 +19,7 @@ Here you can find list of FlubuCore built in tasks with short description. Each 
 |ControlServiceTask|Control windows service with sc.exe command.|
 |CreateWindowsServiceTask|Creates windows service with sc.exe command.|
 |ExecutePowerShellScriptTask|Executes specified power shell script.|
+|SqlCmdTask| Execute SQL script files with sqlcmd.exe |
 |CreateAppPoolTask|Task creates new application pool in iis.|
 |ControlAppPoolTask|Task can start/stop application pool.|
 |DeleteAppPoolTask|Task deletes specified application pool.|
@@ -50,6 +52,7 @@ Here you can find list of FlubuCore built in tasks with short description. Each 
 |DotnetNugetPushTask|Pushes the nuget package to the nuget server.
 |DotnetTestTask|Runs tests using a test runner specified in the project.json / csproj.
 |DotnetCleanTask| Cleans the output of a project.
+|DotnetEfTasks| Various entity framework tasks.
 |UpdateNetCoreVersionTask| Updates the version in csproj / project.json file
 |SshComandLinuxTask| Runs specified command on the remote host.
 |SshCopyLinuxTask|Copy projects/files to the remote host.
