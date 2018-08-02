@@ -1,28 +1,28 @@
 # Table of Contents
-* [Getting started .net](#Gettingstarted.net)
-   * [Requirements .net](#Requirements.net)
-   * [Installation .net](#Installation.net)
+* [Getting started .NET](#Gettingstarted.net)
+   * [Requirements .NET](#Requirements.net)
+   * [Installation .NET](#Installation.net)
    * [Write and run your first build script in .net](#write-and-run)
    * [Run build script](#run-build-script)
-* [Getting started .net core](#Getting-started-.net-core)
-   * [Requirements .net core](#Requirements-.net-core)
-   * [Installation .net core](#Installation-.net-core)
-   * [Write and run your first build script in .net core](#Write-and-run-your-first-build-script-in-.net-core)
-   * [Run build script Core](#Run-build-script-Core)
-   * [Run build script with .NET core global tool](#Run-build-script-core-with-global-tool)
-# Getting started .net
-## Requirements.net
+* [Getting started .NET core](#Getting-started-.net-core)
+   * [Requirements .NET core](#Requirements-.net-core)
+   * [Installation .NET core](#Installation-.net-core)
+   * [Write and run your first build script in .NET core](#Write-and-run-your-first-build-script-in-.net-core)
+   * [Run build script in .NET core with dotnet CLI tool](#Run-build-script-Core)
+   * [Run build script in .NET core with global tool](#Run-build-script-core-with-global-tool)
+# Getting started .NET
+## Requirements .NET
 
 Build script project where FlubuCore is referenced must target .NET framework 4.62 or greater. If that is not possible you can use Flubu version 2.64 or less which only requires .NET Framework 4.0. To run build script with FlubuCore runner .net runtime 4.0 or greater is required.
 
 <a name="Installation.net"></a>
-## Installation .net
+## Installation .NET
 
 -   Add new project to solution e.g. BuildScript
 -   Add **FlubuCore.Runner** reference to project with nuGet. This will add reference To FlubuCore.dll, add BuildScript.cs (build script template) to project and it will also add build.exe for running the buildscript.
 
 <a name="write-and-run"></a>
-## Write and run your first build script in .net 
+## Write and run your first build script in .NET
 
 Modify BuildScript.cs with the following code. Change solution name to yours.
 
@@ -62,16 +62,16 @@ This is very basic build script just for you to see how simple it is to get you 
 alternatively you can take a look at [.net examples] and see most of main features in action. 
 
 <a name="Getting-started-.net-core"></a>
-# Getting started .net core
+# Getting started .NET core
 
 <a name="Requirements-.net-core"></a>
-## Requirements .net core
+## Requirements .NET core
 
 
 Build script project where FlubuCore is referenced must target .NETStandard 1.6 or greater.
 
 <a name="Installation-.net-core"></a>
-## Installation .net core
+## Installation .NET core
 
 
 -   Add new project to solution e.g. BuildScript
@@ -101,7 +101,7 @@ Following code adds compile target to flubu commands. Compile target compiles th
                .AddCoreTask(x => x.Build("FlubuExample.sln"));
         }
 <a name="Run-build-script-Core"></a>
-### Run build script Core
+### Run build script in .NET core with dotnet CLI tool
 
 - Add FlubuCore as Dotnet tool to csproj or xproj(project.json).
 
@@ -126,7 +126,7 @@ project.json:
 - Run `dotnet flubu compile` It will compile your solution.
 
 <a name="Run-build-script-core-with-global-tool"></a>
-### Run build script with .NET core global tool
+### Run build script in .NET core with global tool
 
 - .net core sdk 2.1.300 or greater must be installed.
 - Install flubu global tool: `dotnet tool install --global FlubuCore.GlobalTool`
