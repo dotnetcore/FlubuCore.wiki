@@ -109,6 +109,7 @@ Following example executes some custom code. You can also use built in flubu tas
 
      private static void CustomCodeExample(ITaskContext context)
      {
+         //// You can put any c# code here and use any .net libraries.
          Console.WriteLine("Dummy custom code");
          context.Tasks().NUnitTaskForNunitV3("project name").Execute(context);
      }
@@ -352,7 +353,7 @@ All of them can be overriden.
         }
       }
 
-First parameter in FromArg attribute is the argument key. Second is the help description of the property shown in flubu runner. You actually don't need to put attribute on property. In this case key is the same as property name and help is not shown for property in build script runner.
+First parameter in FromArg attribute is the argument key. Second is the help description of the property shown in flubu runner. You actually don't need to put attribute on property. If u dont then the key is the same as property name and help is not shown for property in build script runner.
 
 Property types that are supported: string, boolean, int, long, decimal, double, DateTime.
 
@@ -426,7 +427,7 @@ like so:
 <a name="Referencing-nuget-packages"></a>
 ### Referencing nuget packages
 
-Flubu supports referencing nuget packages. .net core sdk must be installed if u want to reference nuget package because dotnet cli tool is used to restore nuget packages.
+Flubu supports referencing nuget packages. .net core sdk must be installed if u want to reference nuget package because dotnet cli tool is used to restore nuget packages. Also all nuget package dependencies have to be added with directive also. For instance if u are referencing Castle.Windsor with nuget directive then nuget directive for Castle.Core have to be added also.
 
 In the begining of .cs file you have to add following text as comment:
  //#nuget {PackageId}, {Version}
@@ -466,7 +467,7 @@ One way to get fully qualifed assembly name:
 ### Load all assemblies from directory
 Flubu can load all external assemblies for you automatically from directory (assemblies in subdirectories are also loaded ). 
 
-By default flubu loads all assemblies from directory FlubuLib. Just create the directory at the flubu runner location and put assemblies in that directory. You can specify directory in flubu runner like so:
+By default flubu loads all assemblies from directory FlubuLib. Just create the directory at the flubu runner location and put assemblies in that directory. You can specify directory in flubu runner from where to load assemblyes also:
 
 `flubu.exe -ass=somedirectory`
 
