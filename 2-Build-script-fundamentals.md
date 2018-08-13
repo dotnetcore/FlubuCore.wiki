@@ -157,11 +157,11 @@ Following example shows how to reuse set of tasks in different targets:
 
     protected override void ConfigureTargets(ITaskContext session)
     {
-        session.CreateTarget("deploy.local").Do(Deploy, "c:\\ExamplaApp").SetAsDefault();
+        session.CreateTarget("deploy.local").AddTasks(Deploy, "c:\\ExamplaApp").SetAsDefault();
                 
-        session.CreateTarget("deploy.test").Do(Deploy, "d:\\ExamplaApp");
+        session.CreateTarget("deploy.test").AddTasks(Deploy, "d:\\ExamplaApp");
 
-        session.CreateTarget("deploy.test").Do(Deploy, "e:\\ExamplaApp");
+        session.CreateTarget("deploy.test").AddTasks(Deploy, "e:\\ExamplaApp");
 
     }
 
