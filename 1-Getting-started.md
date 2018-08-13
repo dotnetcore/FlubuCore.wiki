@@ -19,7 +19,7 @@ Build script project where FlubuCore is referenced must target .NET framework 4.
 ## Installation .NET
 
 -   Add new project to solution e.g. BuildScript
--   Add **[FlubuCore.Runner]** reference to project with nuGet. This will add reference To FlubuCore.dll, add BuildScript.cs (build script template) to project and it will also add build.exe for running the buildscript.
+-   Add **[FlubuCore.Runner]** reference to project with nuGet. This will add reference To FlubuCore.dll, add BuildScript.cs (build script template) to project and it will also add flubu.exe for running the buildscript.
 
 <a name="write-and-run"></a>
 ## Write and run your first build script in .NET
@@ -54,9 +54,9 @@ Following code adds compile target to flubu commands. Compile target compiles th
 
 - Open cmd and navigate to buildscript project directory.
 
-- Run build.exe help. There you will see besides default commands the compile command that we just added.
+- Run flubu.exe help. There you will see besides default commands the compile command that we just added.
 
-- Run build.exe compile. It will compile your solution.
+- Run flubu.exe compile. It will compile your solution.
 
 This is very basic build script just for you to see how simple it is to get you started. FlubuCore has to offer a lot of nice features. Read more about them at [Build script fundamentals] 
 alternatively you can take a look at [.net examples] and see most of main features in action. 
