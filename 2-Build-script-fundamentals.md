@@ -365,6 +365,8 @@ Property types that are supported: string, boolean, int, long, decimal, double, 
 <a name="json-configuration-file"></a>
 ### Passing setting from json configuration file to build script property
 
+Flubu 
+
  * Create file FlubuSettings.json where Flubu runner is located.
  * Add argument key and value to file in json format.
  * For above example json file would look like this:
@@ -373,6 +375,9 @@ Property types that are supported: string, boolean, int, long, decimal, double, 
       "sn" : "true",
       "SomeOtherKey" : "SomeOtherValue"
     }` 
+
+* It's typical to have different configuration settings for different environments, for example, development, testing, and production. Just create different files FlubuSettings.{Enviroment}.Json and [set enviroment variable] (https://andrewlock.net/how-to-set-the-hosting-environment-in-asp-net-core/) 'ASPNETCORE_ENVIRONMENT' on desired machine 
+* You can also create json configuration file by machine name FlubuSettings.{MachineName}.Json. If MachineName in file matches the machine name Flubu will automatically read settings from that file.
 
 <a name="enviroment-variable"></a>
 ### Passing enviroment variable to build script property
