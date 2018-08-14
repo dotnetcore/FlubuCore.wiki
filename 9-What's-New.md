@@ -1,3 +1,14 @@
+Notable FlubuCore changes by release. See [release notes](https://github.com/flubu-core/flubu.core/blob/master/FlubuCore.ProjectVersion.txt) for full set of changes.
+
+## FlubuCore 2.11.0
+- Added FlubuCore specific code analyzers. Added target parameter analyzers when specifing target's with Target attribute. Added FromArg attribute analyzer.
+- Greatly improved performance for .net core.
+- Improved nuget package resolving performance.
+
+## FlubuCore 2.10.0
+- Json configuration file can now be specified by machine name. FlubuSettings.{MachineName}.Json
+- Added WaitForDebugger task context extension.
+
 ## FlubuCore 2.9.0
 - Added support for referencing a nuget package in build script. https://github.com/flubu-core/flubu.core/wiki/2-Build-script-fundamentals#Referencing-nuget-packages
 - Added support for debugging the script by attaching flubu process to the debuger. https://github.com/flubu-core/flubu.core/wiki/6-Writing-build-script-tests,-debuging-and-running-flubu-tasks-in-other-applications
