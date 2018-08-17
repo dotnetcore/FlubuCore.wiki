@@ -7,7 +7,7 @@
 * [Security](#Security)
 
 ## About
-With flubu web api you can execute flubu scripts remotely. Mainly it is ment to automate deployment from your build server to diferent enviroments but it can be used for any other flubu script execution.
+With FlubuCore web api you can execute FlubuCore scripts remotely. Mainly it is ment to automate deployment from your build server to different environments but it can be used for any other FlubuCore script execution.
 
 Web Api supports:
 
@@ -15,7 +15,7 @@ Web Api supports:
 - Uploading (deploy or any other) packages to the server where web api is deployed.
 - Deleting packages from server where web api is deployed.
 - Sending reports back to client.
-- Uploading flubu scripts to the server where web api is deployed.
+- Uploading FlubuCore scripts to the server where web api is deployed.
 
 In this getting started tutorial we will:
 - Deploy FlubuCore web api to the server.
