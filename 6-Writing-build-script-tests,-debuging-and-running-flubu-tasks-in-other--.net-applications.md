@@ -18,19 +18,6 @@ Option can be found under Tools->Options->Debugging->General->Require source cod
             context.WaitForDebugger();
         }
 
-  Wait for debugger method will be available in flubu 2.10.0 meanwhile you can add method by yourself to buildscript
-
-        public void WaitForDebugger(ITaskContext context)
-        {
-            context.LogInfo("Waiting for debugger to be attached.");
-
-            while (!Debugger.IsAttached)
-            {
-                Thread.Sleep(100);
-            }
-
-            context.LogInfo("Debugger attached.");
-        }
 * Run build script and attach debugger to FlubuCore process. FlubuCore process name vary depending on which FlubuCore "runner" you are using.
 
 * * FlubuCore.Runner - You have to attach debugger to process named build.exe
