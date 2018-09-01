@@ -432,7 +432,7 @@ like so:
 <a name="Referencing-nuget-packages"></a>
 ### Referencing nuget packages
 
-Flubu supports referencing nuget packages. .net core sdk must be installed if u want to reference nuget package because dotnet cli tool is used to restore nuget packages. Also all nuget package dependencies have to be added with directive also. For instance if u are referencing Castle.Windsor with nuget directive then nuget directive for Castle.Core have to be added also.
+Flubu supports referencing nuget packages. .net core sdk must be installed if u want to reference nuget package because dotnet cli tool is used to restore nuget packages. Also all nuget package dependencies have to be added with directive also. For instance if u are referencing Castle.Windsor with nuget directive then nuget directive for Castle.Core have to be added aswell.
 
 In the begining of .cs file you have to add following text as comment:
  //#nuget {PackageId}, {Version}
@@ -452,8 +452,6 @@ In the begining of .cs file you have to add following text as comment:
 System assemblies can be loaded by fully qualifed assemlby name.
 
 In the begining of .cs file you have to add following text as comment: *\#ref {FullyQualifedAsseblyName}.*
-
-like so:
 
     //#ref System.Xml.XmlDocument, System.Xml, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
     public class BuildScript : DefaultBuildScript
@@ -477,7 +475,7 @@ By default flubu loads all assemblies from directory FlubuLib. Just create the d
 `flubu.exe -ass=somedirectory`
 
 `dotnet flubu -ass=somedirectory`
-or you can put ass key into flubusettings.json file like so:
+alternatively you can put ass key into flubusettings.json file:
 
     `{
       "ass" : "someDirectory",
