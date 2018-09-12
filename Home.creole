@@ -11,10 +11,3 @@ If u like flubu don't forget to give it a star and up vote on [[Stackoverflow-Bu
 # Web Api Getting started - Flubu web api can be used for executing scripts through web api. Mainly web api  is ment for automatic deployment remotely but it can be used for any flubu script execution. 
 # What's new - Notable changes in new versions. See release notes for all changes.
 
-[[Release notes|https://github.com/flubu-core/flubu.core/blob/master/FlubuCore.ProjectVersion.txt]]
-
-= How do I get set up? =
-
-* Clone repository
-* run dotnet restore in cmd
-* run dotnet flubu in cmd
