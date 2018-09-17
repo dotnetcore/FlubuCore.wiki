@@ -1,5 +1,13 @@
 Notable FlubuCore changes by release. See [release notes](https://github.com/flubu-core/flubu.core/blob/master/FlubuCore.ProjectVersion.txt) for full set of changes.
 
+## FlubuCore 2.12.0 
+- Added Git tasks:Clone, Pull Add, Commit, Push, Tag, RemoveFilesTask
+            
+          context.Tasks().GitTasks().Commit();
+
+- Added Docker tasks: Build, Run, Stop, RemoveContainer, RemoveImage   
+          context.Tasks().DockerTasks().Build(".");
+
 ## FlubuCore 2.11.0
 - [FlubuCore cake plugin](https://github.com/flubu-core/FlubuCore.CakePlugin) which allows you to use any cake addin in FlubuCore.
 - Added FlubuCore specific code analyzers. Added target parameter analyzers when specifing target's with Target attribute. Added FromArg attribute analyzer.
