@@ -6,6 +6,7 @@ Notable FlubuCore changes by release. See [release notes](https://github.com/flu
           context.Tasks().GitTasks().Commit();
 
 - Added Docker tasks: Build, Run, Stop, RemoveContainer, RemoveImage   
+
           context.Tasks().DockerTasks().Build(".");
 
 ## FlubuCore 2.11.0
