@@ -9,4 +9,4 @@ Flubu is A C# library for building projects and executing deployment scripts usi
 # Web Api Getting started - Flubu web api can be used for executing scripts through web api. Mainly web api  is ment for automatic deployment remotely but it can be used for any flubu script execution. 
 # What's new - Notable changes in new versions. See release notes for all changes.
 
-If u like flubu don't forget to give it a star and up vote on [[Stackoverflow-BuildTools|https://stackoverflow.com/questions/40890522/choice-for-build-tool-msbuild-nant-or-something-else/46776658#46776658]] so that the community get's bigger.
+If u like flubu don't forget to give it a star.
