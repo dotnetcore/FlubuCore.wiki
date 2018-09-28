@@ -26,7 +26,7 @@ In this getting started tutorial we will:
 <a name="requirements"></a>
 ### Requirements
 
-- .net core sdk installed on the server
+- .net core runtime installed on the server
 
 <a name="Web-api-deployment"></a>
 ### Web api deployment
