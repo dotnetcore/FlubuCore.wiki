@@ -1,4 +1,4 @@
-* [[FlubuCore.CakePlugin|https://github.com/flubu-core/FlubuCore.CakePlugin]] - Cake have quite alot of usefull addins. This plugin allows you to use any Cake addins in FlubuCore.
+* [[FlubuCore.CakePlugin|https://github.com/flubu-core/FlubuCore.CakePlugin]] - Cake have quite alot of useful addins. This plugin allows you to use any Cake addins in FlubuCore.
 
 * [[FlubuCore.Npm|https://github.com/flubu-core/FlubuCore.Npm]] - Plugin adds tasks for numerous npm CLI commands.
 
