@@ -2,7 +2,7 @@ Notable FlubuCore changes by release. See [release notes](https://github.com/flu
 
 ## FlubuCore 2.14.0
 
-Add support for interactive task members. 
+- Add support for interactive task members. 
 
 Example:
 
@@ -24,7 +24,7 @@ Example:
             context.LogInfo($"Entered: {value}");
         }
 
-    If u run target Example2 from console u will be prompted by Flubu to enter value which will be then printed to console.
+If u run target Example2 from console u will be prompted by Flubu to enter value which will be then printed to console.
 
 ## FlubuCore 2.12.0 
 - Added Git tasks:Clone, Pull Add, Commit, Push, Tag, RemoveFilesTask
