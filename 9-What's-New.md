@@ -27,6 +27,24 @@ Example:
 
 If u run target Example2 from console u will be prompted by Flubu to enter value which will be then printed to console.
 
+- Flubu now supports cleanup actions when hitting control + c.. If u want that cleanup actions are performed You have to explicitly set parameter in task Finally method or in group parameter.
+
+Bellow is example in which FlubuCore performs specified cleanup actions when hitting control + c or control + break (two optional parameters with true value are added)
+
+     context.CreateTarget("run.postgres")
+            .SetAsDefault()
+            .Group(
+                target =>
+                {
+                    target
+                        .AddTaskAsync(task =>
+                            task
+                                .DockerTasks()
+                                .Run("postgres:10.5", string.Empty)
+                                .Finally(innerContext => innerContext.LogInfo("Testing1"), true));
+                }, innerContext => { innerContext.LogInfo("Testing2"); },
+                cleanUpOnCancel: true);  
+
 ## FlubuCore 2.12.0 
 - Added Git tasks:Clone, Pull Add, Commit, Push, Tag, RemoveFilesTask
             
