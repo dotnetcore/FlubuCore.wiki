@@ -15,8 +15,9 @@ Example:
 
             context.CreateTarget("Example2")
                 .SetAsDefault()
-                .Do(Example2, "default value if interactive mode disabled or value is passed as argument", c => { 
-                c.Interactive(m => m.Param, "-test", consoleText: "Enter example value to print to console:"); });
+                .Do(Example2, 
+                     "default value if interactive mode disabled or value is passed as argument", 
+                      options => { options.Interactive(m => m.Param, "-test", consoleText: "Enter example value to print to console:"); });
         }
 
         private static void Example2(ITaskContext context, string value)
