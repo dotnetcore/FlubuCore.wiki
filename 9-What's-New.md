@@ -1,5 +1,29 @@
 Notable FlubuCore changes by release. See [release notes](https://github.com/flubu-core/flubu.core/blob/master/FlubuCore.ProjectVersion.txt) for full set of changes.
 
+## FlubuCore 2.14.0
+
+Add support for interactive task members. If u run target from console that 
+
+Example:
+
+        protected override void ConfigureTargets(ITaskContext context)
+        {
+             context.CreateTarget("Example")
+                    .AddTask(x => x.CompileSolutionTask()
+                        .Interactive(m => m.BuildConfiguration("default value if interactive mode disabled or value is 
+                         passed as argument."), consoleText: "Enter build configuration:"));
+
+            context.CreateTarget("Example2")
+                .SetAsDefault()
+                .Do(Example2, "default value if interactive mode disabled or value is passed as argument", c => { 
+                c.Interactive(m => m.Param, "-test", consoleText: "Enter example value to print to console:"); });
+        }
+
+        private static void Example2(ITaskContext context, string value)
+        {
+            context.LogInfo($"Entered: {value}");
+        }
+
 ## FlubuCore 2.12.0 
 - Added Git tasks:Clone, Pull Add, Commit, Push, Tag, RemoveFilesTask
             
