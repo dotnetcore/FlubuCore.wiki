@@ -42,7 +42,7 @@ Here you can find list of FlubuCore built in tasks with short description. Each 
 |CoverageReportTask|Task runs the coverage report generator tool.|
 |LoadSolutionTask|Task load's solution information to the flubu session.|
 |GitTasks|Git Clone, Add, Commit, Pull, Push, Tag, RemoveFiles tasks.|
-|DockerTasks|Build, Run, Stop Remove Container, Remove Image.|
+|DockerTasks|Build, Run, Stop Remove Container, Remove Image and all other tasks for coresponding docker cli commands. All tasks are genereated from offical docker documentation. |
 |FlubuWebApiTasks|Various flubu web api client tasks.|
 
 === .net core Tasks===
