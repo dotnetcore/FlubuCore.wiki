@@ -409,9 +409,9 @@ There is an alternative more sophisticated way to pass console arguments, settin
 <a name="Referencing-other-assemblies-in-build-script"></a>
 ## Referencing other assemblies in build script
 
-All assembly references that flubu does not add by default must be added with directives. Flubu adds most commonly used system assemblies and some other external assemblies like newtonsoft.json.
+FlubuCore loads all assemblies references and nuget packages automatically from build script csproj. Csproj must be at on of the location specified [here](https://github.com/flubu-core/flubu.core/blob/master/FlubuCore/Scripting/Analysis/ProjectFileAnalyzer.cs) If it not assembly and nuget references will not be loaded automatically when executing script.
 
-External references can be referenced in three ways:
+Alternatively when you are running scripts without csproj(for example deploy scripts) external references can be added  with directives in three ways:
 
 <a name="By-assembly-relative-or-full-path"></a>
 ### By assembly relative or full path
