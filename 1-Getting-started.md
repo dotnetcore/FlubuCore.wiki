@@ -27,7 +27,8 @@ Build script project where FlubuCore is referenced must target .NET framework 4.
 Modify BuildScript.cs with the following code. Change solution name to yours.
 
 Following code adds compile target to flubu commands. Compile target compiles the solution.
-   
+
+```C#   
     using FlubuCore.Context;
     using FlubuCore.Scripting;
 
@@ -48,6 +49,7 @@ Following code adds compile target to flubu commands. Compile target compiles th
                 .AddTask(x => x.CompileSolutionTask());
         }
     }
+```
 
 <a name="run-build-script"></a>
 ### Run build script 
@@ -85,6 +87,7 @@ Add BuildScript.cs file to buildscript projetct and add Following code.
 
 Following code adds compile target to flubu commands. Compile target compiles the solution.
 
+```C#
     public class MyBuildScript : DefaultBuildScript
     {
         protected override void ConfigureBuildProperties(IBuildPropertiesContext context)
@@ -100,6 +103,8 @@ Following code adds compile target to flubu commands. Compile target compiles th
                .SetDescription("Compiles the solution.")
                .AddCoreTask(x => x.Build("FlubuExample.sln"));
         }
+```
+
 <a name="Run-build-script-Core"></a>
 ### Run build script in .NET core with dotnet CLI tool
 
