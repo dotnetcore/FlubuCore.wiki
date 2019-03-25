@@ -20,6 +20,7 @@
    * [Load all assemblies automatically from directory](#Load-all-assemblies-from-directory)
 * [Adding other cs files to build script](#Adding-other-cs-files-to-build-script)
 * [Build system providers (Jenkins, TeamCity, AppVeyor, Travis...)](#Build-system-providers)
+* [Before and After each target execution](#Before-After)
 ## Build script
 
 
@@ -510,3 +511,17 @@ You can acces various build, commit... information for various build systems (su
             bool isLocalBuild = context.BuildSystems().IsLocalBuild;
             var gitCommitId = context.BuildSystems().Jenkins().GitCommitId;
       }
+
+<a name="Before-After"></a>
+## Before and after each target execution
+If you want to execute some code before or after each target is executed you can override there 2 methods:
+
+```C#
+  protected override void BeforeTargetExecution(ITaskContext context)
+  {
+  }
+
+  protected override void AfterTargetExecution(ITaskContext context)
+  {
+  }
+```
