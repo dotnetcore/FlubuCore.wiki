@@ -95,7 +95,7 @@ All Tasks also have following methods
             .AddTask(x => x.CompileSolutionTask())
             .AddTask(x => x.PublishNuGetPackageTask("packageId", "pathToNuspec"))
                 .When(c => c.BuildSystems().Jenkins().IsRunningOnJenkins);
-
+- `.Interactive` - Interactively pass argument from console to specified task method / parameter.
 <a name="Custom-code"></a>
 ### Custom code / tasks
 
@@ -274,6 +274,7 @@ The code above will first execute 2 nunit tasks asynchronously and wait for both
 -   SetAsDefault method: When applied to target that target is runned by default if no target is specified when running the script with runner.
 -   SetAsHidden method: When applied to target that target is not shown in help and it can only be run as other target dependecie.
 - GetEnviromentVariable: Get's the enviroment variable.
+- Log:`.LogInfo("Some Text2", ConsoleColor.Blue);`
 
 <a name="Build-properties"></a>
 ## Build properties
