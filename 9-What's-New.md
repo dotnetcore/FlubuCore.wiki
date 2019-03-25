@@ -1,5 +1,74 @@
 Notable FlubuCore changes by release. See [release notes](https://github.com/flubu-core/flubu.core/blob/master/FlubuCore.ProjectVersion.txt) for full set of changes.
 
+## FlubuCore 3.0.0
+- Resolve nuget packages from build script csproj file automatically. No need for directives in build script anymore.
+- Load referenced libraries from build csproj file automatically. No need for directives in build script anymore.
+- All nuget dependencies are loaded automatically.
+- Added GitVersionTask: GitVersion is a tool to help you achieve Semantic Versioning on your project. [Documentation](https://gitversion.readthedocs.io/en/latest/)
+
+```C#
+  context.CreateTarget("Example")
+         .AddTask(x => x.GitVersionTask());
+```
+- Automatic load of build script partial classes. Partial classes have to be in same directory as build script.
+- Automatic update of FlubuCore web api to new version. Just navigate to /UpdateCenter
+- Added small web app to FlubuCore web api for executing scripts. Navigate to /Script
+
+```C#
+ [Target("ExampleTarget", "Default string")]     
+ [Target("ExampleTarget2", "Default2 string")]
+ public void Example(ITarget target, [FromArg("e")]string Example)
+ {
+     target.Do(x => { x.LogInfo(boo });
+ }
+```
+
+`dotnet flubu ExampleTarget -e=Hello`
+
+or
+
+`dotnet flubu ExampleTarget -Example=Hello`
+
+- load assembly references, nuget references through script class attributes
+
+```C#
+[Assembly(@".\packages\Newtonsoft.Json.9.0.1\lib\net45\Newtonsoft.Json.dll")]
+[NugetPackage("Newtonsoftjson", "11.0.2")]
+[Reference("System.Xml.XmlDocument, System.Xml, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089")]
+public class BuildScript : DefaultBuildScript
+{
+}
+```
+- Added Must method to target fluent interface. Condition in must will have to be meet otherwise target execution will fail before any task get executed.
+
+- Option to execute custom code before each target execution. Just override following methods:
+
+```C#
+ protected override void BeforeTargetExecution(ITaskContext context)
+  {
+  }
+
+  protected override void AfterTargetExecution(ITaskContext context)
+  {
+  }
+```
+
+- Colored console logging
+
+```C#
+  public void Example(ITaskContext context)
+    {
+        context.LogInfo("Some text", ConsoleColor.DarkGray, ConsoleColor.DarkMagenta);
+        context.LogInfo("Some Text2", ConsoleColor.Blue);
+        context.LogError("Error", ConsoleColor.Blue);
+    }
+```
+
+ - FetchVersionFromExternalSourceTask now supports following build systems : Bamboo, Bitrise, ContinousCl, Jenkins, TFS, TeamCity, TravisCI.
+
+- CompileSolutionTask: support for VS2019 
+- Restoring of nuget packages has fallback to msbuild now if dotnet core sdk is not installed
+
 ## FlubuCore 2.14.0
 
 - Add support for interactive task members. 
