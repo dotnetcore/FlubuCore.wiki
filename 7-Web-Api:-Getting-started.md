@@ -18,6 +18,8 @@ Web Api supports:
 - Deleting packages from server where web api is deployed.
 - Sending reports back to client.
 - Uploading FlubuCore scripts to the server where web api is deployed.
+- Automatic updates
+- Manual target execution through FlubuCore web app(deployed together with web api)
 
 In this getting started tutorial we will:
 - Deploy FlubuCore web api to the server.
@@ -101,6 +103,6 @@ For detailed description of security settings see appsettings.json file on web a
 You can automatically update FlubuCore web api if new version is available. Just navigate to /UpdateCenter (not /api/UpdateCenter)
 
 <a name="manual-target-execution"></a>
-##Manual target execution remotely through FlubuCore web app
+## Manual target execution remotely through FlubuCore web app
 
 You can manually execute target through FlubuCore web app. Just navigate to /Script
