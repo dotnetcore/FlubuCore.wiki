@@ -33,6 +33,7 @@ Each build script should inherit from DefaulBuildScript class. Two abstact metho
 
 Empty build script example
 
+```C#
     public class BuildScript : DefaultBuildScript
     {
         protected override void ConfigureBuildProperties(IBuildPropertiesContext context)
@@ -43,6 +44,7 @@ Empty build script example
         {
         }
     }
+```
 
 <a name="Targets"></a>
 Targets
@@ -54,15 +56,18 @@ Targets are used to perform specific work in a specific order. A target can for 
 
 Following code will create a new target that will execute a built in task.
 
+```C#
     protected override void ConfigureTargets(ITaskContext context)
     {
           context.CreateTarget("Compile")
              .SetDescription("Compiles the solution")
              .AddTask(x => x.CompileSolutionTask());
     }
+```
 
 Target's can also be defined with attribute on method.
 
+```C#
     [Target("targetName", "a", "b")]
     [Target("targetName2", "c", "d")]
     [Target("targetName3", "e", "f")]
@@ -70,6 +75,7 @@ Target's can also be defined with attribute on method.
     {
             target.AddTask(x => x.CopyFileTask(source, destination, true));
     }
+```
 
 You can also pass values to parameter through console arguments, FlubuCore config file.
 
@@ -82,10 +88,11 @@ Tasks are divided in tasks and core tasks. tasks can be executed in .net and .ne
 
 Following example executes 2 core tasks in a target. Order of execution is the same as specified in code.
 
-  
+```C#  
     context.CreateTarget("Build")
         .AddCoreTask(x => x.Restore())
         .AddCoreTask(x => x.Build());
+```
 
 All Tasks also have following methods
 - `.Finally(c => { c.LogInfo("Example");}))` - Finally block acts just like finally in try catch
@@ -97,16 +104,19 @@ All Tasks also have following methods
 - `.ForMember()` - pass through script argument to method or property. See [Pass console arguments, settings from json configuration file, environment variables with ForMember to tasks.](#Arguments-pass-through-to-tasks) for more details.
 - conditonal task execution with when cluase on single task (see bellow for group of tasks)
 
+```C#
        context.CreateTarget("Example")
             .AddTask(x => x.CompileSolutionTask())
             .AddTask(x => x.PublishNuGetPackageTask("packageId", "pathToNuspec"))
                 .When(c => c.BuildSystems().Jenkins().IsRunningOnJenkins);
+```
 - `.Interactive` - Interactively pass argument from console to specified task method / parameter.
 <a name="Custom-code"></a>
 ### Custom code / tasks
 
 Following example executes some custom code. You can also use built in flubu tasks in custom code as shown in example.
 
+```C#
      protected override void ConfigureTargets(ITaskContext context)
      {
          context.CreateTarget("Example")
@@ -119,10 +129,11 @@ Following example executes some custom code. You can also use built in flubu tas
          Console.WriteLine("Dummy custom code");
          context.Tasks().NUnitTaskForNunitV3("project name").Execute(context);
      }
+```
 
 You can also pass arguments to custom code like so:
 
-
+```C#
      protected override void ConfigureTargets(ITaskContext context)
      {
          context.CreateTarget("Example")
@@ -134,9 +145,12 @@ You can also pass arguments to custom code like so:
          Console.WriteLine("Dummy custom code");
          context.Tasks().NUnitTaskForNunitV3("project name").Execute(context);
      }
+```
+
 <a name="Run-any-program"></a>
 ### Run any program or command in build script with RunProgramTask
 
+```C#
     protected override void ConfigureTargets(ITaskContext session)
     {
          var runExternalProgramExample = session.CreateTarget("run.libz")
@@ -145,9 +159,11 @@ You can also pass arguments to custom code like so:
                 .WithArguments("add")
                 .WithArguments("--libz", "Assemblies.libz"));
     }
+```
 
 Linux Example:
 
+```C#
     protected override void ConfigureTargets(ITaskContext session)
     {
          var runExternalProgramExample = session.CreateTarget("systemctl.example")
@@ -155,12 +171,14 @@ Linux Example:
                 .WithArguments("start")
                 .WithArguments("nginx.service"));
     }
+```
 
 <a name="Reuse-set-of-tasks"></a>
 ### Reuse set of tasks in different targets
 
 Following example shows how to reuse set of tasks in different targets:
 
+```C#
     protected override void ConfigureTargets(ITaskContext session)
     {
         session.CreateTarget("deploy.local").AddTasks(Deploy, "c:\\ExamplaApp").SetAsDefault();
@@ -168,7 +186,6 @@ Following example shows how to reuse set of tasks in different targets:
         session.CreateTarget("deploy.test").AddTasks(Deploy, "d:\\ExamplaApp");
 
         session.CreateTarget("deploy.test").AddTasks(Deploy, "e:\\ExamplaApp");
-
     }
 
     private void Deploy(ITarget target, string deployPath)
@@ -180,11 +197,14 @@ Following example shows how to reuse set of tasks in different targets:
             .AddTask(x => x.CopyDirectoryStructureTask(@"Packages\ExampleApp", @"C:\ExampleApp", true).Retry(20, 5000))
             .Do(CreateWebSite)
     }
+
+```
 <a name="Group-task"></a>
 ### Group tasks and apply When, OnError, Finally on them
 
 -  Conditonal task execution with When clause on group of tasks.
 
+```
        protected override void ConfigureTargets(ITaskContext context)
        {
              context.CreateTarget("Example")
@@ -197,9 +217,11 @@ Following example shows how to reuse set of tasks in different targets:
                 },
                 when: c => !c.BuildSystems().Jenkins().IsRunningOnJenkins);
         }
+```
 
 - Finally on group of tasks: onFinally acts just like finally in try/catch.
 
+```C#
         context.CreateTarget("Example")
                 .AddCoreTask(x => x.Build())
                 .Group(
@@ -212,8 +234,11 @@ Following example shows how to reuse set of tasks in different targets:
                     {
                         c.Tasks().DeleteFilesTask("pathToNupkg", "*.*", true).Execute(c);
                     });
+```
+
 - OnError on group of tasks:  You can perform some custom action when error occures in any of tasks that are in group.
 
+```C#
         context.CreateTarget("Example")
             .AddCoreTask(x => x.Build())
             .Group(
@@ -226,6 +251,7 @@ Following example shows how to reuse set of tasks in different targets:
                 {
                    //// some custom action when error occures in any of the task in group.
                 });
+```
 
 <a name="Target-dependencies"></a>
 ### Target dependencies
@@ -234,10 +260,12 @@ Target can have dependencies on other targets. All dependenies will be executed 
 
 When targetC is executed target’s will be executed in the following order: TargetB, TargetA, TargetC
 
+```C#
       var targetA = context.CreateTarget("TargetA");
       var targetB = context.CreateTarget("TargetB");
       var targetC = context.CreateTarget("TargetC")
           .DependsOn(targetB, targetA);
+```
 
 <a name="Async-execution"></a>
 ### Async execution of tasks, customCode and dependencies
@@ -258,19 +286,23 @@ Dependencies can be executed asynchrounosly with DependsOnAsync method.
 </ul>
 Following target executes 3 tasks asynchorunusly.
 
+```C#
      session.CreateTarget("run.tests")
          .AddTaskAsync(x => x.NUnitTaskForNunitV3("TestProjectName1"))
          .AddTaskAsync(x => x.NUnitTaskForNunitV3("TestProjectName1"))
          .AddTaskAsync(x => x.NUnitTaskForNunitV3("TestProjectName3"));
+```
 
 Async and sync methods can also be mixed
 
+```C#
      session.CreateTarget("async.example")
          .AddTaskAsync(x => x.NUnitTaskForNunitV3("TestProjectName1"))
          .AddTaskAsync(x => x.NUnitTaskForNunitV3("TestProjectName1"))
          .Do(SomeCustomMethod)
          .DoAsync(SomeCustomAsyncMethod2)
          .DoAsync(SomeCustomAsyncMethod3);
+```
 
 The code above will first execute 2 nunit tasks asynchronously and wait for both tasks to finish. Then it will execute SomeCustomMethod synchrounosly. After it is finished code from SomeCustomAsyncMethod2 and SomeCustomAsyncMethod3 will be executed asynchronously.
 
@@ -290,6 +322,7 @@ You can define various build properties in ConfigureBuildProperties method to sh
 
 Following example show how to share nunit console path across various nunit targets/tasks.
 
+```C#
         protected override void ConfigureBuildProperties(IBuildPropertiesContext context)
         {
             context.Properties.Set(BuildProps.NUnitConsolePath, @"packages\NUnit.ConsoleRunner.3.6.0\tools\nunit3-console.exe");
@@ -303,11 +336,12 @@ Following example show how to share nunit console path across various nunit targ
             session.CreateTarget("unit.tests1")
                 .AddTask(x => x.NUnitTaskForNunitV3("FlubuExample.Tests2"));
         }
+```
 
 If nunit console path would not be set in build properties you would have to set it in each task separately.
 
 like so:
-
+```C#
        protected override void ConfigureTargets(ITaskContext session)
         {
             session.CreateTarget("unit.tests1")
@@ -318,6 +352,7 @@ like so:
                 .AddTask(x => x.NUnitTaskForNunitV3("FlubuExample.Tests2").
                    NunitConsolePath(@"packages\NUnit.ConsoleRunner.3.6.0\tools\nunit3-console.exe"));
         }
+```
 
 <a name="Predefined-build-properties"></a>
 ### Predefined build properties
@@ -340,6 +375,7 @@ All of them can be overriden.
 
  You can pass command line arguments, settings from json configuration file or environment variables to your build script properties by adding FromArg attribute to property. 
 
+```C#
       public class SimpleScript : DefaultBuildScript
       {
         [FromArg("-sn", "If true app is deployed on second node. Otherwise not.")]
@@ -360,6 +396,7 @@ All of them can be overriden.
                      when: c => deployOnSecondNode);         
         }
       }
+```
 
 First parameter in FromArg attribute is the argument key. Second is the help description of the property shown in flubu runner. You actually don't need to put attribute on property. If u dont then the key is the same as property name and help is not shown for property in build script runner.
 
@@ -401,12 +438,14 @@ For above example you would add environment variable from windows command line w
 
 There is an alternative more sophisticated way to pass console arguments, settings and environment variables to tasks
 
+```C#
     protected override void ConfigureTargets(ITaskContext context)
     {
         context.CreateTarget("compile")
             .AddTask(x => x.CompileSolutionTask()
                 .ForMember(y => y.SolutionFileName("someSolution.sln"), "solution", "The solution to build."));
     }
+```
 
 * First parameter is the method or property argument will be passed through. values set in method parameters are default values if argument is not specified when running the build script.
 * Second parameter is the argument key.
@@ -437,6 +476,7 @@ In the begining of .cs file you have to add following text as comment: //#ass {P
 
 like so:
 
+```C#
     //#ass .\packages\Newtonsoft.Json.9.0.1\lib\net45\Newtonsoft.Json.dll
     public class BuildScript : DefaultBuildScript
     {
@@ -445,6 +485,7 @@ like so:
             JsonConvert.SerializeObject("Example");
         }
     }
+```
 
 <a name="Referencing-nuget-packages"></a>
 ### Referencing nuget packages
@@ -454,6 +495,7 @@ Flubu supports referencing nuget packages. .net core sdk must be installed if u 
 In the begining of .cs file you have to add following text as comment:
  //#nuget {PackageId}, {Version}
 
+```C#
     //#nuget Newtonsoftjson, 11.0.2
     public class BuildScript : DefaultBuildScript
     {
@@ -462,6 +504,7 @@ In the begining of .cs file you have to add following text as comment:
             JsonConvert.SerializeObject("Example");
         }
     }
+```
 
 <a name="Load-assembly-by-assembly-full-name"></a>
 ### Load assembly by assembly full name
@@ -470,6 +513,7 @@ System assemblies can be loaded by fully qualifed assemlby name.
 
 In the begining of .cs file you have to add following text as comment: *\#ref {FullyQualifedAsseblyName}.*
 
+```C#
     //#ref System.Xml.XmlDocument, System.Xml, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
     public class BuildScript : DefaultBuildScript
     {
@@ -478,6 +522,7 @@ In the begining of .cs file you have to add following text as comment: *\#ref {F
             XmlDocument xml = new XmlDocument();
        }
     }
+```
 
 One way to get fully qualifed assembly name:
 
@@ -506,6 +551,7 @@ In the begining of buildscript .cs file you have to add following text as commen
 
 like so:
 
+```C#
     //#imp .\BuildHelper.cs
     public class BuildScript : DefaultBuildScript
     {
@@ -513,19 +559,21 @@ like so:
        {
             BuildHelper.SomeMethod();
        }
-    }
-    }}}
+    }    
+```
 
 <a name="Build-system-providers"></a>
 ## Build system providers 
 
 You can acces various build, commit... information for various build systems (such as Jenkins, TeamCity, AppVeyor, Travis...) 
 
+```C#
       protected override void ConfigureTargets(ITaskContext context)
       {
             bool isLocalBuild = context.BuildSystems().IsLocalBuild;
             var gitCommitId = context.BuildSystems().Jenkins().GitCommitId;
       }
+```
 
 <a name="Before-After"></a>
 ## Before and after each target execution
