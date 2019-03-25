@@ -17,7 +17,9 @@
    * [Load assembly by relative or full path](#By-assembly-relative-or-full-path)
    * [Load assembly by referencing nuget package](#Referencing-nuget-packages)
    * [Load assembly by assembly full name](#Load-assembly-by-assembly-full-name)
+   * [Use attributes instead of directices to reference assemblies(#attributes-references)
    * [Load all assemblies automatically from directory](#Load-all-assemblies-from-directory)
+   
 * [Adding other cs files to build script](#Adding-other-cs-files-to-build-script)
 * [Build system providers (Jenkins, TeamCity, AppVeyor, Travis...)](#Build-system-providers)
 * [Execute custom code before and after each target execution](#Before-After)
@@ -527,6 +529,20 @@ In the begining of .cs file you have to add following text as comment: *\#ref {F
 One way to get fully qualifed assembly name:
 
     var fullQualifedAssemblyName = typeof(XmlDocument).Assembly.FullName;
+
+<a name="attributes-references"></a>
+### Use attributes instead of directices to reference assemblies(#attributes-references)
+
+From FlubuCore version 3.0 you can also reference assemblies, nuget packages though build script attributes.
+
+```C#
+[Assembly(@".\packages\Newtonsoft.Json.9.0.1\lib\net45\Newtonsoft.Json.dll")]
+[NugetPackage("Newtonsoftjson", "11.0.2")]
+[Reference("System.Xml.XmlDocument, System.Xml, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089")]
+public class BuildScript : DefaultBuildScript
+{
+}
+```
 
 <a name="Load-all-assemblies-from-directory"></a>
 ### Load all assemblies from directory
