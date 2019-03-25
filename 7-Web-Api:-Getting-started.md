@@ -6,6 +6,7 @@
 * [Run deploy script](#Run-deploy-script)
 * [Security](#Security)
 * [Automatic update](#Automatic-update)
+* [Manual script execution remotely through FlubuCore web app](#manual-script-execution)
 
 ## About
 With FlubuCore web api you can execute FlubuCore scripts remotely. Mainly it is meant to automate deployment of .net or .net core applications from your build server to different environments but it can be used for any other FlubuCore script execution.
@@ -96,4 +97,10 @@ For detailed description of security settings see appsettings.json file on web a
 
 <a name="Automatic-update"></a>
 ### Automatic update 
+
 You can automatically update FlubuCore web api if new version is available. Just navigate to /UpdateCenter (not /api/UpdateCenter)
+
+<a name="manual-target-execution"></a>
+##Manual target execution remotely through FlubuCore web app
+
+You can manually execute target through FlubuCore web app. Just navigate to /Script
