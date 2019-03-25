@@ -15,12 +15,13 @@
 * [Pass command line arguments, settings from json configuration file, environment variables with ForMember to tasks.](#Arguments-pass-through-to-tasks)  
 * [Referencing external assemblies in build script](#Referencing-other-assemblies-in-build-script)
    * [Load assembly by relative or full path](#By-assembly-relative-or-full-path)
-   * [Load assembly by referencing nuget package ](#Referencing-nuget-packages)
+   * [Load assembly by referencing nuget package](#Referencing-nuget-packages)
    * [Load assembly by assembly full name](#Load-assembly-by-assembly-full-name)
    * [Load all assemblies automatically from directory](#Load-all-assemblies-from-directory)
 * [Adding other cs files to build script](#Adding-other-cs-files-to-build-script)
 * [Build system providers (Jenkins, TeamCity, AppVeyor, Travis...)](#Build-system-providers)
-* [Before and After each target execution](#Before-After)
+* [Execute custom code before and after each target execution](#Before-After)
+* [Build script partial class](#partial-class)
 ## Build script
 
 
@@ -515,6 +516,7 @@ You can acces various build, commit... information for various build systems (su
 
 <a name="Before-After"></a>
 ## Before and after each target execution
+
 If you want to execute some code before or after each target is executed you can override there 2 methods:
 
 ```C#
@@ -526,3 +528,7 @@ If you want to execute some code before or after each target is executed you can
   {
   }
 ```
+
+##Build script partial class
+
+Partial classes are loaded automatically if they are located in the same directory as buildscript. Otherwise they have to be added with #imp directive. 
