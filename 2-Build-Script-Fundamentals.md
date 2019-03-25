@@ -204,7 +204,7 @@ Following example shows how to reuse set of tasks in different targets:
 
 -  Conditonal task execution with When clause on group of tasks.
 
-```
+```C#
        protected override void ConfigureTargets(ITaskContext context)
        {
              context.CreateTarget("Example")
