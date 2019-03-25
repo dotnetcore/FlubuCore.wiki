@@ -17,7 +17,7 @@
    * [Load assembly by relative or full path](#By-assembly-relative-or-full-path)
    * [Load assembly by referencing nuget package](#Referencing-nuget-packages)
    * [Load assembly by assembly full name](#Load-assembly-by-assembly-full-name)
-   * [Use attributes instead of directices to reference assemblies(#attributes-references)
+   * [Use attributes instead of directices to reference assemblies](#attributes-references)
    * [Load all assemblies automatically from directory](#Load-all-assemblies-from-directory)
    
 * [Adding other cs files to build script](#Adding-other-cs-files-to-build-script)
