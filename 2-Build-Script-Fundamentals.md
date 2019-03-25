@@ -71,6 +71,10 @@ Target's can also be defined with attribute on method.
             target.AddTask(x => x.CopyFileTask(source, destination, true));
     }
 
+You can also pass values to parameter through console arguments, FlubuCore config file.
+
+`Flubu targetName2 -destination=SomeOtherDestination`
+
 <a name="Tasks"></a>
 ### Tasks
 
