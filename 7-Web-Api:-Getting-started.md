@@ -5,6 +5,7 @@
 * [Write build script](#Write-build-script)
 * [Run deploy script](#Run-deploy-script)
 * [Security](#Security)
+* [Automatic update](#Automatic-update)
 
 ## About
 With FlubuCore web api you can execute FlubuCore scripts remotely. Mainly it is meant to automate deployment of .net or .net core applications from your build server to different environments but it can be used for any other FlubuCore script execution.
@@ -92,3 +93,7 @@ As attacker can do alot of damage if he gains access to web api next security me
 * Enable email notifications when GetToken/Script is executed on api(config).
 
 For detailed description of security settings see appsettings.json file on web api.
+
+<a name="Automatic-update"></a>
+### Automatic update 
+You can automatically update FlubuCore web api if new version is available. Just navigate to /UpdateCenter (not /api/UpdateCenter)
