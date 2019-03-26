@@ -1,8 +1,8 @@
 Notable FlubuCore changes by release. See [release notes](https://github.com/flubu-core/flubu.core/blob/master/FlubuCore.ProjectVersion.txt) for full set of changes.
 
 ## FlubuCore 3.0.0
-- Resolve nuget packages from build script csproj file automatically. No need for directives in build script anymore.
-- Load referenced libraries from build csproj file automatically. No need for directives in build script anymore.
+- Resolve nuget packages from build script csproj file automatically. No need for directives in build scripts anymore.
+- Load referenced libraries from build csproj file automatically. No need for directives in build scripts anymore.
 - All nuget dependencies are loaded automatically.
 - Added GitVersionTask: GitVersion is a tool to help you achieve Semantic Versioning on your project. [Documentation](https://gitversion.readthedocs.io/en/latest/)
 
