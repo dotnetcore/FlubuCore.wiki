@@ -13,7 +13,7 @@ Notable FlubuCore changes by release. See [release notes](https://github.com/flu
 - Automatic load of build script partial classes. Partial classes have to be in same directory as build script.
 - Automatic update of FlubuCore web api to new version. Just navigate to /UpdateCenter
 - Added small web app to FlubuCore web api for executing scripts. Navigate to /Script
-
+- Pass console and config arguments to targets defined with attribute
 ```C#
  [Target("ExampleTarget", "Default string")]     
  [Target("ExampleTarget2", "Default2 string")]
