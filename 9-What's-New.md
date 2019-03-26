@@ -29,7 +29,7 @@ or
 
 `dotnet flubu ExampleTarget -Example=Hello`
 
-- load assembly references, nuget references through script class attributes
+- load assembly references, nuget references through script class attributes. Alternative to directives.
 
 ```C#
 [Assembly(@".\packages\Newtonsoft.Json.9.0.1\lib\net45\Newtonsoft.Json.dll")]
