@@ -41,7 +41,7 @@ public class BuildScript : DefaultBuildScript
 ```
 - Added Must method to target fluent interface. Condition in must will have to be meet otherwise target execution will fail before any task get executed.
 
-- Option to execute custom code before each target execution. Just override following methods:
+- Option to execute custom code before each target execution(target dependencies are excluded). Just override following methods:
 
 ```C#
  protected override void BeforeTargetExecution(ITaskContext context)
