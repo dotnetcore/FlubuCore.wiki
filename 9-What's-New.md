@@ -1,5 +1,29 @@
 Notable FlubuCore changes by release. See [release notes](https://github.com/flubu-core/flubu.core/blob/master/FlubuCore.ProjectVersion.txt) for full set of changes.
 
+## FlubuCore 3.1.0
+- Added IncludeFromDirectoryAttribute: Attribute adds all .cs files from specified directory. With second optional parameter you can include subdirectories. 
+
+```c#
+[IncludeFromDirectory(@".\Helpers")]
+public class BuildScript : DefaultBuildScript
+{
+}
+ ```
+- AssemblyFromDirectoryAttribute: When added on script class FlubuCore should add all assemblies from specified directory to script.
+
+```c#
+    [AssemblyFromDirectory(@".\Lib")]
+    public class BuildScript : DefaultBuildScript
+    {
+    }
+```
+- Load base script class automatically.
+
+
+- Improved collored console logging by wrapping strings of the output in ANSI codes that instruct the terminal to color the string based on the interpreted code.
+
+- Allow namespaces in included cs files. Executing script does not fail anymore if included cs file contain namespace.
+
 ## FlubuCore 3.0.0
 - Resolve nuget packages from build script csproj file automatically. No need for directives in build scripts anymore when executing script that is in project. For standalone scripts you still need directives.
 - Load referenced libraries from build csproj file automatically. No need for directives in build scripts anymore when executing script that is in project. For standalone scripts you still need directives.
