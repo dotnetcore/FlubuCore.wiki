@@ -17,7 +17,7 @@ public class BuildScript : DefaultBuildScript
     {
     }
 ```
-- Load base script class automatically.
+- Load base script class automatically. Must be in same directory as script.
 
 
 - Improved collored console logging by wrapping strings of the output in ANSI codes that instruct the terminal to color the string based on the interpreted code.
