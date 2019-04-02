@@ -22,7 +22,7 @@
 * [Adding other cs files to build script](#Adding-other-cs-files-to-build-script)
 * [Build system providers (Jenkins, TeamCity, AppVeyor, Travis...)](#Build-system-providers)
 * [Execute custom code before and after each target execution](#Before-After)
-* [Build script partial class](#partial-class)
+* [Build script partial and base class](#partial-class)
 ## Build script
 
 
