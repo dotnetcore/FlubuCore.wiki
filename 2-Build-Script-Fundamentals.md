@@ -485,6 +485,14 @@ On the build script class you have to add attribute:
         }
     }
 ```
+FlubuCore can also load all assemblies from specified directory and optionaly from it's subdirectories
+
+```C#
+[AssemblyFromDirectory(@".\Packages", true)]
+public class BuildScript : DefaultBuildScript
+{
+}
+```
 
 <a name="Referencing-nuget-packages"></a>
 ### Referencing nuget packages
@@ -543,7 +551,7 @@ alternatively you can put ass key into flubusettings.json file:
     }` 
 
 <a name="Adding-other-cs-files-to-build-script"></a>
-## Adding other .cs files to build script
+## Adding other .cs files to script
 
 On the build script class you have to add attribute:
 
@@ -556,6 +564,15 @@ On the build script class you have to add attribute:
             BuildHelper.SomeMethod();
        }
     }    
+```
+
+FlubuCore can also load all .cs files to script from specified directory and optionaly from it's subfolders.
+
+```C#
+[IncludeFromDirectory(@".\Helpers", true)]
+public class BuildScript : DefaultBuildScript
+{
+}
 ```
 
 <a name="Build-system-providers"></a>
