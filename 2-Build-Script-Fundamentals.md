@@ -473,7 +473,7 @@ Alternatively when you are running scripts without csproj(for example deploy scr
 <a name="By-assembly-relative-or-full-path"></a>
 ### By assembly relative or full path
 
-In the begining of .cs file you have to add attribute:
+On the build script class you have to add attribute:
 
 ```C#
     [Assembly(@".\packages\Newtonsoft.Json.9.0.1\lib\net45\Newtonsoft.Json.dll")]
@@ -528,7 +528,7 @@ One way to get fully qualifed assembly name:
 
 <a name="Load-all-assemblies-from-directory"></a>
 ### Load all assemblies from directory
-Flubu can load all external assemblies for you automatically from directory (assemblies in subdirectories are also loaded ). 
+Even if you are not using your script together with csproj flubu can load all external assemblies for you automatically from directory (assemblies in subdirectories are also loaded ). 
 
 By default flubu loads all assemblies from directory FlubuLib. Just create the directory at the flubu runner location and put assemblies in that directory. You can specify directory in flubu runner from where to load assemblyes also:
 
@@ -545,10 +545,10 @@ alternatively you can put ass key into flubusettings.json file:
 <a name="Adding-other-cs-files-to-build-script"></a>
 ## Adding other .cs files to build script
 
-In the begining of buildscript .cs file you have to add following text as comment: *\#imp {PathToCsFile}.*
+On the build script class you have to add attribute:
 
 ```C#
-    //#imp .\BuildHelper.cs
+    [Include(@".\BuildHelper.cs")]
     public class BuildScript : DefaultBuildScript
     {
        public void Example(ITaskContext context)
@@ -586,6 +586,6 @@ If you want to execute some code before or after each target is executed you can
   }
 ```
 
-##Build script partial class
+##Build script partial and base classes
 
-Partial classes are loaded automatically if they are located in the same directory as buildscript. Otherwise they have to be added with #imp directive. 
+Partial and base classes are loaded automatically if they are located in the same directory as buildscript. Otherwise they have to be added with Include attribute. 
