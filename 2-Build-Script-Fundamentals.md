@@ -456,7 +456,7 @@ There is an alternative more sophisticated way to pass console arguments, settin
  `Dotnet flubu compile -solution=someothersolution.sln`
 
 <a name="Referencing-other-assemblies-in-build-script"></a>
-## Referencing other assemblies in build script
+## Referencing external assemblies in build script
 
 FlubuCore loads all assemblies references and nuget packages automatically from build script csproj. Csproj must be at on of the location specified [here](https://github.com/flubu-core/flubu.core/blob/master/FlubuCore/Scripting/Analysis/ProjectFileAnalyzer.cs) If not assembly and nuget references will not be loaded automatically when executing script.
 
