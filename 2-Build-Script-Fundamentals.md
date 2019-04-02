@@ -17,7 +17,6 @@
    * [Load assembly by relative or full path](#By-assembly-relative-or-full-path)
    * [Load assembly by referencing nuget package](#Referencing-nuget-packages)
    * [Load assembly by assembly full name](#Load-assembly-by-assembly-full-name)
-   * [Use attributes instead of directices to reference assemblies](#attributes-references)
    * [Load all assemblies automatically from directory](#Load-all-assemblies-from-directory)
    
 * [Adding other cs files to build script](#Adding-other-cs-files-to-build-script)
@@ -474,12 +473,10 @@ Alternatively when you are running scripts without csproj(for example deploy scr
 <a name="By-assembly-relative-or-full-path"></a>
 ### By assembly relative or full path
 
-In the begining of .cs file you have to add following text as comment: //#ass {PathToAssembly}.
-
-like so:
+In the begining of .cs file you have to add attribute:
 
 ```C#
-    //#ass .\packages\Newtonsoft.Json.9.0.1\lib\net45\Newtonsoft.Json.dll
+    [Assembly(@".\packages\Newtonsoft.Json.9.0.1\lib\net45\Newtonsoft.Json.dll")]
     public class BuildScript : DefaultBuildScript
     {
        public void ReferencedAssemlby(ITaskContext context)
@@ -492,13 +489,12 @@ like so:
 <a name="Referencing-nuget-packages"></a>
 ### Referencing nuget packages
 
-Flubu supports referencing nuget packages. .net core sdk must be installed if u want to reference nuget package because dotnet cli tool is used to restore nuget packages. Also all nuget package dependencies have to be added with directive also. For instance if u are referencing Castle.Windsor with nuget directive then nuget directive for Castle.Core have to be added aswell.
+Flubu supports referencing nuget packages. .net core sdk or msbuild must be installed if u want to reference nuget packages otherwise they will not get restored.
 
-In the begining of .cs file you have to add following text as comment:
- //#nuget {PackageId}, {Version}
+You have to add NugetPackage attribute on the script class:
 
 ```C#
-    //#nuget Newtonsoftjson, 11.0.2
+    [NugetPackage("Newtonsoftjson", "11.0.2")]
     public class BuildScript : DefaultBuildScript
     {
        public void ReferencedNugetPackage(ITaskContext context)
@@ -516,7 +512,7 @@ System assemblies can be loaded by fully qualifed assemlby name.
 In the begining of .cs file you have to add following text as comment: *\#ref {FullyQualifedAsseblyName}.*
 
 ```C#
-    //#ref System.Xml.XmlDocument, System.Xml, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+    [Reference("System.Xml.XmlDocument, System.Xml, Version=4.0.0.0, Culture=neutral, publicKeyToken=b77a5c561934e089")]
     public class BuildScript : DefaultBuildScript
     {
        public void ReferencedAssemlby(ITaskContext context)
@@ -529,20 +525,6 @@ In the begining of .cs file you have to add following text as comment: *\#ref {F
 One way to get fully qualifed assembly name:
 
     var fullQualifedAssemblyName = typeof(XmlDocument).Assembly.FullName;
-
-<a name="attributes-references"></a>
-### Use attributes instead of directices to reference assemblies(#attributes-references)
-
-From FlubuCore version 3.0 you can also reference assemblies, nuget packages though build script attributes.
-
-```C#
-[Assembly(@".\packages\Newtonsoft.Json.9.0.1\lib\net45\Newtonsoft.Json.dll")]
-[NugetPackage("Newtonsoftjson", "11.0.2")]
-[Reference("System.Xml.XmlDocument, System.Xml, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089")]
-public class BuildScript : DefaultBuildScript
-{
-}
-```
 
 <a name="Load-all-assemblies-from-directory"></a>
 ### Load all assemblies from directory
