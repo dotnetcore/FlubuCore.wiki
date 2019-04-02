@@ -509,7 +509,7 @@ You have to add NugetPackage attribute on the script class:
 
 System assemblies can be loaded by fully qualifed assemlby name.
 
-In the begining of .cs file you have to add following text as comment: *\#ref {FullyQualifedAsseblyName}.*
+You have to add Reference attribute on the script class:
 
 ```C#
     [Reference("System.Xml.XmlDocument, System.Xml, Version=4.0.0.0, Culture=neutral, publicKeyToken=b77a5c561934e089")]
@@ -546,8 +546,6 @@ alternatively you can put ass key into flubusettings.json file:
 ## Adding other .cs files to build script
 
 In the begining of buildscript .cs file you have to add following text as comment: *\#imp {PathToCsFile}.*
-
-like so:
 
 ```C#
     //#imp .\BuildHelper.cs
