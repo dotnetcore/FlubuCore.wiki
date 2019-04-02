@@ -603,6 +603,6 @@ If you want to execute some code before or after each target is executed you can
   }
 ```
 
-##Build script partial and base classes
+## Build script partial and base classes
 
 Partial and base classes are loaded automatically if they are located in the same directory as buildscript. Otherwise they have to be added with Include attribute. 
