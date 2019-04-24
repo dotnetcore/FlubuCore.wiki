@@ -83,7 +83,7 @@ Build script project where FlubuCore is referenced must target .NETStandard 1.6 
 - In console navigate where your solution is located.
 - Run `dotnet new -i FlubuCore.Template`
 - Run 'dotnet new FlubuCore'
-- This will add BuildScript.csproj with FlubuCore references, FlubuCore script template.
+- This will add BuildScript.csproj with FlubuCore references and FlubuCore script template.
 
 
 <a name="Write-and-run-your-first-build-script-in-.net-core"></a>
@@ -115,7 +115,7 @@ Following code adds compile target to flubu commands. Compile target compiles th
 <a name="Run-build-script-Core"></a>
 ### Run build script in .NET core with dotnet CLI tool
 
-- Add [dotnet-flubu] as Dotnet tool to csproj or xproj(project.json).
+- Add [dotnet-flubu] as Dotnet tool to csproj or xproj(project.json). No need if u installed FlubuCore with template
 
 csproj:
 
