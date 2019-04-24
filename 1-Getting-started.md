@@ -75,9 +75,16 @@ Build script project where FlubuCore is referenced must target .NETStandard 1.6 
 <a name="Installation-.net-core"></a>
 ## Installation .NET core
 
-
 -   Add new project to solution e.g. BuildScript
 -   Add **[FlubuCore]** Reference to project with NuGet.
+
+### Or Install with FlubuCore template
+
+- In console navigate where your solution is located.
+- Run `dotnet new -i FlubuCore.Template`
+- Run 'dotnet new FlubuCore'
+- This will add BuildScript.csproj with FlubuCore references, FlubuCore script template.
+
 
 <a name="Write-and-run-your-first-build-script-in-.net-core"></a>
 ## Write and run your first build script in .net core
