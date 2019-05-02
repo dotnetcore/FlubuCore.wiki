@@ -7,10 +7,10 @@ Here you can find list of FlubuCore built in tasks with short description. Each 
 |PackageTask|Task Packages specified directories and files into specified directory or zip file..|
 |FetchBuildVersionFromFileTask|Task fetches build version from file.|
 |GitVersionTask| GitVersion is a tool to help you achieve Semantic Versioning on your project. [[ Documentation |https://gitversion.readthedocs.io/en/latest/]]
-|FetchVersionFromExternalSourceTask|Task fetches build version from external source(Appveyor, travis, jenkins..).|
+|FetchVersionFromExternalSourceTask|Task fetches build version from external source(Appveyor, travis, jenkins...).|
 |GenerateCommonAssemlbyInfoTask|Task generates common assembly info for solution|
-|NUnitTask|Task runs nunit tests|
-|XunitTask|Task runs xunit tests|
+|NUnitTask|Task runs nunit tests with nunit.exe runner|
+|XunitTask|Task runs xunit tests with xunit.exe runner|
 |NUnitWithDotCoverTaskTask | runs nunit tests in combination with dotCover test coverage analysis|
 |PublishNugetPackageTask|Task publishes nuget package to specified nuget server |
 |NugetCmdLineTask| Manipulate nugets with nuget.exe  |
