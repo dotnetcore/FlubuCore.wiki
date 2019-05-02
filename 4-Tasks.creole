@@ -42,6 +42,7 @@ Here you can find list of FlubuCore built in tasks with short description. Each 
 |OpenCoverToCoberturaTask|Task runs open cover to cobertuta tool.|
 |CoverageReportTask|Task runs the coverage report generator tool.|
 |LoadSolutionTask|Task load's solution information to the flubu session.|
+|T4TemplateTask|Generate T4 template with TextTransform.exe utility..|
 |GitTasks|Git Clone, Add, Commit, Pull, Push, Tag, RemoveFiles tasks.|
 |DockerTasks|Build, Run, Stop Remove Container, Remove Image and all other tasks for coresponding docker cli commands. All tasks are genereated from offical docker documentation. |
 |FlubuWebApiTasks|Various flubu web api client tasks.|
