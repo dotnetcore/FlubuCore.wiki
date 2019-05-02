@@ -186,7 +186,7 @@ Following example shows how to reuse set of tasks in different targets:
                 
         session.CreateTarget("deploy.test").AddTasks(Deploy, "d:\\ExamplaApp");
 
-        session.CreateTarget("deploy.test").AddTasks(Deploy, "e:\\ExamplaApp");
+        session.CreateTarget("deploy.prod").AddTasks(Deploy, "e:\\ExamplaApp");
     }
 
     private void Deploy(ITarget target, string deployPath)
@@ -602,7 +602,7 @@ If you want to execute some code before or after each target is executed you can
   {
   }
 ```
-
+<a name="partial-class"></a>
 ## Build script partial and base classes
 
 Partial and base classes are loaded automatically if they are located in the same directory as buildscript. Otherwise they have to be added with Include attribute. 
