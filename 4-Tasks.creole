@@ -1,4 +1,4 @@
-Here you can find list of FlubuCore built in tasks with short description. Each task have fluent interface. See code documentation for detailed task documentation. If u have any question about a task join us on gitter.
+Here you can find list of FlubuCore built in tasks with short description. Each task have fluent interface. See code documentation for detailed task documentation. If u have any questions about a task join us on gitter.
 
 ===Tasks===
 |=Task name|=description|
