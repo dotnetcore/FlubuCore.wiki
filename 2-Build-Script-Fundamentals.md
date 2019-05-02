@@ -591,7 +591,7 @@ You can acces various build, commit... information for various build systems (su
 <a name="Before-After"></a>
 ## Before and after each target execution
 
-If you want to execute some code before or after each target is executed you can override there 2 methods:
+If you want to execute some code before or after each target is executed you can override these 2 methods:
 
 ```C#
   protected override void BeforeTargetExecution(ITaskContext context)
