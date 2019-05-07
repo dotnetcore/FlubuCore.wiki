@@ -22,7 +22,7 @@
 * [Adding other cs files to build script](#Adding-other-cs-files-to-build-script)
 * [Build system providers (Jenkins, TeamCity, AppVeyor, Travis...)](#Build-system-providers)
 * [Execute custom code before and after each target execution](#Before-After)
-* [Build script partial and base class](#partial-class)
+* [partial and base class in script](#partial-class)
 ## Build script
 
 
@@ -603,6 +603,6 @@ If you want to execute some code before or after each target is executed you can
   }
 ```
 <a name="partial-class"></a>
-## Build script partial and base classes
+## t partial and base class in script
 
 Partial and base classes are loaded automatically if they are located in the same directory as buildscript. Otherwise they have to be added with Include attribute. 
