@@ -98,9 +98,9 @@ Following example executes 2 core tasks in a target. Order of execution is the s
 All Tasks also have following methods
 - `.Finally(c => { c.LogInfo("Example");}))` - Finally block acts just like finally in try catch
 - `.OnError((c, ex) => { c.LogInfo("Example");}))` - onError can perform some custom action when error occurs on single task
-- `.Retry(5, 1000)` - Retry mechanism. You can apply specific condition when retry mechanism will retry task..
+- `.Retry(5, 1000)` - Retry mechanism. You can apply specific condition when retry mechanism will retry task.
 - `.DoNotFailOnError()` - script does not fail in case of exception. You can apply specific condition when task will not fail. 
-- `.NoLog()` - Nothing is logged by flubu runner if applied.
+- `.NoLog()` - Task doesn't log anything to console output.
 - `.SetDescription()` - Overrides the default help description of the task.
 - `.ForMember()` - pass through console argument to method or property. See [Pass console arguments, settings from json configuration file, environment variables with ForMember to tasks.](#Arguments-pass-through-to-tasks) for more details.
 - conditonal task execution with when cluase on single task (see bellow for group of tasks)
