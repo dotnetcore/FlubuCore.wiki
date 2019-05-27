@@ -8,7 +8,7 @@
   * [Group tasks and apply When, OnError, Finally on them](#Group-task)
   * [Target dependencies](Target-dependencies)
   * [Async execution of tasks, customCode and dependencies](#Async-execution)
-  * [Other features](#Other-features)
+  * [Other target features](#Other-features)
 * [Build properties](#Build-properties)
   * [Predefined build properties](#Predefined-build-properties)
 * [Pass command line arguments, settings from json configuration file or environment variables to your build script properties.](#Script-arguments)
