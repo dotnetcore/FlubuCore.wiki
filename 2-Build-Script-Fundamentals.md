@@ -21,7 +21,7 @@
    
 * [Adding other cs files to build script](#Adding-other-cs-files-to-build-script)
 * [Build system providers (Jenkins, TeamCity, AppVeyor, Travis...)](#Build-system-providers)
-* [Execute custom code before and after each target execution](#Before-After)
+* [Build events](#Before-After)
 * [partial and base class in script](#partial-class)
 ## Build script
 
@@ -589,19 +589,37 @@ You can acces various build, commit... information for various build systems (su
 ```
 
 <a name="Before-After"></a>
-## Before and after each target execution
+## Build events
 
-If you want to execute some code before or after each target is executed you can override these 2 methods:
+- OnBuildFailed event:
+```c#
+public class BuildScript : DefaultBuildScript
+{
+    protected override void OnBuildFailed(ITaskSession session, Exception ex)
+    {
+    } 
+}
+ ```
+- before and after target execution events:
+```c#
+    protected override void BeforeTargetExecution(ITaskContext context)
+    {
+    }
 
-```C#
-  protected override void BeforeTargetExecution(ITaskContext context)
-  {
-  }
+    protected override void AfterTargetExecution(ITaskContext context)
+    {
+    }
+```    
+- before and after build execution events:
+```c#
+    protected override void BeforeBuildExecution(ITaskContext context)
+    {
+    }
 
-  protected override void AfterTargetExecution(ITaskContext context)
-  {
-  }
-```
+    protected override void AfterBuildExecution(ITaskSession session)
+    {
+    }
+ ```
 <a name="partial-class"></a>
 ## Partial and base class in script
 
