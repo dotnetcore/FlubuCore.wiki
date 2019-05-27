@@ -111,6 +111,20 @@ All Tasks also have following methods
             .AddTask(x => x.PublishNuGetPackageTask("packageId", "pathToNuspec"))
                 .When(c => c.BuildSystems().Jenkins().IsRunningOnJenkins);
 ```
+- set task parameters only when specified condition is meet.
+
+```c#
+ var compile = context
+            .CreateTarget("compile")
+            .SetDescription("Compiles the VS solution")
+            .AddCoreTask(x => x.Build().Configuration("Release").When(
+                () =>
+            {
+                return context.BuildSystems().IsLocalBuild;
+
+            }, task => { task.Configuration("Debug"); }));
+ ```
+
 - `.Interactive` - Interactively pass argument from console to specified task method / parameter.
 <a name="Custom-code"></a>
 ### Custom code / tasks
