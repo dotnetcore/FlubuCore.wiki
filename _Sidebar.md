@@ -1,1 +1,1 @@
-https://flubucore.dotnetcore.xyz/
+[Documentation](https://flubucore.dotnetcore.xyz/)
