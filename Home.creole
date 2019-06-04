@@ -1,1 +1,1 @@
-Documentation has been moved to https://flubucore.dotnetcore.xyz/
+[[https://flubucore.dotnetcore.xyz/|Documentation]]
